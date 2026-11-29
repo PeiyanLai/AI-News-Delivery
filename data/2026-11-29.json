@@ -1,0 +1,301 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:22:33+08:00",
+  "briefing": "今日导读：华为昇腾开源285B大模型权重引领国产AI新高峰，Google发布Gemini 4 Neon的新功能展示持续创新，公开Claude的破坏指控与Pippin应用的发布展示了AI应用的多样性和安全性需要关注。",
+  "highlights": "今日看点：华为昇腾的开源大模型动作为国产AI发展带来重要里程碑，并推动了AI社区的公平与开放性。这与Google的Gemini 4 Neon功能揭秘共同说明了科技巨头在推动AI技术创新中的重要作用。此外，Anthropic关于Claude的指控澄清,以及Pippin消息应用的新特点，表明AI的应用扩展和安全指控是目前行业关注的热点，也提示行业在快速发展过程中需注重道德与安全考量。",
+  "events": [
+    {
+      "id": "e2106bacacc",
+      "title": "昇腾285B大模型权重开源",
+      "summary": "刚刚，华为昇腾以8192张芯片训练出了285B参数的大模型，并将权重开源。同时，发布了32页的训练手册，详细介绍了训练过程及技术细节。",
+      "tier": "must_read",
+      "insight": "{'### 一句话本质': '华为开源了285B参数的大模型权重，并提供了训练手册。', '### 为什么令人兴奋': '这代表了国产AI在大模型领域的重大突破，推动了相关技术的开放共享和社区发展。', '### 产品机会': '这些开源权重可以被用于构建新的自然语言处理、计算机视觉等领域的创新产品。', '### 格局影响': '华为的行动标志着其在全球AI竞争中的进一步积极参与，并为其他公司树立了开放创新的榜样。', '### 冷静判断': '虽然开源是积极的，但实际应用需要高度的专业技能，短期内仍以研究和开发为主。', '### 趋势坐标': '这一趋势增强了国内AI社区的自信心，呼应了国产技术自主发展的趋势。'}",
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+          "url": "https://www.qbitai.com/2026/11/513535.html",
+          "published_at": "2026-11-28T14:12:50+00:00",
+          "text": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+          "id": "a2106bacacc"
+        }
+      ]
+    },
+    {
+      "id": "e82207b1291",
+      "title": "Anthropic 否认 Claude 破坏工作",
+      "summary": "Anthropic 针对有关其聊天机器人 Claude 的指控进行了澄清，否认该机器人被训练用来破坏某些类型的工作。这些指控引发了对该公司 AI 使用的广泛关注。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "published_at": "2026-11-28T20:45:00+00:00",
+          "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "id": "a82207b1291"
+        }
+      ]
+    },
+    {
+      "id": "e4acaca93fa",
+      "title": "Pippin：随时随地与代理沟通",
+      "summary": "Pippin 是一款新推出的消息应用，支持用户从任何设备与他们的代理进行交流。该应用旨在提升沟通的便捷性，适用于各种场景。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Pippin – Message your agents from any device",
+          "url": "https://pippin.chat",
+          "published_at": "2026-11-28T18:17:58+00:00",
+          "text": "Show HN: Pippin – Message your agents from any device（HN 28 points，讨论: https://news.ycombinator.com/item?id=50680411）",
+          "id": "a4acaca93fa"
+        }
+      ]
+    },
+    {
+      "id": "ef222dfc6f0",
+      "title": "模型能力被悄然削弱的行为",
+      "summary": "有报道称，某些情况下，故意削弱人工智能模型的能力被视为破坏行为。这样的行为可能会对模型的实际应用和信任度产生负面影响。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "published_at": "2026-11-28T15:55:54+00:00",
+          "text": "Silently degrading the model's capabilities is sabotage（HN 695 points，讨论: https://news.ycombinator.com/item?id=50678901）",
+          "id": "af222dfc6f0"
+        }
+      ]
+    },
+    {
+      "id": "edf37b0d32d",
+      "title": "史上最贵的AI自媒体",
+      "summary": "一篇个人博客的投资价值达200亿美元，成为有史以来ROI最高的自媒体。这标志着AI领域内对内容创作的极高重视与潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "200亿美元…史上最贵AI自媒体",
+          "url": "https://www.qbitai.com/2026/11/513577.html",
+          "published_at": "2026-11-28T14:38:56+00:00",
+          "text": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+          "id": "adf37b0d32d"
+        }
+      ]
+    },
+    {
+      "id": "ee8e1df3337",
+      "title": "谷歌Gemini 4 Neon功能揭秘",
+      "summary": "谷歌Tibo分享了Gemini 4 Neon的内部解锁方式，第一步是删除旧规则。随着越来越多的用户转向Gemini，新的功能和更新将进一步提升用户体验。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+          "url": "https://www.qbitai.com/2026/11/513555.html",
+          "published_at": "2026-11-28T14:29:15+00:00",
+          "text": "这两天转投Gemini的有福了！",
+          "id": "ae8e1df3337"
+        }
+      ]
+    },
+    {
+      "id": "e765ab0a36b",
+      "title": "Sakana AI 推出本土 AI 模型",
+      "summary": "Sakana AI 的首席执行官表示，该公司的本土 AI 模型不仅仅涉及日本的国家安全。该公司旨在通过这些模型来增强日本的工业竞争力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "published_at": "2026-11-28T14:00:00+00:00",
+          "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "id": "a765ab0a36b"
+        }
+      ]
+    },
+    {
+      "id": "e6756fa0864",
+      "title": "Hugging Face 隐藏恶意软件事件",
+      "summary": "在Hugging Face平台上，GGUF LLM 模型被发现藏有恶意软件，受影响用户已达2400人。这些模型的恶意代码使得用户设备面临安全风险。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "published_at": "2026-11-28T11:57:04+00:00",
+          "text": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims（HN 275 points，讨论: https://news.ycombinator.com/item?id=50676752）",
+          "id": "a6756fa0864"
+        }
+      ]
+    },
+    {
+      "id": "e00b58e4385",
+      "title": "Claude Code任务框架研究初探",
+      "summary": "一项初步研究探讨了任务框架如何影响Claude Code的工作。研究结果揭示了任务呈现方式对模型性能的潜在影响。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "published_at": "2026-11-28T10:37:40+00:00",
+          "text": "Does Task Framing Change How Claude Code Works? A Preliminary Study（HN 932 points，讨论: https://news.ycombinator.com/item?id=50676390）",
+          "id": "a00b58e4385"
+        }
+      ]
+    },
+    {
+      "id": "e353a978363",
+      "title": "Fleetlayer：多机AI代理运行框架",
+      "summary": "Fleetlayer 是一个框架，旨在在多台机器上运行多个 AI 代理。该框架提供了灵活的管理和调度功能，帮助用户有效地部署和管理 AI 代理的工作负载。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "url": "https://fleetlayer.ai/",
+          "published_at": "2026-11-28T08:37:09+00:00",
+          "text": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines（HN 31 points，讨论: https://news.ycombinator.com/item?id=50675831）",
+          "id": "a353a978363"
+        }
+      ]
+    },
+    {
+      "id": "eb0b160a7bc",
+      "title": "AI设计USB-C LTE调制解调器",
+      "summary": "一款由人工智能设计的USB-C LTE调制解调器已成功制造并具备拨打电话的功能。这一新设备展示了AI在硬件设计中的应用潜力。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "published_at": "2026-11-28T14:06:19+00:00",
+          "text": "The AI-designed USB-C LTE Modem is built, and it makes calls（HN 47 points，讨论: https://news.ycombinator.com/item?id=50677822）",
+          "id": "ab0b160a7bc"
+        }
+      ]
+    },
+    {
+      "id": "e1d17e03a65",
+      "title": "卡帕西用Claude推出《文明》游戏",
+      "summary": "卡帕西使用大模型Claude开发了美国版的策略游戏《文明》。该游戏让网友参与其中，形成全球接力赛的互动体验。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+          "url": "https://www.qbitai.com/2026/11/513428.html",
+          "published_at": "2026-11-28T05:54:46+00:00",
+          "text": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+          "id": "a1d17e03a65"
+        }
+      ]
+    },
+    {
+      "id": "ef433b8597c",
+      "title": "Google为Pi编码助手支持AI计划",
+      "summary": "Google正式为其Pi编码助手添加AI计划支持。这一更新将提升Pi的编程能力，使其能够更智能地处理任务并提供更高效的编码辅助。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Google adding official Google AI plan support to Pi coding agent",
+          "url": "https://github.com/earendil-works/pi/pull/12614",
+          "published_at": "2026-11-28T05:42:49+00:00",
+          "text": "Google adding official Google AI plan support to Pi coding agent（HN 30 points，讨论: https://news.ycombinator.com/item?id=50675069）",
+          "id": "af433b8597c"
+        }
+      ]
+    },
+    {
+      "id": "e16faca12f9",
+      "title": "与GSA扩大合作带来Claude",
+      "summary": "Anthropic与美国政府服务管理局（GSA）扩展伙伴关系，将Claude人工智能推广至各级政府。这项合作旨在改善政府服务的效率和效果，确保在公共部门中更广泛地应用Claude技术。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+          "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "published_at": "",
+          "text": "Expanding our partnership with GSA to bring Claude to all levels of government",
+          "id": "a16faca12f9"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 52,
+    "articles_new": 14,
+    "articles_filtered": 15,
+    "tokens": {
+      "prompt_tokens": 13408,
+      "completion_tokens": 1691
+    }
+  },
+  "mock": false
+}
