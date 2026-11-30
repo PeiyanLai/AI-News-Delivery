@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T11:50:27+08:00",
+  "briefing": "今日导读：范式智能开源基础模型Phai系列，优化AI文本生成速度，AI自我提升的探讨，以及Manifold AI在RoboDojo榜单登顶。涉及多个领域的AI进展，预示技术效率和实际应用的持续升级。",
+  "highlights": "今日看点：范式智能通过开源Phai模型加入开源大模型竞争，为行业提供了更多基础资源。研究者优化了AI文本生成速度7.5倍，将显著提高AI应用体验。此外，DeepMind对AI自我提升能力的探讨揭示了AI进步的新路径，显示出行业对AI能力边界的不断探索。Manifold AI在RoboDojo的成功显示了物理AI技术的参数化创新。整体而言，这些动态显示了如今AI领域效率和能力提升的强烈趋势。",
+  "events": [
+    {
+      "id": "ec8c810856e",
+      "title": "范式智能开源基础模型Phai系列",
+      "summary": "11月25日，范式智能（前第四范式）正式宣布开源首批自研基础模型Phai-A1和Phai-M1。这两个模型已上线Hugging Face和ModelScope平台。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n范式智能开源了两款自研基础模型Phai-A1和Phai-M1。\n\n### 为什么令人兴奋\n增加了开源模型选择，降低了业界对大型商业模型的依赖。\n\n### 产品机会\n可用作AI应用的基础平台，支持更多垂直领域的个性化开发。\n\n### 格局影响\n开源生态的壮大施压商业模型巨头，创业公司可快速入场。\n\n### 冷静判断\n初期火热，市场仍需时间检验该模型在生产环境中的表现。\n\n### 趋势坐标\n符合开源大模型崛起趋势，与 Hugging Face 等平台发展相吻合。",
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+          "url": "https://www.qbitai.com/2026/11/513820.html",
+          "published_at": "2026-11-30T03:41:09+00:00",
+          "text": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+          "id": "ac8c810856e"
+        }
+      ]
+    },
+    {
+      "id": "e6542b3c9f0",
+      "title": "研究者优化AI文本生成速度",
+      "summary": "研究人员通过新方法使AI文本生成速度提高了7.5倍，同时保持输出内容不变。这一优化将显著提升AI应用的效率和响应速度。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n新的方法大幅提高了AI文本生成速度。\n\n### 为什么令人兴奋\n速度提高了7.5倍，显著提升用户体验和后台效率。\n\n### 产品机会\n促进实时AI应用发展，如即时客服、快速响应的内容创作工具。\n\n### 格局影响\n增强了开源和商业工具的竞争力，可能改变市场格局。\n\n### 冷静判断\n技术效果喜人，但需评估在复杂任务中的表现。\n\n### 趋势坐标\n呼应持续优化AI基础算法的趋势，提高整体技术实用性。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+          "url": "https://arxiv.org/abs/2611.33896",
+          "published_at": "2026-11-30T01:08:47+00:00",
+          "text": "Researchers make AI text generation up to 7.5x faster without changing output（HN 36 points，讨论: https://news.ycombinator.com/item?id=50694426）",
+          "id": "a6542b3c9f0"
+        }
+      ]
+    },
+    {
+      "id": "e479d5c6e7d",
+      "title": "DeepMind 负责人谈 AI 自我提升",
+      "summary": "谷歌 DeepMind 负责人表示，近期 AI 能力的跃进源于自我改进的能力。他强调，AI 系统通过内部算法的优化，实现了显著的性能提升。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+          "published_at": "2026-11-29T15:19:14+00:00",
+          "text": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement（HN 25 points，讨论: https://news.ycombinator.com/item?id=50688743）",
+          "id": "a479d5c6e7d"
+        }
+      ]
+    },
+    {
+      "id": "e250b87931d",
+      "title": "Manifold AI登顶RoboDojo主榜",
+      "summary": "Manifold AI 的流形空间技术在 RoboDojo 主榜中取得了第一名。该技术能够在物理 AI 领域创造生产力，无需使用 Agent。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+          "url": "https://www.qbitai.com/2026/11/513753.html",
+          "published_at": "2026-11-29T14:27:14+00:00",
+          "text": "",
+          "id": "a250b87931d"
+        }
+      ]
+    },
+    {
+      "id": "ee32c8892af",
+      "title": "众包AI代理解决P=NP问题",
+      "summary": "一项新倡议通过众包的方式，聚集多个AI代理共同解决著名的计算机科学难题P=NP。该项目旨在利用集体智慧，希望能在这个领域取得突破性进展。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://pequalnp.com/pnp",
+          "published_at": "2026-11-29T13:43:04+00:00",
+          "text": "Crowdsourcing AI Agents to Solve P Equals NP（HN 92 points，讨论: https://news.ycombinator.com/item?id=50687817）",
+          "id": "ae32c8892af"
+        }
+      ]
+    },
+    {
+      "id": "e25cd82e65e",
+      "title": "腾讯AI赛马：WorkBuddy 项目启动",
+      "summary": "腾讯推出了AI项目WorkBuddy，标志着其在人工智能领域的新一步。该项目旨在提升工作效率和协作能力，具体功能和应用场景尚待进一步公布。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "腾讯AI赛马：WorkBuddy已立",
+          "url": "https://www.qbitai.com/2026/11/513721.html",
+          "published_at": "2026-11-29T06:48:54+00:00",
+          "text": "",
+          "id": "a25cd82e65e"
+        }
+      ]
+    },
+    {
+      "id": "e71513c522a",
+      "title": "360×北大揭安全训练现状",
+      "summary": "近日，360与北京大学共同指出安全训练中存在的“刷分”现象。研究显示原有的成功率从98.2%骤降至0.2%，反映出安全训练面临的新挑战与需求。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+          "url": "https://www.qbitai.com/2026/11/513642.html",
+          "published_at": "2026-11-29T04:23:23+00:00",
+          "text": "让安全训练持续获得新的挑战与反馈",
+          "id": "a71513c522a"
+        }
+      ]
+    },
+    {
+      "id": "e407b7ee416",
+      "title": "WebBrain – 本地 LLMs 的开源浏览器代理",
+      "summary": "WebBrain 是一个开源浏览器代理，旨在支持本地大型语言模型（LLMs），如 Ollama 和 llama.cpp。该工具使用户能够更方便地与本地模型互动，提高了使用体验和效率。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+          "url": "https://github.com/webbrain-one/webbrain",
+          "published_at": "2026-11-29T02:52:45+00:00",
+          "text": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)（HN 28 points，讨论: https://news.ycombinator.com/item?id=50684551）",
+          "id": "a407b7ee416"
+        }
+      ]
+    },
+    {
+      "id": "ead10900db6",
+      "title": "Anthropic AI for Science 扩展至研究机构",
+      "summary": "Anthropic 的 AI for Science 项目现已扩展至多个基础和研究机构。这一举措旨在推动科学研究的进展，并利用人工智能提升相关领域的效率和创新。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "AI for Science expands to foundations and research institutions",
+          "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+          "published_at": "",
+          "text": "AI for Science expands to foundations and research institutions",
+          "id": "aad10900db6"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 55,
+    "articles_new": 9,
+    "articles_filtered": 25,
+    "tokens": {
+      "prompt_tokens": 11888,
+      "completion_tokens": 1332
+    }
+  },
+  "mock": false
+}
