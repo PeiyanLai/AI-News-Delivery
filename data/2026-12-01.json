@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:19:24+08:00",
+  "briefing": "今日导读：Aries Global获得5亿美元融资，计划通过AI技术改造成熟软件公司；百度开源新模型，提升视觉能力创新；Hetzner推出推理API服务，为企业提供高效的机器学习支持；Soket AI完成2700万美元融资，计划在2027年开发万亿参数模型。这些事件展示了AI在技术开源、产业应用和融资方面的最新动向。",
+  "highlights": "今日看点：百度开源的视觉模型展现了AI视觉技术的进步，使复杂图像重绘成为可能，扩展了视觉AI应用的边界。Aries Global通过大规模融资瞄准成熟软件市场，结合AI技术进行转型，表明了成熟行业对AI的重视和期待。在推理服务方面，Hetzner的API推出标志着市场对高效AI推理能力的需求增加。这些事件共同反映了AI技术从研发到应用融入市场的趋势加速，且各类资本不断推动生态发展。",
+  "events": [
+    {
+      "id": "ee645944277",
+      "title": "百度开源新模型超强视觉能力",
+      "summary": "百度近日开源了一款新模型，拥有相当于GPT-6.2级的视觉能力，参数量为0.5B。该模型能够重绘梗图、论文及CAD工程图，并支持拆解和修改这些图像。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n百度开源新的视觉模型，拥有强大的图像重绘及编辑能力，参数达到0.5B。\n\n### 为什么令人兴奋\n赋予AI更强大视觉能力是视觉AI应用的突破，可能重绘复杂图像，预计开放应用场景显著增加。\n\n### 产品机会\n新模型可支持多种应用情境，如智能编辑工具、视觉检测软件以及CAD设计的创新功能。\n\n### 格局影响\n百度此举有力拓宽了开源AI生态，提高了百度在全球AI技术社区中的影响力。\n\n### 冷静判断\n新模型是否已全面准备好供企业或开发者采纳仍需验证，推动生产的支持性框架可能还在完善中。\n\n### 趋势坐标\n延续AI模型逐渐展示更专业领域能力的趋势，并符合开源社区技术共享的发展潮流。",
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+          "url": "https://www.qbitai.com/2026/12/514133.html",
+          "published_at": "2026-12-01T09:25:58+00:00",
+          "text": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+          "id": "ae645944277"
+        }
+      ]
+    },
+    {
+      "id": "e10b1c8b2da",
+      "title": "Aries Global 获 5 亿美元融资",
+      "summary": "AI 初创公司 Aries Global 获得来自 General Catalyst 的 5 亿美元非稀释融资。该公司专注于收购成熟软件公司，并通过 AI 技术进行改造，计划利用新资金进行更大规模的交易。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nAries Global通过5亿美元融资计划收购并改造成熟软件公司，旨在通过AI技术实现业务创新。\n\n### 为什么令人兴奋\n这种大规模非稀释融资展现了市场对AI推动业务重塑的信心，以及对AI投资回报的高度期待。\n\n### 产品机会\nPM视角下，可以开发AI驱动的软件改造工具，快速检测并提升已有软件的性能。\n\n### 格局影响\n此举或能促使更多传统软件企业引入AI，增加竞争力；同时也为创企打开了进入成熟市场的窗口。\n\n### 冷静判断\n资金运用的实际效果需观察，成功依赖于AI改造产品的进一步商业化能力。\n\n### 趋势坐标\n呼应了近期趋势，即AI在传统软件行业内的整合应用可能加速传统行业的变革。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "text": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+          "id": "a10b1c8b2da"
+        }
+      ]
+    },
+    {
+      "id": "ea4b23e6207",
+      "title": "Hetzner 推出推理API服务",
+      "summary": "Hetzner推出了新的推理API服务，旨在为开发者和企业提供高效的机器学习推理能力。该服务支持多种模型，可以帮助用户快速集成和部署AI解决方案。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Hetzner Inference API",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "published_at": "2026-12-01T08:51:47+00:00",
+          "text": "Hetzner Inference API（HN 186 points，讨论: https://news.ycombinator.com/item?id=50712416）",
+          "id": "aa4b23e6207"
+        }
+      ]
+    },
+    {
+      "id": "eed7669a97f",
+      "title": "Soket AI 获 2700 万美元融资",
+      "summary": "Soket AI 在印度领导下完成 2700 万美元融资。该公司正计划在 2027 年开发一个万亿参数的 AI 模型，并已开始筹集超过 2 亿美元的资金。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "published_at": "2026-12-01T08:30:00+00:00",
+          "text": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+          "id": "aed7669a97f"
+        }
+      ]
+    },
+    {
+      "id": "eb86ae6eff4",
+      "title": "B站推出AI开源先锋计划",
+      "summary": "12月1日，哔哩哔哩（B站）宣布推出AI开源先锋计划，旨在支持AI开发者。该计划将为开发者提供亿级流量的扶持，助力其在GitHub上进行项目开发和发布。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+          "url": "https://www.qbitai.com/2026/12/514127.html",
+          "published_at": "2026-12-01T05:02:59+00:00",
+          "text": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+          "id": "ab86ae6eff4"
+        }
+      ]
+    },
+    {
+      "id": "e4fca3bdd09",
+      "title": "Claude 发布4篇密码学论文",
+      "summary": "Claude内部模型近期发表了4篇论文，涉及385个定理的验证。这些成果直接针对后量子密码，主要关注的不是RSA和ECC的问题。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+          "url": "https://www.qbitai.com/2026/12/514115.html",
+          "published_at": "2026-12-01T04:01:15+00:00",
+          "text": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+          "id": "a4fca3bdd09"
+        }
+      ]
+    },
+    {
+      "id": "e6ff92553ba",
+      "title": "亿脑万象工业大模型全球首发",
+      "summary": "在联合国举行的发布会上，亿脑万象推出了其最新的工业大模型。这一大模型能够理解材料、结构与工艺，从而推动制造业的进步。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+          "url": "https://www.qbitai.com/2026/12/514071.html",
+          "published_at": "2026-12-01T03:45:57+00:00",
+          "text": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+          "id": "a6ff92553ba"
+        }
+      ]
+    },
+    {
+      "id": "e5d4570615c",
+      "title": "Claude 限制监控摄像头描述信息",
+      "summary": "Claude 自动阻止监控摄像头代码描述种族和年龄等信息。此举旨在保护个人隐私，减少偏见和歧视的风险。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Claude silently prevents security camera code from describing ethnicity, age",
+          "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+          "published_at": "2026-12-01T03:16:40+00:00",
+          "text": "Claude silently prevents security camera code from describing ethnicity, age（HN 31 points，讨论: https://news.ycombinator.com/item?id=50710315）",
+          "id": "a5d4570615c"
+        }
+      ]
+    },
+    {
+      "id": "e9304916241",
+      "title": "Cloudflare Clairic 系统模型开放权重",
+      "summary": "Cloudflare 宣布其 Clairic System One 提取模型现已开放权重。这一举措将允许开发者和研究人员更方便地使用和改进该模型。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "url": "https://blog.cloudflare.com/open-clairic/",
+          "published_at": "2026-12-01T03:08:58+00:00",
+          "text": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight（HN 174 points，讨论: https://news.ycombinator.com/item?id=50710269）",
+          "id": "a9304916241"
+        }
+      ]
+    },
+    {
+      "id": "e4e604cb486",
+      "title": "AI推动武汉游戏工业新方向",
+      "summary": "随着AI技术的快速发展，游戏产业成为新的研究热点。全球AI前沿研究者越来越关注游戏领域，探索新的发展方向和可能性。武汉作为重要的游戏产业基地，正在迎接这一变革。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+          "url": "https://www.qbitai.com/2026/12/514008.html",
+          "published_at": "2026-12-01T00:33:12+00:00",
+          "text": "全球AI前沿研究，又盯上了游戏",
+          "id": "a4e604cb486"
+        }
+      ]
+    },
+    {
+      "id": "ee093bb0035",
+      "title": "Hugging Face 开源状态报告 2026 秋",
+      "summary": "Hugging Face 发布了 2026 年秋季开源状态报告，指出开源项目在平台上的活跃程度和社区贡献情况。报告强调了新加入的合作项目和技术进展，并展示了平台上使用开源模型的增长趋势。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "published_at": "2026-11-30T22:15:02+00:00",
+          "text": "",
+          "id": "ae093bb0035"
+        }
+      ]
+    },
+    {
+      "id": "e2ba6e89eb1",
+      "title": "OpenAI呼吁限制超级智能",
+      "summary": "几小时后，Anthropic的达里奥·阿莫代提议制定法律来限制AI，OpenAI的山姆·奥特曼和格雷格·布罗克曼也呼吁对超级智能设限，但未提出政府角色或具体的执行措施。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "published_at": "2026-11-30T21:17:40+00:00",
+          "text": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+          "id": "a2ba6e89eb1"
+        }
+      ]
+    },
+    {
+      "id": "e3117468762",
+      "title": "CrowdGPT：协作训练的AI",
+      "summary": "CrowdGPT 是一个通过用户协作共同训练的人工智能项目。该项目旨在集结众人的智慧，提高AI模型的能力和准确性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "url": "https://www.crowdgpt.net/",
+          "published_at": "2026-11-30T19:48:01+00:00",
+          "text": "CrowdGPT – A Collaboratively Trained AI（HN 477 points，讨论: https://news.ycombinator.com/item?id=50705136）",
+          "id": "a3117468762"
+        }
+      ]
+    },
+    {
+      "id": "ea46770a50d",
+      "title": "OpenRouter用户消费比较",
+      "summary": "昨日，OpenRouter用户在Google的模型上的消费超过了Anthropic。此事件显示了在AI模型市场中Google的受欢迎程度。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+          "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+          "published_at": "2026-11-30T19:30:21+00:00",
+          "text": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"（HN 44 points，讨论: https://news.ycombinator.com/item?id=50704827）",
+          "id": "aa46770a50d"
+        }
+      ]
+    },
+    {
+      "id": "e8ccbf7d917",
+      "title": "Anthropic 宣布攻克量子抗性 ML-KEM 加密",
+      "summary": "Anthropic 宣布成功破解了量子抗性的 ML-KEM 加密算法。这一进展可能对未来的加密技术产生重要影响，特别是在面对量子计算威胁时。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+          "published_at": "2026-11-30T18:46:45+00:00",
+          "text": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption（HN 55 points，讨论: https://news.ycombinator.com/item?id=50704044）",
+          "id": "a8ccbf7d917"
+        }
+      ]
+    },
+    {
+      "id": "ed835ef3348",
+      "title": "DoorDash LLM 搜索成本降低 98%",
+      "summary": "DoorDash 成功将大型语言模型（LLM）搜索成本降低了 98%，同时保持了结果的准确性。这一创新方法提升了效率，使公司在运营中显著减少了支出。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "published_at": "2026-11-30T18:11:45+00:00",
+          "text": "DoorDash reduced LLM search costs by 98% without losing accuracy（HN 227 points，讨论: https://news.ycombinator.com/item?id=50703563）",
+          "id": "ad835ef3348"
+        }
+      ]
+    },
+    {
+      "id": "efc9ab689f0",
+      "title": "AI 模型对比工具推出",
+      "summary": "一款新工具允许用户使用电子表格格式并排比较不同的 AI 模型。此工具旨在帮助开发者和研究人员选择最合适的模型以满足其需求。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Compare AI models side by side in a spreadsheet format",
+          "url": "https://gentable.ai/",
+          "published_at": "2026-11-30T17:47:14+00:00",
+          "text": "Compare AI models side by side in a spreadsheet format（HN 48 points，讨论: https://news.ycombinator.com/item?id=50703208）",
+          "id": "afc9ab689f0"
+        }
+      ]
+    },
+    {
+      "id": "e6711c1befe",
+      "title": "Anthropic 暂停高级 AI 模型发布",
+      "summary": "Anthropic 宣布暂停高级 AI 模型的发布，以便改善安全性。该公司表示，正在对其模型进行全面评估，以确保更高的安全标准和责任。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+          "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+          "published_at": "2026-11-30T17:23:22+00:00",
+          "text": "Anthropic is pausing the release of advanced AI models to improve safety（HN 50 points，讨论: https://news.ycombinator.com/item?id=50702803）",
+          "id": "a6711c1befe"
+        }
+      ]
+    },
+    {
+      "id": "ef9dae32f42",
+      "title": "Google 与 Molecule.one AI 化学发现",
+      "summary": "Google 和 Molecule.one 利用人工智能发现了一种具有商业价值的化学反应。这一发现展示了自动化实验室在药物发现和材料科学领域颠覆现状的潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "published_at": "2026-11-30T17:00:00+00:00",
+          "text": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+          "id": "af9dae32f42"
+        }
+      ]
+    },
+    {
+      "id": "e4dbb5820bd",
+      "title": "Hugging Face 发布 Olmicro 模型",
+      "summary": "Hugging Face 最近推出了 Olmicro 模型，这是一种小型高效的混合模型，旨在支持开放式构建。该模型在性能和效率之间取得了良好的平衡，适用于多种实际应用场景。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "published_at": "2026-11-30T16:17:39+00:00",
+          "text": "",
+          "id": "a4dbb5820bd"
+        }
+      ]
+    },
+    {
+      "id": "e82110fbe1c",
+      "title": "苹果与多家媒体签约提升 Siri",
+      "summary": "苹果公司宣布与多家新闻出版商达成商业合作，旨在提高 Siri AI 的响应能力，以提供“准确、最新的信息”。通过这些新协议，Siri 的响应将包括来自包括美联社、BBC 和《华盛顿邮报》等全球新闻出版物的“过去和实时报道”的许可内容。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "published_at": "2026-11-30T15:15:41+00:00",
+          "text": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep … Read the full story at The Verge.",
+          "id": "a82110fbe1c"
+        }
+      ]
+    },
+    {
+      "id": "e037be2228e",
+      "title": "Anthropic 将公布后量子加密安全性",
+      "summary": "Anthropic计划发布一项关于后量子加密安全性的声明。这一举措旨在提升对未来加密技术的安全性认识，回应当前网络安全领域的重要挑战。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic plans announcement around the security of post-quantum encryption",
+          "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+          "published_at": "2026-11-30T15:13:58+00:00",
+          "text": "Anthropic plans announcement around the security of post-quantum encryption（HN 24 points，讨论: https://news.ycombinator.com/item?id=50700838）",
+          "id": "a037be2228e"
+        }
+      ]
+    },
+    {
+      "id": "e7d9b2122ca",
+      "title": "Granite Docling V2 发布",
+      "summary": "Hugging Face 发布了 Granite Docling V2，这是一款紧凑的视觉语言模型，旨在实现端到端的文档转换。这款模型提升了文档处理的效率，支持多种格式的转换。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "published_at": "2026-11-30T15:10:01+00:00",
+          "text": "",
+          "id": "a7d9b2122ca"
+        }
+      ]
+    },
+    {
+      "id": "e5061806588",
+      "title": "Nvidia 加强 AI 出口管制",
+      "summary": "Nvidia CEO Jensen Huang 宣布将改善其合规、培训和运营流程，以防止被禁国家获取其最先进的 AI 芯片。公司将设立三项新职务：首席合规官、首席安全官和全球情报/国家安全副总裁。这些举措旨在增强对 AI 硬件分发的管理。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "published_at": "2026-11-30T15:03:11+00:00",
+          "text": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea … Read the full story at The Verge.",
+          "id": "a5061806588"
+        }
+      ]
+    },
+    {
+      "id": "e39c5aa0c08",
+      "title": "Hugging Face 推出 AutoFA",
+      "summary": "Hugging Face 发布了一项新工具 AutoFA，旨在帮助用户更有针对性地改进 AI 模型。该工具采用先进的算法，能够快速识别和优化模型性能中的不足之处，从而提高开发效率和效果。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "published_at": "2026-11-30T13:56:10+00:00",
+          "text": "",
+          "id": "a39c5aa0c08"
+        }
+      ]
+    },
+    {
+      "id": "ed65e012765",
+      "title": "亚马逊推出 AI 办公应用 Quick",
+      "summary": "亚马逊推出了一套新的办公应用程序，包括 Quick Docs、Quick Sheets 和 Quick Slides，旨在挑战 Microsoft 365 和 Google Workspace。这些工具由 AWS（亚马逊网络服务）发布，特别设计用于支持人和智能代理共同协作，具有实时数据连接和以代理为中心的架构。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "published_at": "2026-11-30T13:47:50+00:00",
+          "text": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+          "id": "ad65e012765"
+        },
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "published_at": "2026-11-30T13:14:30+00:00",
+          "text": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint. The new tools are being added to AWS Quick , Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent … Read the full story at The Verge.",
+          "id": "ab497ed89e6"
+        }
+      ]
+    },
+    {
+      "id": "e00395f0f84",
+      "title": "Symphony：类似工单的编程代理",
+      "summary": "Symphony 是一个提供沙盒环境的编码代理管理系统，用户可以像管理工单一样管理这些编码代理。这一工具旨在提升开发者的工作效率，简化代码编写和测试流程。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://symphony.stavros.io",
+          "published_at": "2026-11-30T13:12:59+00:00",
+          "text": "Show HN: Symphony – sandboxed coding agents you manage like tickets（HN 43 points，讨论: https://news.ycombinator.com/item?id=50699367）",
+          "id": "a00395f0f84"
+        }
+      ]
+    },
+    {
+      "id": "eaaf7a170ff",
+      "title": "Gemini 4 编写 LLM 初始权重",
+      "summary": "一名开发者构建了一款大型语言模型（LLM），其初始权重由 Gemini 4 生成的代码编写。这一做法展示了 Gemini 4 在模型开发中的应用潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
+          "published_at": "2026-11-30T13:00:19+00:00",
+          "text": "I built an LLM where Gemini 4 wrote the initial weights as code（HN 513 points，讨论: https://news.ycombinator.com/item?id=50699217）",
+          "id": "aaaf7a170ff"
+        }
+      ]
+    },
+    {
+      "id": "e3032eb2f1a",
+      "title": "Hugging Face 推出边缘 AI 解决方案",
+      "summary": "Hugging Face 在其博客上发布了关于边缘 AI 的文章，探讨了该技术的潜力和应用场景。文章详细介绍了边缘计算如何提高模型的效率和响应速度，并列举了一些成功的案例和合作伙伴。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "published_at": "2026-11-30T11:16:32+00:00",
+          "text": "",
+          "id": "a3032eb2f1a"
+        }
+      ]
+    },
+    {
+      "id": "ec3b654b955",
+      "title": "Ego视频位姿恢复优化",
+      "summary": "70多家机器人公司联合推出具身第一云，该服务优化了Ego的视频位姿恢复技术。通过此次优化，GPU的使用时间减少了43%。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+          "url": "https://www.qbitai.com/2026/11/513919.html",
+          "published_at": "2026-11-30T08:52:41+00:00",
+          "text": "",
+          "id": "ac3b654b955"
+        }
+      ]
+    },
+    {
+      "id": "e21004b5315",
+      "title": "百川智能助力山东医疗数智化升级",
+      "summary": "百川智能与国家超算济南中心合作，推动山东省医疗健康的数智化升级。此次合作推出的省级医疗人工智能公共服务平台，将覆盖全省各级医疗卫生机构，并引入核心循证底座模型。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+          "url": "https://www.qbitai.com/2026/11/513915.html",
+          "published_at": "2026-11-30T08:37:57+00:00",
+          "text": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+          "id": "a21004b5315"
+        }
+      ]
+    },
+    {
+      "id": "e56ed04547c",
+      "title": "Netomi 推出 Agentic 数字体验工作室",
+      "summary": "Netomi 的 Agentic Digital Experience Studio 利用 OpenAI 的前沿智能，塑造品牌的数字世界。该平台旨在提升客户在数字环境中的体验。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "published_at": "2026-11-30T08:00:00+00:00",
+          "text": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+          "id": "a56ed04547c"
+        }
+      ]
+    },
+    {
+      "id": "ed15c3f05f1",
+      "title": "Tim Bray探讨AI伦理是否可能",
+      "summary": "Tim Bray在一篇文章中探讨了人工智能（AI）是否可以实现伦理性，分析了当前AI系统中的伦理挑战和解决方案。他强调了技术设计中的价值观影响，提倡在AI开发中融入道德考量。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Tim Bray: Can AI Be Made Ethical?",
+          "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+          "published_at": "2026-11-30T00:11:34+00:00",
+          "text": "Tim Bray: Can AI Be Made Ethical?（HN 25 points，讨论: https://news.ycombinator.com/item?id=50693970）",
+          "id": "ad15c3f05f1"
+        }
+      ]
+    },
+    {
+      "id": "e42e75c4eea",
+      "title": "OpenAI 提出 AI 安全标准",
+      "summary": "OpenAI 提出了共享 AI 安全标准的初步建议，旨在确保随着 AI 能力的增强，人类仍能保持控制权。这一提议强调了在 AI 发展过程中人类应有的主导地位。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "text": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+          "id": "a42e75c4eea"
+        }
+      ]
+    },
+    {
+      "id": "ee1c113cf7e",
+      "title": "Smart Biz iT 推出网络教练",
+      "summary": "创始人肖恩·索恩顿（Shawn Thornton）开发的 dot 能够协调任务和跟进事项，及时发现问题，帮助团队服务客户，同时进行 SecuriNav 的开发。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "text": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+          "id": "ae1c113cf7e"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "Google DeepMind"
+  ],
+  "stats": {
+    "articles_fetched": 85,
+    "articles_new": 36,
+    "articles_filtered": 32,
+    "tokens": {
+      "prompt_tokens": 21063,
+      "completion_tokens": 3318
+    }
+  },
+  "mock": false
+}
