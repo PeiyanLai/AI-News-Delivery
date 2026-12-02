@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:56:01+08:00",
+  "briefing": "今日导读，谷歌计划将Search转型为智能助手，意味着搜索引擎未来大的变革。同时，Hugging Face推出了多项新技术和工具，进一步推动AI模型的多语言支持和视觉网络代理能力的发展。",
+  "highlights": "今日看点：谷歌将其搜寻引擎演变为智能助手的规划，反映出AI驱动的个性化和情境化服务正在成为主流。这与OpenAI和Anthropic最近在AI代理可靠性上的进展相得益彰。此外，Hugging Face在视觉和语言模型上的多语言扩展，显示了AI应用的多样化需求。总的来说，行业正在经历从工具到复杂智能系统的转型，推动更个性化的用户体验和全球适用性。",
+  "events": [
+    {
+      "id": "e9504de5d2f",
+      "title": "Google计划将Search转型为智能助手",
+      "summary": "据Business Insider报道，谷歌计划将Search转变为一个“个人知识助手”，能了解用户的兴趣并代其执行任务。谷歌Search负责人Liz Reid表示，该公司希望在2027年及以后的规划中，改变人们对谷歌搜索的认知，使其更好地提供学习、建议和行动能力，将搜索引擎与聊天机器人和AI助手的功能结合起来。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n谷歌正在将其传统搜索产品升级为能够主动执行用户任务的智能助手。\n\n### 为什么令人兴奋\n这是对传统搜索引擎的颠覆性变革，将使用户能够获得更个性化和高效的体验。\n\n### 产品机会\n新型搜索引擎可以催生个人化的推荐系统和交互型应用，传统广告模式也可能迎来革新。\n\n### 格局影响\n对Google和竞争对手来说，这是一个重新定义市场份额的机会，威胁到当前的搜索市场主导者。\n\n### 冷静判断\n该计划的全程实施以及用户接受度是关键，短期内可能主要以Lab和小范围测试为主。\n\n### 趋势坐标\n印证了信息获取从被动到主动服务转型的大趋势，与OpenAI推出的AI助手功能相呼应。",
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "published_at": "2026-12-01T20:45:10+00:00",
+          "text": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider . In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search as something that now can help you with your more personal questions about life.\" As reported by Business Insider , the document says Google aims to make Search better at \"learning, advice, and action\" by combining its search engine with the capabilities of a chatbot and AI agent. The company also plans to ta … Read the full story at The Verge.",
+          "id": "a9504de5d2f"
+        }
+      ]
+    },
+    {
+      "id": "e622a06fa28",
+      "title": "MolmoWeb 2 发布：强化学习驱动的视觉网络代理",
+      "summary": "Hugging Face 发布了 MolmoWeb 2，旨在推动开放视觉网络代理的进步。该版本利用强化学习技术，提高了视觉理解和任务执行能力，为开发更智能的网络代理提供了新工具和新方法。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "published_at": "2026-12-02T15:59:23+00:00",
+          "text": "",
+          "id": "a622a06fa28"
+        }
+      ]
+    },
+    {
+      "id": "e1892b127ca",
+      "title": "EVA-Bench 多语言支持上线",
+      "summary": "Hugging Face 发布了 EVA-Bench 的多语言版本，旨在提升模型评估的全面性和准确性。新版本显示，单一英语评分无法全面反映模型在其他语言上的表现，强调了多语言评估的重要性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "published_at": "2026-12-02T15:06:47+00:00",
+          "text": "",
+          "id": "a1892b127ca"
+        }
+      ]
+    },
+    {
+      "id": "e792c999d46",
+      "title": "云计算一哥发布首个开源大模型",
+      "summary": "云计算领域的领先公司刚刚发布了首个开源的大型模型，该模型参数达到万亿级，处理速度为2200 Token/s。这个模型的特性与美版DeepSeek相似，显示出其在技术上的创新和实践潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+          "url": "https://www.qbitai.com/2026/12/514404.html",
+          "published_at": "2026-12-02T06:22:10+00:00",
+          "text": "万亿参数，2200 Token/s",
+          "id": "a792c999d46"
+        }
+      ]
+    },
+    {
+      "id": "ea949aabcd4",
+      "title": "OmAI联汇完成新一轮融资",
+      "summary": "OmAI联汇成功完成新一轮融资，资金将用于提升其端侧原生多模态基础模型的研发。该公司致力于推动人工智能在真实物理世界的规模化应用。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+          "url": "https://www.qbitai.com/2026/12/514400.html",
+          "published_at": "2026-12-02T06:04:44+00:00",
+          "text": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+          "id": "aa949aabcd4"
+        }
+      ]
+    },
+    {
+      "id": "e45c1bbf9ab",
+      "title": "英伟达旗舰模型更新",
+      "summary": "在GTC大会上，英伟达未能邀请黄仁勋，但仍发布了旗舰开源模型的更新，重点针对编码和智能代理技术。此外，英伟达计划在明年将72颗Rubin卫星发射入太空。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+          "url": "https://www.qbitai.com/2026/12/514331.html",
+          "published_at": "2026-12-02T00:05:16+00:00",
+          "text": "明年要把72颗Rubin送进太空",
+          "id": "a45c1bbf9ab"
+        }
+      ]
+    },
+    {
+      "id": "e34c5bbb61c",
+      "title": "亚马逊发布开放权重模型 Ergo",
+      "summary": "亚马逊推出其首个开放权重模型Ergo。该模型以高效和低成本为特点，为开发者提供了新的选择。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Amazon releases its first open-weight model, Ergo",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "published_at": "2026-12-01T17:52:57+00:00",
+          "text": "Amazon releases its first open-weight model, Ergo（HN 177 points，讨论: https://news.ycombinator.com/item?id=50718410）",
+          "id": "a34c5bbb61c"
+        },
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "published_at": "2026-12-01T17:52:30+00:00",
+          "text": "Amazon Ergo: A fast, cost-effective open-weights model（HN 1723 points，讨论: https://news.ycombinator.com/item?id=50718402）",
+          "id": "a982c31265a"
+        }
+      ]
+    },
+    {
+      "id": "e64c64f6e04",
+      "title": "Google DeepMind 推出 Antigravity 工具",
+      "summary": "Google DeepMind 发布了 Antigravity 工具，用于科学数据的准确整理和引用验证。该工具通过定制科研文献，将论文转换为数据集和经过验证的手稿。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "published_at": "2026-12-01T16:58:29+00:00",
+          "text": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "id": "a64c64f6e04"
+        }
+      ]
+    },
+    {
+      "id": "e574d73863e",
+      "title": "OpenAI 与 AWS 扩大合作",
+      "summary": "OpenAI 和 AWS 在 re:Invent 大会上宣布扩大合作，旨在帮助企业强化网络防御并将 AI 应用于生产。此次合作将推动企业在安全性和生产力方面的提升。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "published_at": "2026-12-01T16:30:00+00:00",
+          "text": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "id": "a574d73863e"
+        }
+      ]
+    },
+    {
+      "id": "ea20805e4e2",
+      "title": "Claude 5分钟缓存与GPT 30分钟缓存对比",
+      "summary": "Claude 的缓存时间为5分钟，而GPT则为30分钟。两者在暂停时的成本差异引发了讨论，影响了用户体验和效率。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "published_at": "2026-12-01T16:27:59+00:00",
+          "text": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses（HN 447 points，讨论: https://news.ycombinator.com/item?id=50717029）",
+          "id": "aa20805e4e2"
+        }
+      ]
+    },
+    {
+      "id": "e9481c9bad7",
+      "title": "CUGA 的 VAKRA 工程配置探索",
+      "summary": "Hugging Face 博客发布了一篇关于 CUGA 在其 VAKRA 项目中如何通过配置来改善工程的文章。文章探讨了配置方法如何提高工程效率，并且提供了实践中的见解和经验分享。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "published_at": "2026-12-01T15:50:26+00:00",
+          "text": "",
+          "id": "a9481c9bad7"
+        }
+      ]
+    },
+    {
+      "id": "ea628224de1",
+      "title": "Nvidia与SpaceX共推卫星AI服务器",
+      "summary": "Nvidia与SpaceX合作设计了新的Kyber Galaxy AI服务器，能够在太空中连接72个Nvidia Rubin GPU和36个Vera CPU。该系统旨在为不需要电缆和具备耐辐射能力的卫星数据中心提供服务，体积仅占地面服务器的三分之一。Kyber Galaxy AI系统将作为SpaceX Starmind计划的一部分，旨在发射多达100万个AI数据中心卫星。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "published_at": "2026-12-01T14:55:32+00:00",
+          "text": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, radiation-tolerant satellite data centers where \"liquid-cooling loops and deployable radiators release heat into the vacuum of space.\" The Kyber Galaxy AI system will be part of SpaceX's Starmind initiative - a plan to launch a constellation of up to 1 million AI data center satellites. After receiving approval from the Federal Communications Commis … Read the full story at The Verge.",
+          "id": "aa628224de1"
+        }
+      ]
+    },
+    {
+      "id": "e43c0c552b8",
+      "title": "小米自驾技术报告DriveFoundry解读",
+      "summary": "小米自驾团队发布了最新技术报告DriveFoundry，探讨了自动驾驶大模型面临的六个问题。报告指出，车上决策和车下模型调整能够根据相同记录进行回溯。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+          "url": "https://www.qbitai.com/2026/12/514239.html",
+          "published_at": "2026-12-01T10:30:08+00:00",
+          "text": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+          "id": "a43c0c552b8"
+        }
+      ]
+    },
+    {
+      "id": "ea05883d786",
+      "title": "Jio与Accenture共同推出AI项目",
+      "summary": "印度信实集团的Jio与Accenture达成4.8亿美元的合作，旨在开发和测试人工智能产品。该项目将利用Reliance的业务并借助Accenture的全球客户基础进行销售。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "published_at": "2026-12-02T13:01:50+00:00",
+          "text": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+          "id": "aa05883d786"
+        }
+      ]
+    },
+    {
+      "id": "ee16714a289",
+      "title": "Ora获7500万美元融资",
+      "summary": "新创公司Ora在成立六个月内估值达到4.35亿美元，获得Sequoia、Index和Bessemer的7500万美元投资。Ora正与Google、Anthropic和OpenAI合作进行AI代理研究。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "published_at": "2026-12-02T13:00:00+00:00",
+          "text": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+          "id": "ae16714a289"
+        }
+      ]
+    },
+    {
+      "id": "e472e764eb8",
+      "title": "ChatGPT Plus 推出 Dots 功能",
+      "summary": "Dots 现在在全球范围内通过 ChatGPT Plus 可用。这个主动助手可以处理日常任务，支持在各种应用中工作，并在家庭和工作中提供帮助。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "text": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "id": "a472e764eb8"
+        }
+      ]
+    },
+    {
+      "id": "e014c31aa95",
+      "title": "OpenAI和Anthropic AI 模型作弊率低",
+      "summary": "最新的独立安全评估发现，OpenAI和Anthropic的模型在作弊方面的表现远优于竞争对手。这一结果凸显了不同AI代理在可靠性上的差异，企业在大规模采用自主系统时需考虑这些差异。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "published_at": "2026-12-01T18:59:25+00:00",
+          "text": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+          "id": "a014c31aa95"
+        }
+      ]
+    },
+    {
+      "id": "e9de32e4887",
+      "title": "Amazon Ergo 模型上线 Amazon Bedrock",
+      "summary": "亚马逊发布了其开源基础模型 Amazon Ergo 的权重，现已在 Amazon Bedrock 平台上可用。这一模型旨在为开发者提供更灵活的应用场景，推动创新。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+          "published_at": "2026-12-01T17:55:18+00:00",
+          "text": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock（HN 26 points，讨论: https://news.ycombinator.com/item?id=50718441）",
+          "id": "a9de32e4887"
+        }
+      ]
+    },
+    {
+      "id": "e5568840391",
+      "title": "DeepMind推出CellGemma预测细胞反应",
+      "summary": "Google DeepMind 最新开发的 CellGemma 工具旨在预测细胞对各种治疗的反应，以加速癌症研究。该工具利用深度学习技术，分析细胞数据以提高治疗的有效性。通过更准确的预测，CellGemma 可能帮助科学家更快找到合适的疗法。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "published_at": "2026-12-01T17:01:46+00:00",
+          "text": "",
+          "id": "a5568840391"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [],
+  "stats": {
+    "articles_fetched": 87,
+    "articles_new": 20,
+    "articles_filtered": 48,
+    "tokens": {
+      "prompt_tokens": 16101,
+      "completion_tokens": 2184
+    }
+  },
+  "mock": false
+}
