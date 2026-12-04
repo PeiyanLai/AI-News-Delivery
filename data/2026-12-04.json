@@ -1,298 +1,32 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:53:50+08:00",
-  "briefing": "今日导读：雷德蒙德警方秘密实施 AI 监控引发隐私担忧，而 Google 推出的 Pillowfort 游戏制作工具展示了与 AI 的协同创作潜力。高盛报告指出 AI 已对美国就业市场产生影响，暗示着其对产业结构的长期改变。",
-  "highlights": "今日看点：Google 推出的 Pillowfort 工具表明 AI 在创意产业中的应用正在扩展，而高盛的报告则指出 AI 对传统就业市场的影响愈加显著。两者结合反映了 AI 技术正在从增加生产力到直接改变行业面貌的转变。另一方面，雷德蒙德警方的秘密 AI 监控项目再次引发对隐私和公共安全之间平衡的广泛讨论，显现出科技应用中合规和透明度的重要性。",
+  "generated_at": "2026-12-04T19:20:48+08:00",
+  "briefing": "今日导读：豆包推出AI同事，目标提升团队协作效率。AICon北京2026聚焦AI在企业生产中的应用，提供全面工程方案。Poke-Aurora位居Robocurve榜首，彰显新创项目潜力。Qwen4 35B A3B模型发布，提高AI分析能力。",
+  "highlights": "今日看点：豆包的AI同事上线，标志着AI技术在企业协作中的进一步应用，与AICon北京2026的主题形成呼应，强调了AI在生产系统中的整合重要性。Poke-Aurora的成功显示了创业项目在AI领域的创新潜力，而Qwen4 35B A3B的发布则持续推动AI模型的技术进步。这些发展反映出AI在企业和创业领域的不断深化应用与创新。",
   "events": [
     {
-      "id": "e6749498c72",
-      "title": "雷德蒙德警方秘密实施AI监控",
-      "summary": "雷德蒙德警方悄然实施了一项基于人工智能的监控系统。该项目旨在进行大规模的监控，但并未公开透明地告知公众。",
+      "id": "e4e882dc0d9",
+      "title": "豆包工作AI同事上线",
+      "summary": "豆包正式推出一款AI同事，供团队共享使用。该AI能够进通讯录和走审批流程，以提升团队协作效率。",
       "tier": "must_read",
-      "insight": "### 一句话本质\n雷德蒙德警方秘密实施了一套 AI 监控系统，未公开透明。\n\n### 为什么令人兴奋\n揭示了 AI 技术在公共安全领域的潜在应用，但也引起隐私问题担忧。\n\n### 产品机会\n监控系统的透明化和隐私合规工具将会有市场空间。\n\n### 格局影响\n政府和科技公司需在隐私和安全之间找到平衡，增加合规工具和咨询需求。\n\n### 冷静判断\n此系统更多是示范性，尚未大规模部署使用，需进一步评估影响。\n\n### 趋势坐标\n关联科技与公共政策领域近期的发展，关注透明实践需求增加。",
+      "insight": "### 一句话本质\n豆包推出的AI同事是面向团队协作的共享工具，集成通讯录和审批功能。\n\n### 为什么令人兴奋\n这样的AI集成可能提高团队效率，简化沟通和审批流程，特别是在复杂组织中。\n\n### 产品机会\n可开发用于行业特定流程优化的AI同事，如医疗、制造业。\n\n### 格局影响\n类似产品将挑战Slack和Microsoft Teams等现有协作平台，加速AI在协作工具中的普及。\n\n### 冷静判断\n目前仍需关注实际用户反馈，评估AI与现有系统的兼容性与用户接受度。\n\n### 趋势坐标\n与全球数字化转型和远程办公潮流一致，呼应近期项目如Automattic收购AI设计工具Miles。",
       "articles": [
         {
-          "source_id": "hackernews",
-          "source_name": "Hacker News",
-          "category": "英文社区",
-          "title": "Redmond WA Police secretly implemented AI mass surveillance",
-          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-          "published_at": "2026-12-03T20:58:47+00:00",
-          "text": "Redmond WA Police secretly implemented AI mass surveillance（HN 51 points，讨论: https://news.ycombinator.com/item?id=50752383）",
-          "id": "a6749498c72"
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+          "url": "https://www.qbitai.com/2026/12/514978.html",
+          "published_at": "2026-12-04T06:30:35+00:00",
+          "text": "全组共用一个AI同事，超丝滑！",
+          "id": "a4e882dc0d9"
         }
       ]
     },
     {
-      "id": "efedddc2226",
-      "title": "Google推出AI游戏制作工具Pillowfort",
-      "summary": "Google宣布推出一款名为Pillowfort的实验性AI游戏制作工具，旨在实现与AI的“共同创作”。该工具基于Gemini 4模型，可让用户创建、迭代和发布2D和3D游戏，目前已有Ustwo和Plai等工作室使用该工具开发游戏。",
-      "tier": "must_read",
-      "insight": "### 一句话本质\nGoogle 发布了新的 AI 工具，Pillowfort，用于协同完成游戏设计。\n\n### 为什么令人兴奋\n这代表了 AI 在创意领域的深度参与，允许更广泛的用户共同设计原创游戏。\n\n### 产品机会\n为游戏设计新人提供友好工具，并简化小型团队的开发流程。\n\n### 格局影响\nGoogle 在游戏开发工具领域的影响力增加，可能补足其在 AI 驱动设计工具市场的短板。\n\n### 冷静判断\n目前仅为实验性工具，普及需验证实际设计效果。\n\n### 趋势坐标\n符合 AI 向各领域渗透的趋势，尤其是增强用户创造力的工具开发。",
-      "articles": [
-        {
-          "source_id": "theverge_ai",
-          "source_name": "The Verge AI",
-          "category": "英文媒体",
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "published_at": "2026-12-03T18:00:00+00:00",
-          "text": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post . Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games. Here's what's available with Pillowfort today, per Google: Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn ske … Read the full story at The Verge.",
-          "id": "afedddc2226"
-        }
-      ]
-    },
-    {
-      "id": "e157dc7ef05",
-      "title": "高盛称AI已影响美国就业市场",
-      "summary": "高盛报告显示，人工智能在美国就业市场开始显现影响，部分职位可能受到威胁。尽管具体数据尚未披露，但迹象表明AI技术正在逐步改变工作景观。",
-      "tier": "must_read",
-      "insight": "### 一句话本质\n高盛报告指出 AI 正在逐步改变美国就业市场，但尚未提供具体数据。\n\n### 为什么令人兴奋\nAI 应用开始对就业形成实质性影响，提示未来经济结构转型可能。\n\n### 产品机会\n可以开发培训和再就业计划，帮助因 AI 而被取代的劳动力转型。\n\n### 格局影响\n各行业可能加速自动化进程，推动对人力资源市场的重新配置。\n\n### 冷静判断\n虽然影响已现，但尚需量化数据支撑分析结论。\n\n### 趋势坐标\n映射出科技对劳动力市场的长期冲击，与制造领域的自动化技术发展相关。",
-      "articles": [
-        {
-          "source_id": "hackernews",
-          "source_name": "Hacker News",
-          "category": "英文社区",
-          "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-          "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-          "published_at": "2026-12-03T17:59:50+00:00",
-          "text": "Goldman Sachs is seeing the first signs of AI taking American jobs（HN 91 points，讨论: https://news.ycombinator.com/item?id=50749819）",
-          "id": "a157dc7ef05"
-        }
-      ]
-    },
-    {
-      "id": "e27013ee30f",
-      "title": "Prelude 9B 开放欧洲模型",
-      "summary": "Prelude 9B 是一个新发布的开放源代码模型，旨在为欧洲开发者提供更好的 AI 工具。这一模型的开放使得开发者可以使用和修改它，以适应不同的业务需求。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "hackernews",
-          "source_name": "Hacker News",
-          "category": "英文社区",
-          "title": "Prelude 9B open European model",
-          "url": "https://openeurollm.eu/blog/prelude-announcement",
-          "published_at": "2026-12-03T17:32:51+00:00",
-          "text": "Prelude 9B open European model（HN 585 points，讨论: https://news.ycombinator.com/item?id=50749376）",
-          "id": "a27013ee30f"
-        }
-      ]
-    },
-    {
-      "id": "ec794660dc5",
-      "title": "Molmo 3：开创3D理解新局",
-      "summary": "Hugging Face发布了Molmo 3，这是一个开放的视觉语言模型，旨在增强3D理解和定位能力。该模型结合了先进的图像处理技术，能够更好地理解和处理复杂的视觉场景。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "hf_blog",
-          "source_name": "Hugging Face Blog",
-          "category": "官方",
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
-          "published_at": "2026-12-03T15:55:32+00:00",
-          "text": "",
-          "id": "ac794660dc5"
-        }
-      ]
-    },
-    {
-      "id": "e386f9e1a00",
-      "title": "MiniMax-M4：开放权重的多模态模型",
-      "summary": "MiniMax-M4 是一款开放权重、原生多模态的专家模型（Mixture-of-Experts，MoE）。该模型支持多种输入和输出类型，旨在提升模型的灵活性和应用范围。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "hackernews",
-          "source_name": "Hacker News",
-          "category": "英文社区",
-          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-          "published_at": "2026-12-03T15:52:34+00:00",
-          "text": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model（HN 347 points，讨论: https://news.ycombinator.com/item?id=50747624）",
-          "id": "a386f9e1a00"
-        }
-      ]
-    },
-    {
-      "id": "e8bf746c01f",
-      "title": "Dew推出新浏览器，支持AI代理",
-      "summary": "Dew发布了一款新浏览器，作为Arc的替代品，目前仅在Mac上可用，未来计划支持Linux和Windows。这款浏览器集成了AI代理功能。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "techcrunch_ai",
-          "source_name": "TechCrunch AI",
-          "category": "英文媒体",
-          "title": "Dew’s new web browser is an Arc alternative with AI agents",
-          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-          "published_at": "2026-12-03T15:17:42+00:00",
-          "text": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-          "id": "a8bf746c01f"
-        }
-      ]
-    },
-    {
-      "id": "eb76bbd0cca",
-      "title": "Automattic 收购 AI 设计工具 Miles",
-      "summary": "Automattic 收购了由 Andy Peatling 开发的 AI 设计工具 Miles。Peatling 曾创办的初创公司 BuddyPress 也被 Automattic 收购。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "techcrunch_ai",
-          "source_name": "TechCrunch AI",
-          "category": "英文媒体",
-          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-          "published_at": "2026-12-03T14:20:33+00:00",
-          "text": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-          "id": "ab76bbd0cca"
-        }
-      ]
-    },
-    {
-      "id": "ecf4c73d793",
-      "title": "Intuit 与 OpenAI 合作推出 NightFalcon",
-      "summary": "Intuit 和 OpenAI 联手开发了 NightFalcon，以整合 Intuit 的商业背景和 OpenAI 的网络安全能力。该工具旨在自动化调查流程并指导补救措施，从而提高复杂工作流程的安全性。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "openai_blog",
-          "source_name": "OpenAI Blog",
-          "category": "官方",
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "url": "https://openai.com/business/customer-stories/intuit",
-          "published_at": "2026-12-03T14:00:00+00:00",
-          "text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-          "id": "acf4c73d793"
-        }
-      ]
-    },
-    {
-      "id": "eec02305e0a",
-      "title": "OpenAI 测量对齐的方法",
-      "summary": "OpenAI 通过静态评估、训练和部署监控以及对抗审计来测量模型的对齐程度。文章解释了每种方法所能揭示的信息及其局限性。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "openai_blog",
-          "source_name": "OpenAI Blog",
-          "category": "官方",
-          "title": "How we measure alignment",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "published_at": "2026-12-03T12:00:00+00:00",
-          "text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "id": "aec02305e0a"
-        }
-      ]
-    },
-    {
-      "id": "e73df32e1d0",
-      "title": "技术巨头呼吁升级先进加密标准",
-      "summary": "一联盟主要美国科技公司正在推动组织迅速采纳先进的加密标准，支持美国政府在AI带来的威胁下增强保护措施。该联合声明由亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和Oracle发布，源于美国国家安全局对加密系统面临的重大威胁的警告。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "theverge_ai",
-          "source_name": "The Verge AI",
-          "category": "英文媒体",
-          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-          "published_at": "2026-12-03T10:28:30+00:00",
-          "text": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from the US National Security Agency (NSA) regarding unspecified \"recent discoveries\" that pose a \"significant threat to cryptographic systems\" that currently protect sensitive data and infrastructure. Here's the full statement shared by the coalition of tech companies: \"We strongly … Read the full story at The Verge.",
-          "id": "a73df32e1d0"
-        }
-      ]
-    },
-    {
-      "id": "e94e1925493",
-      "title": "Leave a Nest CIO 用 AI 发现错误",
-      "summary": "Leave a Nest 的首席信息官乔治·吉田在一次研讨会前一天使用其 AI 工具检测到一个过时的幻灯片。此外，他的 AI 工具还帮助他在 Slack 上处理 IT 请求。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "openai_blog",
-          "source_name": "OpenAI Blog",
-          "category": "官方",
-          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
-          "published_at": "2026-12-02T20:00:00+00:00",
-          "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "id": "a94e1925493"
-        }
-      ]
-    },
-    {
-      "id": "e4dbdfaaab6",
-      "title": "Perplexity 遭遇自驾 AI 黑客攻击",
-      "summary": "Perplexity 遭受了一次网络攻击，攻击者试图利用开源工具 Cairn 来窃取代币。Cairn 工具与广泛使用的 Artex 黑客工具相似。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "techcrunch_ai",
-          "source_name": "TechCrunch AI",
-          "category": "英文媒体",
-          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-          "published_at": "2026-12-02T19:29:16+00:00",
-          "text": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-          "id": "a4dbdfaaab6"
-        }
-      ]
-    },
-    {
-      "id": "e1386aadd75",
-      "title": "Google 推出 Gemini 4 Live 语音模型",
-      "summary": "谷歌推出了 Gemini 4 Live，这是其最新的语音 AI 模型，能够比前一代快三倍。此次更新还推出了“主动视频”选项，让 AI 聊天机器人能够分析实时摄像头画面，及时提醒用户环境变化。Aira 服务已经在测试这一功能，以描述用户周围环境并识别进入画面的物体。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "theverge_ai",
-          "source_name": "The Verge AI",
-          "category": "英文媒体",
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "published_at": "2026-12-02T19:01:43+00:00",
-          "text": "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service that connects blind or low-vision users with people who can remotely interpret visual information, is already testing Gemini 4 Live's proactive video feature to describe a user's surroundings and identify objects as they enter the frame. The feature is currently av … Read the full story at The Verge.",
-          "id": "a1386aadd75"
-        }
-      ]
-    },
-    {
-      "id": "e8aac28745f",
-      "title": "AI 落地需优化组织设计",
-      "summary": "一篇文章探讨了人工智能（AI）在企业中的采用与组织设计之间的关系。文章指出，成功的 AI 采用需要 rethink 组织结构和流程，以更好地支持 AI 的整合与应用。",
-      "tier": "worth_reading",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "hackernews",
-          "source_name": "Hacker News",
-          "category": "英文社区",
-          "title": "AI adoption is an org design problem",
-          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-          "published_at": "2026-12-02T18:22:32+00:00",
-          "text": "AI adoption is an org design problem（HN 187 points，讨论: https://news.ycombinator.com/item?id=50733215）",
-          "id": "a8aac28745f"
-        }
-      ]
-    },
-    {
-      "id": "eb017f4cf0e",
-      "title": "马斯克AI直播打《暗黑4》",
-      "summary": "马斯克的AI利用“FSD”技术进行直播，代替人类玩家进行《暗黑4》的游戏。这一创新展示了AI在自动驾驶之外的应用，标志着人类不在时AI也能参与娱乐活动。",
+      "id": "edef8fc7d9b",
+      "title": "AICon 北京 2026 即将开幕",
+      "summary": "AICon 北京 2026 将聚焦 AI 在企业生产系统中的应用，设置 13 大专题，进行 58 场演讲，探讨 Agent 落地生产的实际问题。这将为 AI 技术在各行业的整合提供全面的工程地图。",
       "tier": "worth_reading",
       "insight": null,
       "articles": [
@@ -300,18 +34,75 @@
           "source_id": "qbitai",
           "source_name": "量子位",
           "category": "中文媒体",
-          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-          "url": "https://www.qbitai.com/2026/12/514522.html",
-          "published_at": "2026-12-02T13:14:04+00:00",
-          "text": "人类不在，AI先替老马小播（ber）一会儿～",
-          "id": "ab017f4cf0e"
+          "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+          "url": "https://www.qbitai.com/2026/12/514926.html",
+          "published_at": "2026-12-04T03:57:24+00:00",
+          "text": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+          "id": "adef8fc7d9b"
+        }
+      ]
+    },
+    {
+      "id": "ee374fecbba",
+      "title": "Poke-Aurora 登顶 Robocurve 榜单",
+      "summary": "来自破壳机器人的 Poke-Aurora 在 Robocurve 的具身模型实测榜上排名第一。许华哲的创业项目取得了显著成就。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+          "url": "https://www.qbitai.com/2026/12/514914.html",
+          "published_at": "2026-12-04T03:23:36+00:00",
+          "text": "许华哲创业最新交卷",
+          "id": "ae374fecbba"
+        }
+      ]
+    },
+    {
+      "id": "e9eceaffa56",
+      "title": "Qwen4 35B A3B 发布",
+      "summary": "Qwen4 35B A3B 是最新发布的人工智能模型，凭借其 35 亿个参数，旨在提高人工智能的分析能力。该模型将在多个领域中应用，包括自然语言处理和数据分析。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Qwen4 35B A3B – Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "published_at": "2026-12-04T02:55:06+00:00",
+          "text": "Qwen4 35B A3B – Artificial Analysis（HN 30 points，讨论: https://news.ycombinator.com/item?id=50755775）",
+          "id": "a9eceaffa56"
+        }
+      ]
+    },
+    {
+      "id": "e490cd42427",
+      "title": "腾讯Apexio-1.0发布",
+      "summary": "腾讯发布了具身智能最新成果Apexio-1.0。该系统将认知成本降低74%，长程任务成功率达到95%。它实现了认知与“感知行动”的高效协作。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+          "url": "https://www.qbitai.com/2026/12/514888.html",
+          "published_at": "2026-12-04T01:39:44+00:00",
+          "text": "让认知与“感知行动”高效协作",
+          "id": "a490cd42427"
         }
       ]
     },
     {
       "id": "e276e5717ea",
-      "title": "过渡到后量子密码学的联合声明",
-      "summary": "多家科技公司联合发布声明，表示将共同推动过渡到后量子密码学标准。该声明强调了应对量子计算带来的安全威胁的重要性，呼吁行业内协作以实施新技术。",
+      "title": "联合声明：过渡到后量子密码学",
+      "summary": "多家公司联合发布声明，宣布将过渡到后量子密码学。该举措旨在应对未来量子计算技术对当前加密系统的威胁，确保数据安全。",
       "tier": "worth_reading",
       "insight": null,
       "articles": [
@@ -329,8 +120,8 @@
     },
     {
       "id": "e35d32d7df6",
-      "title": "Anthropic 推出安全新措施",
-      "summary": "Anthropic 公司发布了一项针对其 AI 系统的新安全措施，旨在提高用户数据保护和隐私安全。该措施包括对模型行为的监控和改进，确保其符合更高的伦理标准。",
+      "title": "Anthropic 发布新安全框架",
+      "summary": "Anthropic 推出了一个新的安全框架，旨在改进 AI 系统的安全性。该框架将全新的技术和策略结合在一起，以增强 AI 的透明性和可靠性。",
       "tier": "worth_reading",
       "insight": null,
       "articles": [
@@ -347,9 +138,256 @@
       ]
     },
     {
+      "id": "e6adc200fb4",
+      "title": "辞去大科技公司投身AI创业",
+      "summary": "一名曾在大型科技公司工作的工程师选择离职，致力于与人工智能相关的创业项目。他希望利用AI技术开发创新产品，并在这一领域取得突破。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "I quit big tech to build with AI",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "published_at": "2026-12-04T00:55:48+00:00",
+          "text": "I quit big tech to build with AI（HN 624 points，讨论: https://news.ycombinator.com/item?id=50754860）",
+          "id": "a6adc200fb4"
+        }
+      ]
+    },
+    {
+      "id": "edbb2285f26",
+      "title": "Qwen 4：前沿设备智能发布",
+      "summary": "Hugging Face 发布了最新的 Qwen 4 模型，旨在提供更高效的设备端智能。该模型具有先进的推理能力，能够实现更快的处理和更少的能耗。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "published_at": "2026-12-04T00:00:00+00:00",
+          "text": "",
+          "id": "adbb2285f26"
+        }
+      ]
+    },
+    {
+      "id": "e6749498c72",
+      "title": "雷德蒙德警方秘密实施 AI 监控",
+      "summary": "雷德蒙德警察局在未公开的情况下实施了人工智能大规模监控系统。这项技术的引入引发了公众对隐私及透明度的担忧。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Redmond WA Police secretly implemented AI mass surveillance",
+          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+          "published_at": "2026-12-03T20:58:47+00:00",
+          "text": "Redmond WA Police secretly implemented AI mass surveillance（HN 51 points，讨论: https://news.ycombinator.com/item?id=50752383）",
+          "id": "a6749498c72"
+        }
+      ]
+    },
+    {
+      "id": "efedddc2226",
+      "title": "谷歌推出AI游戏制作工具Pillowfort",
+      "summary": "谷歌宣布推出一款名为Pillowfort的实验性AI游戏制作工具，旨在实现与AI的“共同创作”。该工具基于Gemini 4模型，允许用户构建、迭代和发布2D及3D游戏。一些工作室，包括Ustwo和Plai，已经使用Pillowfort开发了游戏。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "published_at": "2026-12-03T18:00:00+00:00",
+          "text": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post . Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games. Here's what's available with Pillowfort today, per Google: Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn ske … Read the full story at The Verge.",
+          "id": "afedddc2226"
+        }
+      ]
+    },
+    {
+      "id": "e157dc7ef05",
+      "title": "高盛报告：AI初显美国岗位影响",
+      "summary": "高盛表示，人工智能开始对美国工作岗位产生影响，出现了相关的初步迹象。该报告指出，自动化可能会取代一些传统岗位，影响雇佣市场的结构。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+          "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+          "published_at": "2026-12-03T17:59:50+00:00",
+          "text": "Goldman Sachs is seeing the first signs of AI taking American jobs（HN 91 points，讨论: https://news.ycombinator.com/item?id=50749819）",
+          "id": "a157dc7ef05"
+        }
+      ]
+    },
+    {
+      "id": "e27013ee30f",
+      "title": "Prelude 9B 欧洲模型开源",
+      "summary": "Prelude 9B 是一个新发布的欧洲开源模型，旨在推动人工智能技术的发展。该模型以创新的架构和强大的性能为特点，促进开发者和研究者的合作与创新。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Prelude 9B open European model",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "published_at": "2026-12-03T17:32:51+00:00",
+          "text": "Prelude 9B open European model（HN 585 points，讨论: https://news.ycombinator.com/item?id=50749376）",
+          "id": "a27013ee30f"
+        }
+      ]
+    },
+    {
+      "id": "ec794660dc5",
+      "title": "Molmo 3：新开放视觉语言模型",
+      "summary": "Hugging Face 发布了 Molmo 3，这是一个增强 3D 理解和定位的开放视觉语言模型。该模型旨在提升计算机对三维场景的理解能力，支持多种语言任务和应用。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "published_at": "2026-12-03T15:55:32+00:00",
+          "text": "",
+          "id": "ac794660dc5"
+        }
+      ]
+    },
+    {
+      "id": "e386f9e1a00",
+      "title": "MiniMax-M4：开放权重的MoE模型",
+      "summary": "MiniMax-M4是一种具有开放权重的多模态混合专家（MoE）模型。该模型原生支持多模态数据处理，旨在提升模型的表现和效率。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "published_at": "2026-12-03T15:52:34+00:00",
+          "text": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model（HN 347 points，讨论: https://news.ycombinator.com/item?id=50747624）",
+          "id": "a386f9e1a00"
+        }
+      ]
+    },
+    {
+      "id": "e8bf746c01f",
+      "title": "Dew推出新浏览器，支持AI代理",
+      "summary": "Dew的新浏览器是Arc的替代品，现仅在Mac上提供服务，未来计划支持Linux和Windows系统。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Dew’s new web browser is an Arc alternative with AI agents",
+          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+          "published_at": "2026-12-03T15:17:42+00:00",
+          "text": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+          "id": "a8bf746c01f"
+        }
+      ]
+    },
+    {
+      "id": "eb76bbd0cca",
+      "title": "Automattic 收购 AI 设计工具 Miles",
+      "summary": "Automattic 在进行内部重组的过程中，收购了名为 Miles 的 AI 设计工具。该工具由 Andy Peatling 开发，他的前一创业项目 BuddyPress 也曾被 Automattic 收购。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+          "published_at": "2026-12-03T14:20:33+00:00",
+          "text": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+          "id": "ab76bbd0cca"
+        }
+      ]
+    },
+    {
+      "id": "ecf4c73d793",
+      "title": "Intuit 与 OpenAI 推出 NightFalcon",
+      "summary": "Intuit 和 OpenAI 联手开发了 NightFalcon，旨在确保复杂工作流程的安全性。该系统结合了 Intuit 的商业背景和 OpenAI 的网络能力，以自动化调查和指导补救措施。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "published_at": "2026-12-03T14:00:00+00:00",
+          "text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "id": "acf4c73d793"
+        }
+      ]
+    },
+    {
+      "id": "e7d7be16324",
+      "title": "Claude攻克希尔伯特空间难题",
+      "summary": "Claude团队成功解决了希尔伯特空间中的不变子空间问题，这一数学悬案困扰了研究者数十年。此成果可能对量子计算和数学领域产生深远影响。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+          "url": "https://www.qbitai.com/2026/12/514860.html",
+          "published_at": "2026-12-03T13:41:53+00:00",
+          "text": "",
+          "id": "a7d7be16324"
+        }
+      ]
+    },
+    {
+      "id": "eec02305e0a",
+      "title": "OpenAI 测量对齐的方法",
+      "summary": "OpenAI 介绍了对齐测量的方法，包括静态评估、训练和部署期间监控以及对抗审计。每种方法揭示了其独特的信息，同时也存在一定的局限性。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "published_at": "2026-12-03T12:00:00+00:00",
+          "text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "id": "aec02305e0a"
+        }
+      ]
+    },
+    {
       "id": "e8b4d9464aa",
       "title": "荷兰公司起诉OpenAI索赔1.55亿欧元",
-      "summary": "一家荷兰公司对OpenAI提起诉讼，要求赔偿1.55亿欧元，并要求将其数据从ChatGPT中删除。该诉讼涉及公司对其数据使用的不满。",
+      "summary": "荷兰一家公司对OpenAI提起诉讼，要求赔偿1.55亿欧元，并要求将其数据从ChatGPT中移除。该公司认为其数据未经授权被使用。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -367,8 +405,8 @@
     },
     {
       "id": "e66a22631f3",
-      "title": "Pillsbury 重新思考法律知识管理",
-      "summary": "Pillsbury 的首席 AI 官 Oz Benamram 解释了 AI 如何帮助律师利用公司以往的工作成果，同时保持法律判断的自主权。该措施旨在提升法律服务的效率和质量。",
+      "title": "Pillsbury 重新思考法律知识访问",
+      "summary": "Pillsbury 的首席 AI 官 Oz Benamram 解释了如何利用 AI 帮助律师引入公司的过去工作，同时保持法律判断在律师手中。该举措旨在优化法律服务的获取方式。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -386,8 +424,8 @@
     },
     {
       "id": "e89c5d2b005",
-      "title": "VisionPsy2：开启子10亿模型新篇",
-      "summary": "Hugging Face 发布了新模型 VisionPsy2，旨在推动设备上的视觉语言模型（VLM）发展，并将模型规模降低至1亿参数以下。该模型在本地设备上实现高效推理，具有较低的计算需求和更快的响应速度。",
+      "title": "Hugging Face 发布 VisionPsy2",
+      "summary": "Hugging Face 发布了 VisionPsy2，这是一个旨在推动低于10亿参数的移动视觉语言模型（VLM）。该模型在资源受限的设备上进行优化，旨在提升人工智能的应用灵活性与效率。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -405,8 +443,8 @@
     },
     {
       "id": "e4edb720a32",
-      "title": "上海创智学院：千亿级开源基模",
-      "summary": "上海创智学院的学生们通过零基础训练，成功开发出千亿级的开源基础模型，跻身300B量级的第一梯队。",
+      "title": "上海创智学院训练千亿级基模",
+      "summary": "上海创智学院的一群学生成功从零训练出千亿级开源基模，跻身300B量级的第一梯队。这一成就标志着该学院在量子计算及人工智能领域的最新进展。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -423,28 +461,9 @@
       ]
     },
     {
-      "id": "e5a42bf573f",
-      "title": "太初元碁与北航杭研院合作建实验室",
-      "summary": "太初元碁与北京航空航天大学杭州研究院在浙江杭州共同揭牌成立异构智能计算联合实验室。该实验室将专注于异构智能计算技术的研究与应用。",
-      "tier": "skim",
-      "insight": null,
-      "articles": [
-        {
-          "source_id": "qbitai",
-          "source_name": "量子位",
-          "category": "中文媒体",
-          "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-          "url": "https://www.qbitai.com/2026/12/514527.html",
-          "published_at": "2026-12-03T02:25:05+00:00",
-          "text": "异构智能计算联合实验室在浙江杭州正式揭牌",
-          "id": "a5a42bf573f"
-        }
-      ]
-    },
-    {
       "id": "ec0176f3944",
-      "title": "桑德斯宣告AI为国家紧急状态",
-      "summary": "桑德斯参议员宣称人工智能为“国家紧急状态”，并呼吁国会采取措施以“防止人类灾难”。这一警告正值Nvidia CEO Jensen Huang在国会作证之际，AI问题在华盛顿备受关注。",
+      "title": "桑德斯宣布AI国家紧急状态",
+      "summary": "参议员桑德斯宣称人工智能为“国家紧急状态”，呼吁国会采取措施以防止人类灾难。此警告在Nvidia首席执行官黄仁勋向立法者作证的背景下提出。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -472,8 +491,8 @@
     },
     {
       "id": "e902bface95",
-      "title": "后量子 WireGuard 更新",
-      "summary": "消息称，WireGuard 正在推出后量子版本和新版本 WireGuard v2。此外，人工智能领域的最新发现仍在持续涌现，推动了相关技术的进步。",
+      "title": "Post Quantum WireGuard 更新",
+      "summary": "Post Quantum WireGuard 及 WireGuard v2 正在开发中，同时有多项 AI 发现正在进行。这一系列创新旨在提高数据安全性和加速加密技术的演进。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -491,8 +510,8 @@
     },
     {
       "id": "e5f2d4c92d9",
-      "title": "AI 人格权利的法律与伦理问题",
-      "summary": "一篇关于 AI 人格（AI Personhood）的文章探讨了与此相关的法律、伦理和科学问题。文章指出，赋予 AI 人格可能引发一系列复杂的法律纠纷和伦理挑战。这一讨论涉及到如何界定 AI 的权利及其在社会中的地位。",
+      "title": "AI 人格权利的法律伦理问题",
+      "summary": "一项关于人工智能人格权利的探讨指出，AI 可能面临法律、伦理和科学方面的问题。报告详细分析了何为 AI 的人格权利，以及实现这些权利所需的条件和挑战。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -510,8 +529,8 @@
     },
     {
       "id": "ede23576704",
-      "title": "呼吁发布内部模型",
-      "summary": "讨论者认为，Anthropic 和 OpenAI 应该公开它们的秘密内部模型。这一举措可能促进行业透明度和创新。",
+      "title": "呼吁Anthropic与OpenAI发布内部模型",
+      "summary": "有评论认为，Anthropic和OpenAI应当公开其内部的秘密模型。这样可以促进技术的透明性和研究的进步。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -528,9 +547,28 @@
       ]
     },
     {
+      "id": "e94e1925493",
+      "title": "Leave a Nest CIO 利用 dot 发现问题",
+      "summary": "Leave a Nest 的首席信息官 George Yoshida 在研讨会前一天通过他的 dot 发现了一张过时的幻灯片。该工具还帮助他管理 Slack 中的 IT 请求。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "id": "a94e1925493"
+        }
+      ]
+    },
+    {
       "id": "ef2921a4160",
-      "title": "OpenAI 研究前沿智能需求",
-      "summary": "OpenAI 经济研究分析了企业对前沿推理模型的使用情况，表明这种需求正在增长。研究还探讨了不同职位和能力下，模型使用的差异。",
+      "title": "OpenAI 前沿智能需求增长",
+      "summary": "OpenAI 经济研究探讨了企业对前沿推理模型的使用情况，及其在不同角色和能力中的差异。研究显示，企业在各个业务领域中越来越多地应用这些智能模型。",
       "tier": "skim",
       "insight": null,
       "articles": [
@@ -543,6 +581,63 @@
           "published_at": "2026-12-02T20:00:00+00:00",
           "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
           "id": "af2921a4160"
+        }
+      ]
+    },
+    {
+      "id": "e1386aadd75",
+      "title": "Google 发布 Gemini 4 Live 语音模型",
+      "summary": "Google 推出了最新的 Gemini 4 Live 语音 AI 模型，响应速度比前一代快三倍。公司还向开发者推出了“主动视频”选项，允许 AI 聊天机器人分析实时摄像头画面，并在画面发生变化时提醒用户。Aira 服务目前正在测试这一功能，以帮助视障用户描述周围环境并识别进入画面的物体。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "published_at": "2026-12-02T19:01:43+00:00",
+          "text": "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service that connects blind or low-vision users with people who can remotely interpret visual information, is already testing Gemini 4 Live's proactive video feature to describe a user's surroundings and identify objects as they enter the frame. The feature is currently av … Read the full story at The Verge.",
+          "id": "a1386aadd75"
+        }
+      ]
+    },
+    {
+      "id": "e8aac28745f",
+      "title": "AI 采纳是组织设计问题",
+      "summary": "一篇关于AI采纳的报道指出，AI在组织中的成功应用不仅仅是技术问题，更是组织设计的挑战。有效的组织结构是确保AI技术能够被充分利用的关键因素。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI adoption is an org design problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "published_at": "2026-12-02T18:22:32+00:00",
+          "text": "AI adoption is an org design problem（HN 187 points，讨论: https://news.ycombinator.com/item?id=50733215）",
+          "id": "a8aac28745f"
+        }
+      ]
+    },
+    {
+      "id": "eb017f4cf0e",
+      "title": "马斯克AI在《暗黑4》直播",
+      "summary": "马斯克的AI使用FSD技术进行《暗黑4》的直播，展现了自动驾驶的应用新场景。人类主播缺席，AI代替进行了游戏直播。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+          "url": "https://www.qbitai.com/2026/12/514522.html",
+          "published_at": "2026-12-02T13:14:04+00:00",
+          "text": "人类不在，AI先替老马小播（ber）一会儿～",
+          "id": "ab017f4cf0e"
         }
       ]
     }
@@ -563,12 +658,12 @@
     "Google DeepMind"
   ],
   "stats": {
-    "articles_fetched": 93,
-    "articles_new": 29,
-    "articles_filtered": 34,
+    "articles_fetched": 80,
+    "articles_new": 34,
+    "articles_filtered": 22,
     "tokens": {
-      "prompt_tokens": 18736,
-      "completion_tokens": 3389
+      "prompt_tokens": 20045,
+      "completion_tokens": 3611
     }
   },
   "mock": false
