@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T11:56:58+08:00",
+  "briefing": "今日AI行业资讯，OpenAI的两个数学新发现可能改变数学领域基本假设。同时，OpenAI向情报界披露量子计算相关信息，可能引发技术新变革。无上传的浏览器AI工具WebGPU推出，提升信息隐私保护。Hugging Face推出Ash模型，专为边缘计算优化。",
+  "highlights": "今天几件事件的集合显示出AI行业在数学、隐私保护和边缘计算方面的显著进展。特别是OpenAI在数学领域的突破，挑战了长期未解的数学猜想，可能影响广泛学术界。而WebGPU技术的引入则代表了对用户数据隐私保护的更进一步关注，这对用户体验和信任度都有积极意义。整体来看，AI技术的不断演进正在持续拓宽其应用和影响领域。",
+  "events": [
+    {
+      "id": "edde2fffd59",
+      "title": "OpenAI 年收入约 500 亿美元",
+      "summary": "据报道，OpenAI 的年度收入约为 500 亿美元。尽管公司本季度的收入停滞不前，但其表示在两个新前沿模型上遇到了账单问题，同时广告收入可能有所改善。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "published_at": "2026-12-05T00:14:47+00:00",
+          "text": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "id": "adde2fffd59"
+        }
+      ]
+    },
+    {
+      "id": "ea936d5da86",
+      "title": "OpenAI 解锁更难计算问题",
+      "summary": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个更难问题。这一成果进一步推动了矩阵运算的研究。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "published_at": "2026-12-04T22:01:24+00:00",
+          "text": "OpenAI's matrix multiplication paper solved a harder problem in computer science（HN 109 points，讨论: https://news.ycombinator.com/item?id=50767519）",
+          "id": "aa936d5da86"
+        }
+      ]
+    },
+    {
+      "id": "e674bdc360e",
+      "title": "无上传的浏览器AI工具",
+      "summary": "一项名为WebGPU的技术使得AI工具能够在浏览器中运行，而无需上传数据。这种创新提供了更好的隐私保护，同时简化了使用过程。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+          "url": "https://offlaneai.com/",
+          "published_at": "2026-12-04T20:58:12+00:00",
+          "text": "Show HN: AI tools that run in browser via WebGPU with no uploads（HN 29 points，讨论: https://news.ycombinator.com/item?id=50766754）",
+          "id": "a674bdc360e"
+        }
+      ]
+    },
+    {
+      "id": "e9d3d9ad280",
+      "title": "AI融资方式非泡沫分析",
+      "summary": "一篇报道探讨了人工智能（AI）是否处于泡沫状态的问题。尽管AI本身可能不是泡沫，但其融资方式可能存在问题，具体细节没有深入列举。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI may not be a bubble. But the way we're financing it might be",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+          "published_at": "2026-12-04T20:23:20+00:00",
+          "text": "AI may not be a bubble. But the way we're financing it might be（HN 25 points，讨论: https://news.ycombinator.com/item?id=50766296）",
+          "id": "a9d3d9ad280"
+        }
+      ]
+    },
+    {
+      "id": "eed911eca18",
+      "title": "测量模型能力与前沿节奏",
+      "summary": "一项研究探讨了如何测量人工智能模型的能力，以便在发展的前沿保持适当的节奏。这项测量旨在确保模型在各方面的性能均衡，并不断推进技术的边界。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "published_at": "2026-12-04T19:32:35+00:00",
+          "text": "Measuring model capabilities for pacing the frontier（HN 154 points，讨论: https://news.ycombinator.com/item?id=50765700）",
+          "id": "aed911eca18"
+        }
+      ]
+    },
+    {
+      "id": "e145f49263e",
+      "title": "AI系统的责任归属问题",
+      "summary": "关于AI系统行为的责任归属引发讨论。许多人质疑当AI系统造成损害时，应该由谁来负责，涉及法律与伦理的多个层面。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Who is accountable for the acts of AI systems?",
+          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+          "published_at": "2026-12-04T19:20:57+00:00",
+          "text": "Who is accountable for the acts of AI systems?（HN 47 points，讨论: https://news.ycombinator.com/item?id=50765531）",
+          "id": "a145f49263e"
+        }
+      ]
+    },
+    {
+      "id": "e4d5642ed2a",
+      "title": "AI 胜利条件探讨",
+      "summary": "一篇关于 AI 胜利条件的讨论贴在 Hacker News 上发布。文章探讨了不同的观点，包括人类与 AI 的竞争、合作关系以及未来发展方向等。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI Victory Conditions",
+          "url": "https://cottageindustry.ai/p/victory-conditions",
+          "published_at": "2026-12-04T16:42:32+00:00",
+          "text": "AI Victory Conditions（HN 34 points，讨论: https://news.ycombinator.com/item?id=50763235）",
+          "id": "a4d5642ed2a"
+        }
+      ]
+    },
+    {
+      "id": "e28b623dd60",
+      "title": "AI重现NSA已知加密攻击",
+      "summary": "一项研究表明，人工智能可能重现了美国国家安全局（NSA）早在2015年就已经了解的加密攻击。这一发现引发了对AI在密码学领域影响的讨论。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "published_at": "2026-12-04T16:00:11+00:00",
+          "text": "Did AI rediscover a cryptographic attack NSA had known since 2015?（HN 807 points，讨论: https://news.ycombinator.com/item?id=50762585）",
+          "id": "a28b623dd60"
+        }
+      ]
+    },
+    {
+      "id": "e9d20888656",
+      "title": "加州公共部门获ChatGPT Enterprise支持",
+      "summary": "加利福尼亚州的符合条件的州和地方机构可以获得ChatGPT Enterprise，用户每月无需支付平台费用，使用费用享受50%的折扣。有关如何申请报价的信息已发布。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "2026-12-04T16:00:00+00:00",
+          "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "id": "a9d20888656"
+        }
+      ]
+    },
+    {
+      "id": "e294380d1fa",
+      "title": "Hugging Face推出Ash模型",
+      "summary": "Hugging Face 发布了名为 Ash 的 AI 模型，专为边缘计算设计。这一领先的物理 AI 模型旨在提高在设备上的智能应用性能，能够优化计算资源并提升响应速度。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published_at": "2026-12-04T15:30:06+00:00",
+          "text": "",
+          "id": "a294380d1fa"
+        }
+      ]
+    },
+    {
+      "id": "e3acae8b228",
+      "title": "DoorDash 遭遇 AI 黑客攻击",
+      "summary": "DoorDash 透露其系统在11月遭遇网络攻击，用户地址和联系信息被泄露。黑客使用了“自动化AI工具”进入系统，大多数泄露的数据为用户的姓名、电子邮件地址、电话号码和送货地址等联系信息。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "published_at": "2026-12-04T13:57:34+00:00",
+          "text": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding … Read the full story at The Verge.",
+          "id": "a3acae8b228"
+        }
+      ]
+    },
+    {
+      "id": "edfd920e066",
+      "title": "AI 发展的计算资源瓶颈",
+      "summary": "AI 代理的迅速发展面临一项意外的平凡障碍：寻找和支付所需的计算能力。缺乏充足的计算资源可能会限制 AI 的扩展和影响力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "published_at": "2026-12-04T13:00:00+00:00",
+          "text": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "id": "adfd920e066"
+        }
+      ]
+    },
+    {
+      "id": "ed344f88211",
+      "title": "AI视频重塑现实，真假难辨",
+      "summary": "2026年，AI视频工具能够利用实际拍摄的画面生成多个虚拟摄像机角度，使视频既有真实元素，又混合虚构角度。用户只需用手机拍摄自拍视频，上传至AI视频平台，即可生成不同视角，达到前所未有的真实感。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+          "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "published_at": "2026-12-04T12:00:00+00:00",
+          "text": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera. For better and for worse, these videos feel a lot more real than something … Read the full story at The Verge.",
+          "id": "ad344f88211"
+        }
+      ]
+    },
+    {
+      "id": "e6c7d117aaa",
+      "title": "Sierra 利用 Codex 大幅提升效率",
+      "summary": "Sierra 利用 Codex 在仅两天内完成了原本需三个月的工作，构建和扩展了一个内部 AI 平台。该平台帮助员工查找答案、准备会议、编写代码等。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "published_at": "2026-12-04T00:00:00+00:00",
+          "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "id": "a6c7d117aaa"
+        }
+      ]
+    },
+    {
+      "id": "e4087016f96",
+      "title": "OpenAI 数学论文新发现",
+      "summary": "OpenAI 发布了一篇关于数学的论文，结果表明存在奇异的四维球体，并且光滑的庞加莱猜想是错误的。这一发现可能对数学领域产生重要影响。",
+      "tier": "skim",
+      "insight": "### 一句话本质\nOpenAI发布了一篇论文，推翻了数学史上长期存在的庞加莱猜想。\n### 为什么令人兴奋\n这项研究可能导致我们对几何学和拓扑学的基础认知产生重新审视和突破。\n### 产品机会\n可能的新应用包括数学推导中的自动化校验工具以及新型的模拟与建模软件。\n### 格局影响\nOpenAI在数学领域的突破性发现，可能为他们的研究和技术应用开辟新的方向。\n### 冷静判断\n这项工作偏理论，但若正确，将为数学领域带来长期深远的影响。\n### 趋势坐标\n助力AI与基础科学研究的结合，可能推动更多AI在科研领域的应用。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "published_at": "2026-12-05T01:08:51+00:00",
+          "text": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false（HN 94 points，讨论: https://news.ycombinator.com/item?id=50769076）",
+          "id": "a4087016f96"
+        }
+      ]
+    },
+    {
+      "id": "ef893e76357",
+      "title": "OpenAI 向情报界披露 P=BQP",
+      "summary": "OpenAI 向美国情报界披露了 P=BQP 相关信息，这可能对量子计算和复杂性理论产生影响。该披露的具体内容尚未公开，但引发了关于其对未来技术发展的潜在影响的讨论。",
+      "tier": "skim",
+      "insight": "### 一句话本质\nOpenAI宣称发现了传统复杂性理论中P=BQP的可能。\n### 为什么令人兴奋\n如果属实，这将是计算复杂性理论的重大突破，可能改写许多算法的基本假设。\n### 产品机会\n这种突破或引导新型量子算法的发展，影响加密技术的基础设计。\n### 格局影响\nOpenAI可能占据量子计算技术的先发优势，加深其在未来技术中的地位。\n### 冷静判断\n具体细节尚未公开，真实性和可行性仍需后续分析验证。\n### 趋势坐标\n与AI及量子计算结合趋势相符，这可能引领新的技术革新。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OpenAI Discloses P=BQP to Intelligence Community",
+          "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+          "published_at": "2026-12-04T20:04:12+00:00",
+          "text": "OpenAI Discloses P=BQP to Intelligence Community（HN 33 points，讨论: https://news.ycombinator.com/item?id=50766072）",
+          "id": "af893e76357"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "Google DeepMind"
+  ],
+  "stats": {
+    "articles_fetched": 84,
+    "articles_new": 16,
+    "articles_filtered": 14,
+    "tokens": {
+      "prompt_tokens": 14184,
+      "completion_tokens": 1818
+    }
+  },
+  "mock": false
+}
