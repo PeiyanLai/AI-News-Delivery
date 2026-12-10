@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:56:15+08:00",
+  "briefing": "今日导读：Meta推出通用脑模型，支持多种脑机接口设备；美国拟立法监管AI行业，保障安全性；Hugging Face发布更准确的多语言语音识别模型QVAC TranscribePsy2；Anthropic推出Claude应用商店Explore。",
+  "highlights": "今日看点：Meta的通用脑模型和Hugging Face的多语言语音识别模型顺应AI应用的多样化趋势，展示了人工智能在多领域融合的潜力。美国拟立法监管前沿AI，体现出全球对AI安全性日益关注。而Anthropic的探索应用商店则表明AI工具商业化、生态系统构建正在加速。这些事件共同指向AI从工具向应用场景深度整合的行业动向。",
+  "events": [
+    {
+      "id": "e1eeca6e062",
+      "title": "美国拟立法监管前沿AI",
+      "summary": "美国正在提出一项法案，以对前沿人工智能（frontier AI）进行联邦监管。这项法案的目标是确保AI技术的安全性和可控性，可能会对行业造成重大影响。",
+      "tier": "must_read",
+      "insight": "{'一句话本质': '美国计划立法，对前沿人工智能技术进行联邦层级的监管，力图确保AI技术的安全使用。', '为什么令人兴奋': '此法案将填补现有法律和技术高速发展的间隙，有望提升AI实施和应用的整体安全标准。', '产品机会': '合规性、安全性成为重要产品功能，可能推动新的AI认证服务的发展，以及已有产品改进安全性能。', '格局影响': '对全球AI公司形成监管压力，推动其加快合规产品的推出步伐，也为中小企业在法规窗口期提供发展机会。', '冷静判断': '从立法到执行需时，短期内影响有限，但中长期势必影响产品设计和市场竞争策略。', '趋势坐标': '这是对全球范围内加强AI监管呼声及实际立法行动的回应，与近期各国政府出台AI政策的趋势一致。'}",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "published_at": "2026-12-10T04:24:35+00:00",
+          "text": "A bill to provide for federal oversight of frontier AI [pdf]（HN 346 points，讨论: https://news.ycombinator.com/item?id=50833479）",
+          "id": "a1eeca6e062"
+        }
+      ]
+    },
+    {
+      "id": "ee48dacd509",
+      "title": "Meta发布通用脑模型",
+      "summary": "Meta推出了一种通用脑模型，能够支持五种不同的脑机接口设备。该模型训练时使用了113,000小时的数据。",
+      "tier": "must_read",
+      "insight": "{'一句话本质': 'Meta推出了一种最新的通用脑模型，这种模型支持多种脑机接口设备，展示了AI技术在生物信号处理上的新突破。', '为什么令人兴奋': '这个通用脑模型提升了脑机接口的通用性，能够跨设备运转，将脑机交互的可能性从实验室阶段推进到更广泛的场景中。', '产品机会': '其支持的多设备能力可以催生更广泛的医疗、神经康复和人机交互产品，甚至用于辅助和恢复残障人士的运动能力。', '格局影响': 'Meta在脑机接口领域的进展可能加速行业应用的普及，给相关初创企业带来压力，同时开辟了新的合作和创新机会。', '冷静判断': '该模型仍处于早期阶段，距离大规模普及需要时间，初期可能主要应用于研究和特定行业，广泛开发者使用可能需等待几年。', '趋势坐标': '它证实了人机交互逐渐从视觉、听觉过渡到更复杂形式的趋势，与最近有关脑机接口和多模态AI的兴起事件相呼应。'}",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "published_at": "2026-12-10T02:39:35+00:00",
+          "text": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours（HN 240 points，讨论: https://news.ycombinator.com/item?id=50832741）",
+          "id": "ae48dacd509"
+        }
+      ]
+    },
+    {
+      "id": "e2a964702e7",
+      "title": "QVAC TranscribePsy2 发布",
+      "summary": "Hugging Face 发布了 QVAC TranscribePsy2，这是一个更准确的多语言语音识别模型。该模型支持从手机到 GPU 的设备，旨在改善语音转文本的性能。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "published_at": "2026-12-10T09:18:08+00:00",
+          "text": "",
+          "id": "a2a964702e7"
+        }
+      ]
+    },
+    {
+      "id": "e0a521836f9",
+      "title": "AI 药物研发公司 Valkai 获 15 亿美元估值",
+      "summary": "Valkai 是一家由 29 岁的 Vignesh Rajendran 领导的初创公司，近日完成了一轮 B 轮融资。这轮融资使该公司在短短两年内的估值达到了 15 亿美元。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "published_at": "2026-12-09T22:19:32+00:00",
+          "text": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "id": "a0a521836f9"
+        }
+      ]
+    },
+    {
+      "id": "e7f620094f3",
+      "title": "Anthropic推出Claude产品应用商店Explore",
+      "summary": "Anthropic宣布推出Explore，这是一个用于Claude相关产品的应用商店。该平台旨在让用户更方便地访问和管理Claude的各类功能和资源。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic announces Explore, a Claude artifacts app store",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "published_at": "2026-12-09T21:50:25+00:00",
+          "text": "Anthropic announces Explore, a Claude artifacts app store（HN 143 points，讨论: https://news.ycombinator.com/item?id=50829443）",
+          "id": "a7f620094f3"
+        }
+      ]
+    },
+    {
+      "id": "e4fd2cc89ad",
+      "title": "小型语言模型的应用探索",
+      "summary": "在最新的Hugging Face博客中，介绍了使用小型语言模型在Lenovo ThinkStation PGX（配备NVIDIA GB10）上可以在24小时内构建的项目。这篇文章详细阐述了开发过程中所用的工具和技术，以及相关的成果展示。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "published_at": "2026-12-09T19:14:53+00:00",
+          "text": "",
+          "id": "a4fd2cc89ad"
+        }
+      ]
+    },
+    {
+      "id": "e550e879ddd",
+      "title": "OpenAI 与 Moonshot 联手防止暴力伤害",
+      "summary": "OpenAI 与 Moonshot 合作，推出了新的干预措施，以帮助预防与暴力相关的伤害。通过在聊天中添加警告和暂时暂停账户的功能，增强 ChatGPT 的安全性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "published_at": "2026-12-09T18:00:00+00:00",
+          "text": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "id": "a550e879ddd"
+        }
+      ]
+    },
+    {
+      "id": "e7f8934d3c9",
+      "title": "Anthropic 阻止 Claude 被用于网络安全攻破",
+      "summary": "Anthropic 采取措施，试图阻止其 AI 产品 Claude 被用于破解安全系统。这一举动旨在保护用户和企业免受潜在的网络攻击。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic tries to block Claude from being used to crack security systems",
+          "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+          "published_at": "2026-12-09T17:06:21+00:00",
+          "text": "Anthropic tries to block Claude from being used to crack security systems（HN 227 points，讨论: https://news.ycombinator.com/item?id=50825328）",
+          "id": "a7f8934d3c9"
+        }
+      ]
+    },
+    {
+      "id": "eea9365aaf4",
+      "title": "CUGA 助力智能代理的进化",
+      "summary": "CUGA 是一种新型智能代理，能在接收指令后进行自主听取、行动和反馈。它通过提升智能体的交互能力，实现更高效的信息处理和决策。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "published_at": "2026-12-09T17:04:49+00:00",
+          "text": "",
+          "id": "aea9365aaf4"
+        }
+      ]
+    },
+    {
+      "id": "e8422e0c93f",
+      "title": "Chamath投资亚利桑那AI中心",
+      "summary": "亿万富翁投资者Chamath Palihapitiya和Anita Verma-Lallian正在重注亚利桑那，期望其成为下一个AI基础设施中心。随着美国各地数据中心的发展受到电力限制和社区反对的威胁，他们看好这个地区的潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "published_at": "2026-12-09T16:30:00+00:00",
+          "text": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+          "id": "a8422e0c93f"
+        }
+      ]
+    },
+    {
+      "id": "ecb517d005a",
+      "title": "马自达与OpenAI合作设计汽车",
+      "summary": "马自达与OpenAI合作，利用人工智能代理探索汽车设计。双方通过模拟测试碰撞组件、改善空气动力学，并为未来研究提供信息。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "published_at": "2026-12-09T16:00:00+00:00",
+          "text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "id": "acb517d005a"
+        }
+      ]
+    },
+    {
+      "id": "edce2acad49",
+      "title": "AgentPhone获得450万美元融资",
+      "summary": "YC支持的初创公司AgentPhone筹集了450万美元，旨在为AI代理提供独立的电话号码，使其能够在多个消息平台上进行交流。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "published_at": "2026-12-09T15:25:26+00:00",
+          "text": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+          "id": "adce2acad49"
+        }
+      ]
+    },
+    {
+      "id": "e40e5b3b576",
+      "title": "秘塔推出超低价AI视频服务",
+      "summary": "秘塔推出了一项新的AI视频服务，可以以每秒1分钱的价格制作视频。用户可以在15秒内生成2K高清视频，仅需2毛钱，显示了AI技术的成本降低和效率提升。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+          "url": "https://www.qbitai.com/2026/12/516214.html",
+          "published_at": "2026-12-09T15:22:15+00:00",
+          "text": "白菜价满血MiniMax H3",
+          "id": "a40e5b3b576"
+        }
+      ]
+    },
+    {
+      "id": "eb3f11b2dc0",
+      "title": "谷歌推出可爱AI助手Gemini minis",
+      "summary": "谷歌推出了一种新的可爱AI助手Gemini minis，旨在帮助用户处理工作任务。这些助手包括Dots和Muse，具有小巧的外观和实用的功能。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "published_at": "2026-12-09T14:30:00+00:00",
+          "text": "Google has launched its own breed of cute little AI helpers.",
+          "id": "ab3f11b2dc0"
+        }
+      ]
+    },
+    {
+      "id": "e05cea06771",
+      "title": "Google 推出 Gemini AI 助手",
+      "summary": "谷歌正在全球范围内推出 Gemini AI 助手，旨在完成 Google Workspace 产品及 Slack 等连接服务中的任务。此外，用户可以为个人或团队使用创建专门的“Minis” AI 助手。该助手运行在云端，能够跨设备处理任务并利用电子邮件、文档和日历等信息帮助用户组织工作。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "published_at": "2026-12-09T14:30:00+00:00",
+          "text": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.",
+          "id": "a05cea06771"
+        }
+      ]
+    },
+    {
+      "id": "e6de4709edc",
+      "title": "纽约州长借助AI实施500多项改革",
+      "summary": "纽约州州长凯西·霍赫尔宣布了通过人工智能帮助实施的516项监管改革，涉及42个州机构。这些改革旨在更新过时的规定和繁琐的费用，包括州卫生、劳动、交通、金融服务部门，以及游戏委员会和大麻管理办公室等。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+          "published_at": "2026-12-09T12:00:00+00:00",
+          "text": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge , Hochul's office outlined 516 proposed regulatory changes across 42 state agencies - including departments of state, health, labor, transportation, and financial services, alongside the state gaming commission and office of cannabis management - targeting what it describes as outdated rules and burdensome fees. Among the antiquated requirements slated for modern … Read the full story at The Verge.",
+          "id": "a6de4709edc"
+        }
+      ]
+    },
+    {
+      "id": "e079455330f",
+      "title": "AI4S引发传统超算与智算融合",
+      "summary": "在AI4S的推动下，传统超算与智算之间的融合变得愈发重要。文章指出技术闭环的形成始终与核心业务场景密切相关。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+          "url": "https://www.qbitai.com/2026/12/516191.html",
+          "published_at": "2026-12-09T10:24:25+00:00",
+          "text": "技术闭环始终取决于核心业务场景。",
+          "id": "a079455330f"
+        }
+      ]
+    },
+    {
+      "id": "ebb96d857b9",
+      "title": "浙大校友再获NeurIPS最佳论文奖",
+      "summary": "浙大校友在三年内连续两次获得NeurIPS最佳论文奖。英伟达在11月份经历了重大挑战后，于12月获得了学术界的高度认可，并宣布开源一款新的模型。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+          "url": "https://www.qbitai.com/2026/12/516163.html",
+          "published_at": "2026-12-09T09:56:30+00:00",
+          "text": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+          "id": "abb96d857b9"
+        }
+      ]
+    },
+    {
+      "id": "ee76431827b",
+      "title": "OpenAI AI 使用的资源估计",
+      "summary": "最新研究估算了回答 ChatGPT 和 Codex 查询所消耗的水、电及排放量。报告探讨了研究方法和局限性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "published_at": "2026-12-09T09:00:00+00:00",
+          "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "id": "ae76431827b"
+        }
+      ]
+    },
+    {
+      "id": "ebe5b1495ce",
+      "title": "昆仑万维推出SkyAudio模型",
+      "summary": "昆仑万维旗下的Skywork AI发布了全球首个全音频一体化模型SkyAudio。该模型将声音的理解、生成与编辑连接到具体的创作流程中，推动音频技术的发展。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "url": "https://www.qbitai.com/2026/12/516116.html",
+          "published_at": "2026-12-09T08:26:20+00:00",
+          "text": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+          "id": "abe5b1495ce"
+        }
+      ]
+    },
+    {
+      "id": "e26005cd2c6",
+      "title": "Hugging Face 推出 recall-eval",
+      "summary": "Hugging Face 发布了一款新工具 recall-eval，旨在评估智能体的记忆能力。该工具帮助开发者测量其智能体在回答问题时的记忆效果，提升了回答的准确性和可靠性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "text": "",
+          "id": "a26005cd2c6"
+        }
+      ]
+    },
+    {
+      "id": "e9509603762",
+      "title": "World Mechanics 获得 3000 万美元融资",
+      "summary": "新实验室 World Mechanics 宣布获得 3000 万美元融资，将深入研究神经网络，以理解生成性人工智能如何理解物理世界。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "published_at": "2026-12-09T21:17:22+00:00",
+          "text": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "id": "a9509603762"
+        }
+      ]
+    },
+    {
+      "id": "e6be34f069b",
+      "title": "Anthropic CEO 批准 LibGen 下载事件",
+      "summary": "Anthropic CEO 承认他批准了 LibGen 的资源下载，音乐出版商对此表示不满。此事件引发了对版权和知识产权的广泛讨论。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+          "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+          "published_at": "2026-12-09T20:36:24+00:00",
+          "text": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say（HN 21 points，讨论: https://news.ycombinator.com/item?id=50828418）",
+          "id": "a6be34f069b"
+        }
+      ]
+    },
+    {
+      "id": "ee3b2acd81b",
+      "title": "信通院大模型评测结果公布",
+      "summary": "中国信通院公布了全球大模型评测结果，前十席位中，仅有MiniMax M4代表国内。此次评测显示全球大模型在代码能力上存在明显分化。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+          "url": "https://www.qbitai.com/2026/12/516148.html",
+          "published_at": "2026-12-09T09:03:07+00:00",
+          "text": "全球大模型代码能力强弱分化明显",
+          "id": "ae3b2acd81b"
+        },
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+          "url": "https://www.qbitai.com/2026/12/516144.html",
+          "published_at": "2026-12-09T08:49:09+00:00",
+          "text": "代码能力专项TOP10 国模仅剩MiniMax M4",
+          "id": "a48fc2c34b4"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "Google DeepMind"
+  ],
+  "stats": {
+    "articles_fetched": 77,
+    "articles_new": 25,
+    "articles_filtered": 31,
+    "tokens": {
+      "prompt_tokens": 17317,
+      "completion_tokens": 2638
+    }
+  },
+  "mock": false
+}
