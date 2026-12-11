@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:50:52+08:00",
+  "briefing": "今日导读：谷歌与微软在AI开放权重方面的分歧愈演愈烈，美国政府也计划限制开放模型，引发了关于AI发展和安全性的广泛讨论。此外，Hugging Face与Google Cloud在新模型训练中的合作，再次表明云计算在AI进步中的重要性。",
+  "highlights": "今日看点：Nvidia与微软关于AI开放权重的争夺，结合美国政府与AI实验室企图限制开放模型的动态，显示出AI治理与开放性的难题。开放AI的重要性与潜在风险并存，而Hugging Face与Google Cloud的合作表明，云平台在增强AI模型能力方面依旧不可替代。行业正在探索AI开放性和安全性之间的平衡，这可能影响未来技术发展方向和竞争格局。",
+  "events": [
+    {
+      "id": "e746366fda0",
+      "title": "Nvidia与微软争夺开放权重AI规则",
+      "summary": "Nvidia和微软正在对开放权重AI规则进行斗争。该规则可能会影响到这些公司的技术发展和市场竞争。二者在如何管理和使用开放权重方面存在显著分歧。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nNvidia和微软对AI开放权重规则争夺的本质是对行业未来掌控权的争夺。\n\n### 为什么令人兴奋\n这个争夺表明AI技术不仅仅是技术革新，还涉及巨大的商业、市场和伦理影响。\n\n### 产品机会\n在开放与控制之间找到平衡点，将催生为企业和开发者定制服务的新业务模式。\n\n### 格局影响\n这次争夺可能削弱传统IT公司的市场份额，但也可能逼迫所有参与者提高技术透明度。\n\n### 冷静判断\n短期内不会形成统一的行业标准，但竞争会推动规则的逐步明确。\n\n### 趋势坐标\n这一动态与近期国际间AI治理相关辩论形成呼应，意味着AI政策与技术发展不可分割。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+          "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+          "published_at": "2026-12-11T03:02:37+00:00",
+          "text": "Inside Nvidia and Microsoft's fight against open-weight AI rules（HN 44 points，讨论: https://news.ycombinator.com/item?id=50848000）",
+          "id": "a746366fda0"
+        }
+      ]
+    },
+    {
+      "id": "eeccf946fc5",
+      "title": "美国政府与AI实验室限制开放模型",
+      "summary": "美国政府和前沿AI实验室正在策划限制开放权重的AI模型。这一举措可能会影响开放源代码生态系统，以及未来AI技术的发展方向。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n美国政府计划限制开放AI模型，表明在安全与创新之间，他们选择了前者。\n\n### 为什么令人兴奋\n这个举措暗示着官员们越来越重视AI的潜在风险，可能会影响业界普遍信赖的开源发展模式。\n\n### 产品机会\n更多企业将寻求安全、合规的AI解决方案，这为云服务的自动化安全监管方案提供了机会。\n\n### 格局影响\n这一限制将增加初创公司进入市场的难度，而已成熟的大企业可能会因此加强垄断地位。\n\n### 冷静判断\n实施细节尚不明确，业界普遍观望政策具体落地后的效应。\n\n### 趋势坐标\n强调治理的趋势正在加速，与近期的AI安全框架讨论形成呼应。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "published_at": "2026-12-11T02:39:54+00:00",
+          "text": "US govt and frontier AI labs plotting to kill off open-weight AI models?（HN 660 points，讨论: https://news.ycombinator.com/item?id=50847856）",
+          "id": "aeccf946fc5"
+        }
+      ]
+    },
+    {
+      "id": "eabb26cd631",
+      "title": "AI助力真实像素艺术游戏制作",
+      "summary": "一篇关于如何使用AI制作真实像素艺术游戏的报道，探讨了不同工具和技术的应用。文章详细介绍了创作过程中的关键要素和资源，为游戏开发者提供了实用指导。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "How to Make Real Pixel Art Games with AI",
+          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+          "published_at": "2026-12-11T06:19:26+00:00",
+          "text": "How to Make Real Pixel Art Games with AI（HN 164 points，讨论: https://news.ycombinator.com/item?id=50849320）",
+          "id": "aabb26cd631"
+        }
+      ]
+    },
+    {
+      "id": "ef25beb4a6f",
+      "title": "预训练数据与模型误差关系",
+      "summary": "一项研究指出，预训练数据在模型的误对齐中起着重要作用。这表明，数据质量和选择对AI系统的性能有直接影响。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Pretraining data can play a large role in misalignment",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "published_at": "2026-12-11T01:42:06+00:00",
+          "text": "Pretraining data can play a large role in misalignment（HN 193 points，讨论: https://news.ycombinator.com/item?id=50847451）",
+          "id": "af25beb4a6f"
+        }
+      ]
+    },
+    {
+      "id": "e347d71f1c4",
+      "title": "Amazon S3 到 Hugging Face 迁移数据",
+      "summary": "Hugging Face 宣布实现了从 Amazon S3 到 Hugging Face Buckets 的 PB 级数据流复制。这一迁移大幅提升了模型和数据集的访问速度与效率。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "text": "",
+          "id": "a347d71f1c4"
+        }
+      ]
+    },
+    {
+      "id": "ed02666a730",
+      "title": "Google推出Gemini音频转写模型",
+      "summary": "谷歌推出了两个新的音频转写AI模型，Gemini Transcribe Live 1和Gemini Transcribe 1，内置于Gemini应用中。这些模型提供更高的准确性，并允许用户添加多达1,000个自定义术语。Gemini Transcribe Live 1支持实时传输和电话通话，而Gemini Transcribe 1可处理长达8小时的音频批量转写。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "published_at": "2026-12-10T19:29:32+00:00",
+          "text": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1 : Built for batch transcription on audio up to 8 hours long, offering word-level t … Read the full story at The Verge.",
+          "id": "ad02666a730"
+        }
+      ]
+    },
+    {
+      "id": "ed144f5d457",
+      "title": "Nemotron 模型开放数据发布",
+      "summary": "Hugging Face 博客发布了关于 Nemotron 模型的开放数据。这些数据的发布旨在提升模型的透明度和可用性，支持更多研究和开发。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "published_at": "2026-12-10T19:15:09+00:00",
+          "text": "",
+          "id": "ad144f5d457"
+        }
+      ]
+    },
+    {
+      "id": "e19f07b3c74",
+      "title": "美国国会提案监管开放型AI",
+      "summary": "美国众议院提出两项法案，针对开放型AI实施KYC（了解你的客户）检查和权重发布禁令。这些法案旨在加强对开放权重AI的监管，以确保其安全性和透明度。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910",
+          "published_at": "2026-12-10T18:59:11+00:00",
+          "text": "Two House bills target open-weight AI with KYC checks and weight-release bans（HN 204 points，讨论: https://news.ycombinator.com/item?id=50842509）",
+          "id": "a19f07b3c74"
+        }
+      ]
+    },
+    {
+      "id": "eb4e87c7f7e",
+      "title": "Gemini在Chrome中自动应用AI技能",
+      "summary": "Gemini在Chrome中新增功能，可以自动应用已保存的AI技能。用户还可以与Gemini聊天以创建新技能，并可以在指令旁添加参考文件。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "published_at": "2026-12-10T18:49:39+00:00",
+          "text": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "id": "ab4e87c7f7e"
+        }
+      ]
+    },
+    {
+      "id": "e1bfd07aab8",
+      "title": "Google DeepMind 音频转写技术进展",
+      "summary": "Google DeepMind 提出了新的音频转写技术，旨在增强对现实世界音频的准确性和鲁棒性。该技术可以有效应对背景噪音、多人对话等复杂音频环境，从而提高转写质量。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "published_at": "2026-12-10T17:06:40+00:00",
+          "text": "",
+          "id": "a1bfd07aab8"
+        }
+      ]
+    },
+    {
+      "id": "e3502b40531",
+      "title": "490k 用户对 Anthropic AI 的期望",
+      "summary": "Anthropic 针对 49 万用户进行了调查，收集他们对人工智能的需求和期望。这些反馈将帮助公司更好地满足用户对 AI 的是功能和特性的理解。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "What 490k people told Anthropic they want from AI",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "published_at": "2026-12-10T17:04:23+00:00",
+          "text": "What 490k people told Anthropic they want from AI（HN 92 points，讨论: https://news.ycombinator.com/item?id=50840859）",
+          "id": "a3502b40531"
+        }
+      ]
+    },
+    {
+      "id": "e1d5347e76d",
+      "title": "Cekura：语音 AI 情感智力基准测试",
+      "summary": "Cekura 是一款旨在评估语音 AI 的情感智力的新工具。该工具通过一系列基准测试衡量 AI 在情感表达和识别方面的能力，促进了相关技术的发展。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "published_at": "2026-12-10T16:47:56+00:00",
+          "text": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI（HN 76 points，讨论: https://news.ycombinator.com/item?id=50840628）",
+          "id": "a1d5347e76d"
+        }
+      ]
+    },
+    {
+      "id": "e631b2c99e8",
+      "title": "Sunflower AI 邮件应用获 420 万融资",
+      "summary": "Sunflower 通过 AI 技术个性化邮箱，减轻邮件杂乱，并帮助用户用自己的语气回复邮件。该公司成功获得 420 万美元的种子融资。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "published_at": "2026-12-10T15:20:13+00:00",
+          "text": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+          "id": "a631b2c99e8"
+        }
+      ]
+    },
+    {
+      "id": "ecf110853a2",
+      "title": "Hugging Face 与 Google Cloud TPUs 训练新模型",
+      "summary": "Hugging Face 正在利用 Google Cloud 的 TPUs 训练下一代 Olmo 模型。该项目旨在提升自然语言处理能力，并加速模型的训练速度和效率。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "published_at": "2026-12-10T15:05:52+00:00",
+          "text": "",
+          "id": "acf110853a2"
+        }
+      ]
+    },
+    {
+      "id": "e6038bf24f1",
+      "title": "OpenAI 投资旧金山住房项目",
+      "summary": "OpenAI 向住房加速器基金承诺提供最高达 1 亿美元的贷款，旨在帮助旧金山的停滞住房项目尽快动工。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "id": "a6038bf24f1"
+        }
+      ]
+    },
+    {
+      "id": "e26704865ba",
+      "title": "OpenAI 推出人权捍卫者资源",
+      "summary": "在国际人权日，OpenAI 分享了面向使用 AI 的人权捍卫者的资源。内容包括如何保护账户、管理数据以及报告相关问题的指南。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "published_at": "2026-12-10T14:00:00+00:00",
+          "text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "id": "a26704865ba"
+        }
+      ]
+    },
+    {
+      "id": "e59e896b56e",
+      "title": "AlphaFold Kinome 映射细胞信号",
+      "summary": "Google DeepMind 的 AlphaFold Kinome 使用三维蛋白质结构来绘制六种生物体中细胞如何发送信号的内部网络。该项目旨在深入理解细胞间的信号传递机制。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "published_at": "2026-12-10T13:59:25+00:00",
+          "text": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+          "id": "a59e896b56e"
+        }
+      ]
+    },
+    {
+      "id": "e29a981084b",
+      "title": "Conduct 获 13.5 亿美金估值",
+      "summary": "Conduct 的估值在不到六个月内上涨了 4.5 倍，达到 13.5 亿美金。投资者对企业级 AI 驱动的软件现代化倍加看好。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "published_at": "2026-12-10T13:00:00+00:00",
+          "text": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "id": "a29a981084b"
+        }
+      ]
+    },
+    {
+      "id": "e869e6acd58",
+      "title": "OpenAI 发布澳大利亚用户隐私信息",
+      "summary": "OpenAI 在其博客上发布了有关澳大利亚用户隐私的额外信息，介绍了其计算机程序可能使用的个人信息。这些信息旨在帮助用户更好地管理账户和个性化服务。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Additional privacy information for Australian users",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "published_at": "2026-12-10T12:00:00+00:00",
+          "text": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "id": "a869e6acd58"
+        }
+      ]
+    },
+    {
+      "id": "ed044094bf5",
+      "title": "AI大咖齐聚北京共探Agent时代",
+      "summary": "在北京召开的一场会议上，21位AI领域的顶尖专家分享了对Agent时代的认知与见解。这场活动吸引了广泛关注，参与人数已达300万。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+          "url": "https://www.qbitai.com/2026/12/516410.html",
+          "published_at": "2026-12-10T10:39:10+00:00",
+          "text": "激辩Agent时代",
+          "id": "ad044094bf5"
+        }
+      ]
+    },
+    {
+      "id": "efd74f96215",
+      "title": "国产触觉操作模型全栈开源",
+      "summary": "国产触觉灵巧操作模型在四大榜单中登顶，并全面开源。其触觉训练数据暴涨近10倍，超越了GPT-6 Astra和Fable 5.2。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+          "url": "https://www.qbitai.com/2026/12/516393.html",
+          "published_at": "2026-12-10T08:54:39+00:00",
+          "text": "触觉训练数据暴涨近10倍",
+          "id": "afd74f96215"
+        }
+      ]
+    },
+    {
+      "id": "ef21ee4ef23",
+      "title": "OpenAI与Ligo共同研究分子结构",
+      "summary": "OpenAI与Ligo Biosciences合作开发了CryoAnalysisBench，以测试AI在100个冷冻电子显微镜任务上的表现。GPT-6.2 Astra在一些简单的分子结构上达到了专家的结果。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "text": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "id": "af21ee4ef23"
+        }
+      ]
+    },
+    {
+      "id": "ebc2b2ab52e",
+      "title": "OmAI发布VLX-X1智算模组",
+      "summary": "Om AI 联汇于今日正式推出了端侧多模态智算底座VLX-X1。该模组旨在完善其端侧AI通用大脑底座布局，提高智能计算能力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+          "url": "https://www.qbitai.com/2026/12/516326.html",
+          "published_at": "2026-12-10T07:10:13+00:00",
+          "text": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+          "id": "abc2b2ab52e"
+        }
+      ]
+    },
+    {
+      "id": "e50b013b72f",
+      "title": "PPIO 闭门沙龙聚焦 Agentic RL",
+      "summary": "PPIO 举办的闭门沙龙在深圳南山成功召开，主题为“从模型训练场到真实世界：Agentic RL 的下半场”。与会者讨论了如何避免沙箱中的不稳定性在模型训练后转化为噪声的问题。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+          "url": "https://www.qbitai.com/2026/12/516318.html",
+          "published_at": "2026-12-10T06:13:21+00:00",
+          "text": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+          "id": "a50b013b72f"
+        }
+      ]
+    },
+    {
+      "id": "e534425dbad",
+      "title": "斯坦福考题难倒AI，清华系公司获胜",
+      "summary": "在一场由斯坦福大学联合出题的比赛中，多款机器人未能通过测试。最终，一家清华系公司凭借其采用Agentic架构的大模型取得了第一名。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+          "url": "https://www.qbitai.com/2026/12/516244.html",
+          "published_at": "2026-12-10T03:56:41+00:00",
+          "text": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+          "id": "a534425dbad"
+        }
+      ]
+    },
+    {
+      "id": "e349bca1a08",
+      "title": "Phonon TTS 增加 15 种语言支持",
+      "summary": "Hugging Face 发布了 Phonon TTS（文本转语音）系统的新版本，现在支持 15 种语言。这一更新使得用户能够用更多语言生成自然流畅的语音。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Phonon TTS now speaks 15 languages",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "published_at": "2026-12-10T00:00:00+00:00",
+          "text": "",
+          "id": "a349bca1a08"
+        }
+      ]
+    },
+    {
+      "id": "ef213d469e5",
+      "title": "Hugging Face 加速 Color 开发",
+      "summary": "Hugging Face 宣布在 Color 的 beta 版本开发中采用开放模型，旨在提升开发效率。该举措将促进人工智能领域的协作与创新，支持开发者在多个项目中实现更快速的迭代。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Accelerating Color’s beta development with open models",
+          "url": "https://huggingface.co/blog/color-speech",
+          "published_at": "2026-12-10T00:00:00+00:00",
+          "text": "",
+          "id": "af213d469e5"
+        }
+      ]
+    },
+    {
+      "id": "e3b535143f8",
+      "title": "Hugging Face 推动 EU AI 办公室标准化报告",
+      "summary": "Hugging Face 公布了关于欧盟人工智能办公室有害操控评估的开放标准化报告。这一框架旨在提升评估的透明度和一致性，以更好地应对人工智能带来的潜在风险。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "published_at": "2026-12-10T00:00:00+00:00",
+          "text": "",
+          "id": "a3b535143f8"
+        }
+      ]
+    },
+    {
+      "id": "e27d1cb96a5",
+      "title": "Anthropic 更新风险评估报告",
+      "summary": "Anthropic 更新了其八月风险报告中关于对齐和人工智能研发的风险评估。此次更新旨在改善人工智能系统的安全性和可靠性，确保与人类价值观的一致性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "published_at": "",
+          "text": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "id": "a27d1cb96a5"
+        }
+      ]
+    },
+    {
+      "id": "e315b1944e6",
+      "title": "Artex：AI自主渗透测试系统",
+      "summary": "Artex推出了一种AI自主渗透测试系统，旨在提供自动化的网络安全评估。该系统可以模拟网络攻击，以帮助企业识别和修复安全漏洞，提高整体网络安全防护能力。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Artex: AI autonomous penetration testing system",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "published_at": "2026-12-11T00:31:36+00:00",
+          "text": "Artex: AI autonomous penetration testing system（HN 151 points，讨论: https://news.ycombinator.com/item?id=50846892）",
+          "id": "a315b1944e6"
+        }
+      ]
+    },
+    {
+      "id": "e72a108dcca",
+      "title": "Grafana推出开放权重模型",
+      "summary": "Grafana推出了用于可观察性的开放权重模型。这些模型旨在提高用户对系统性能的监控和分析能力。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Grafana introduces open-weight models for Observability",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+          "published_at": "2026-12-10T19:37:37+00:00",
+          "text": "Grafana introduces open-weight models for Observability（HN 304 points，讨论: https://news.ycombinator.com/item?id=50843120）",
+          "id": "a72a108dcca"
+        }
+      ]
+    },
+    {
+      "id": "eb8e631073d",
+      "title": "Instinct AI 助手上线 Google Messages",
+      "summary": "Instinct AI助手与Google合作，将其AI助手引入Google Messages，并支持RCS功能。用户无需下载新应用即可与AI助手互动。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "published_at": "2026-12-10T16:39:55+00:00",
+          "text": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+          "id": "ab8e631073d"
+        }
+      ]
+    },
+    {
+      "id": "edca6a1d851",
+      "title": "谷歌翻译工程师因AI辞职",
+      "summary": "一名谷歌翻译工程师因对AI自我改善的担忧辞职。他对此表示不满，认为AI可能带来潜在风险。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+          "url": "https://whyileftgoogle.ai/",
+          "published_at": "2026-12-10T14:57:43+00:00",
+          "text": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement（HN 89 points，讨论: https://news.ycombinator.com/item?id=50839045）",
+          "id": "adca6a1d851"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [],
+  "stats": {
+    "articles_fetched": 78,
+    "articles_new": 33,
+    "articles_filtered": 25,
+    "tokens": {
+      "prompt_tokens": 19540,
+      "completion_tokens": 3092
+    }
+  },
+  "mock": false
+}
