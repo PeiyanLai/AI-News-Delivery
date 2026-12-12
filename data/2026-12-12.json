@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:01:41+08:00",
+  "briefing": "今日导读：OpenAI推出的GPT-6.3 Astra模型引领AI新篇章，支持音视频原生理解。马萨诸塞州参议员伊丽莎白·沃伦提议加强AI监管并可能追责高管。谷歌提高Gemini 4价格，引发业界关注。DeepMind发布新工具解决电网拥堵。",
+  "highlights": "今日看点：OpenAI的GPT-6.3 Astra表明AI技术在多模态处理上的重要突破，新增了音频和视频的原生理解能力，标志着AI发展的新阶段。同时，沃伦的讲话反映出AI行业面临的监管压力与日俱增，企业及其高管需更关注合规风险。此外，谷歌的Gemini 4调价和DeepMind的电网工具表明大型企业在AI产品上的战略调整和新应用场景的拓展。整体而言，今天的事件反映出AI在能力拓展与监管环境变化双向发力的趋势。",
+  "events": [
+    {
+      "id": "eb981da76d3",
+      "title": "OpenAI推出GPT-6.3 Astra",
+      "summary": "OpenAI推出了其新旗舰AI模型GPT-6.3 Astra，该模型能够首次原生理解音频和视频。与以往需要将动作和声音拆解成静态图像和文字转录的工具不同，GPT-6.3 Astra可以直接处理这些信息，从而在创意任务中实现显著性能提升。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nGPT-6.3 Astra在技术层面实现了音频和视频的原生理解。\n\n### 为什么令人兴奋\n这项能力突破意味着AI在创意任务的表现有显著提升，能够以更高效的方式处理和理解多模态数据。\n\n### 产品机会\n该技术可以催生更多无缝集成音视频处理的新应用，特别是在娱乐、教育、和媒体行业。\n\n### 格局影响\n这对OpenAI意味着在多模态AI领域的领导地位进一步巩固，挑战者需在技术上更努力追赶。\n\n### 冷静判断\n虽然技术能力强，但普及到开发者社区可能需要时间，短期内主要限于大企业或研究机构使用。\n\n### 趋势坐标\n此趋势与最近对多模态AI能力增强的普遍趋势相符，印证了AI模型正在向更通用的方向发展。",
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "text": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge.",
+          "id": "ab981da76d3"
+        }
+      ]
+    },
+    {
+      "id": "e35709a2b03",
+      "title": "Google调整Gemini 4定价",
+      "summary": "谷歌将Gemini 4的价格提高了25%。这一调整引发了业界的广泛关注。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-11T19:42:24+00:00",
+          "text": "Google raises Gemini 4 prices by 25%（HN 38 points，讨论: https://news.ycombinator.com/item?id=50858149）",
+          "id": "a35709a2b03"
+        }
+      ]
+    },
+    {
+      "id": "ea0beaac744",
+      "title": "OpenAI 发布 GPT-6.3 Astra",
+      "summary": "OpenAI 推出了新的旗舰模型 GPT-6.3 Astra，旨在帮助用户处理更复杂的任务。该模型在性能和功能上进行了显著提升，以应对用户在工作中的挑战。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "id": "aa0beaac744"
+        }
+      ]
+    },
+    {
+      "id": "e34019ad799",
+      "title": "Google DeepMind 推出新工具缓解电网拥堵",
+      "summary": "Google DeepMind 推出了 CANOS-PST 和 CANOS-Switch 这两款工具，能够帮助电网运营商在毫秒级别内缓解电网拥堵问题。通过实时优化电网负荷，这项技术旨在提升电网的整体效率和稳定性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "published_at": "2026-12-11T14:59:34+00:00",
+          "text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+          "id": "a34019ad799"
+        }
+      ]
+    },
+    {
+      "id": "ed857315e05",
+      "title": "谷歌发布新版AlphaFold模型",
+      "summary": "谷歌发布了新版AlphaFold模型，与DeepMind的研究相对独立。此外，官方还推出了两款语音模型。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+          "url": "https://www.qbitai.com/2026/12/516661.html",
+          "published_at": "2026-12-11T14:12:47+00:00",
+          "text": "两款语音模型，一并放送",
+          "id": "ad857315e05"
+        }
+      ]
+    },
+    {
+      "id": "e5420415420",
+      "title": "沃伦威胁AI行业高管入狱",
+      "summary": "马萨诸塞州参议员伊丽莎白·沃伦作为即将上任的参议院银行委员会主席，准备加强对AI行业的监管。她在外交关系委员会的演讲中表示，导致人员受害的AI模型的公司及其高管应承担民事和刑事责任，甚至可能面临监禁。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "published_at": "2026-12-11T13:00:00+00:00",
+          "text": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at the Council on Foreign Relations on Wednesday. \"The executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt.\" Fresh off of last week's high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulat … Read the full story at The Verge.",
+          "id": "a5420415420"
+        }
+      ]
+    },
+    {
+      "id": "e141e939dbc",
+      "title": "MiniMax内部模型MIM向科研开放",
+      "summary": "量子位报道，MiniMax的内部模型MIM从今天起开始向科研机构分级开放。该模型的部分前沿研究能力超出了预期，显示出在某些领域的强大潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+          "url": "https://www.qbitai.com/2026/12/516558.html",
+          "published_at": "2026-12-11T10:59:39+00:00",
+          "text": "“部分前沿研究能力超出预期”",
+          "id": "a141e939dbc"
+        }
+      ]
+    },
+    {
+      "id": "e9a4edaca56",
+      "title": "OpenFace：开源AI模型永久档案",
+      "summary": "OpenFace 是一个永久性的开源 AI 模型档案。该平台旨在为研究人员和开发者提供一个集中访问和共享开源 AI 资源的场所，促进AI领域的合作与创新。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://openface.co/",
+          "published_at": "2026-12-11T08:57:01+00:00",
+          "text": "OpenFace – A permanent archive for open-source AI models（HN 958 points，讨论: https://news.ycombinator.com/item?id=50850418）",
+          "id": "a9a4edaca56"
+        }
+      ]
+    },
+    {
+      "id": "ea6b30094c9",
+      "title": "无问芯穹中标广东联通AI项目",
+      "summary": "无问芯穹中标广东联通的产互AI+PC项目，将通过端云协同全栈技术加速端侧智能的落地。项目主要攻克整机推理、端云协同与内生安全三大关键技术难点。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+          "url": "https://www.qbitai.com/2026/12/516549.html",
+          "published_at": "2026-12-11T08:31:46+00:00",
+          "text": "攻坚整机推理、端云协同与内生安全三道关",
+          "id": "aa6b30094c9"
+        }
+      ]
+    },
+    {
+      "id": "eda26550642",
+      "title": "OpenAI 解散数学团队",
+      "summary": "OpenAI 最近被曝解散了其数学团队。在此之前，该团队正努力冲击一个世纪未解的数学猜想。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，OpenAI被曝解散了数学团队",
+          "url": "https://www.qbitai.com/2026/12/516523.html",
+          "published_at": "2026-12-11T05:29:48+00:00",
+          "text": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+          "id": "ada26550642"
+        }
+      ]
+    },
+    {
+      "id": "e043929fbd3",
+      "title": "Claude Duet全量上线",
+      "summary": "Claude Duet正式上线，Opus 5.5原生版本。该产品配备云电脑功能，并支持接入1.5万插件。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+          "url": "https://www.qbitai.com/2026/12/516515.html",
+          "published_at": "2026-12-11T02:50:22+00:00",
+          "text": "接入1.5万插件",
+          "id": "a043929fbd3"
+        }
+      ]
+    },
+    {
+      "id": "ef6caafb612",
+      "title": "智己压轴旗舰33.98万上市",
+      "summary": "智己汽车推出其旗舰车型，售价33.98万元。该车型全系标配3颗激光雷达和英伟达Thor芯片，后轮转向功能可由AI控制。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+          "url": "https://www.qbitai.com/2026/12/516470.html",
+          "published_at": "2026-12-11T01:44:17+00:00",
+          "text": "全系标配3颗激光雷达+英伟达Thor",
+          "id": "af6caafb612"
+        }
+      ]
+    },
+    {
+      "id": "effb7b29c78",
+      "title": "OmAI联汇赵天成探讨物理AI",
+      "summary": "在MEET2027大会上，OmAI的赵天成表示，通用智能正在从靠屏幕的模式转向物理世界。他提到，从云端深度思考到端侧毫秒级响应，物理AI需要重新构建大脑架构。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+          "url": "https://www.qbitai.com/2026/12/516452.html",
+          "published_at": "2026-12-11T01:35:42+00:00",
+          "text": "通用智能正在从屏幕走向物理世界",
+          "id": "affb7b29c78"
+        }
+      ]
+    },
+    {
+      "id": "e5f8ab4ecff",
+      "title": "AI对Advent of Code的影响",
+      "summary": "有报道称，Advent of Code的参与人数比以前减少了一半。文章探讨了人工智能可能对该编程挑战活动造成的影响。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Is AI killing Advent of Code? It's half the size it used to be",
+          "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+          "published_at": "2026-12-12T07:46:04+00:00",
+          "text": "Is AI killing Advent of Code? It's half the size it used to be（HN 23 points，讨论: https://news.ycombinator.com/item?id=50863489）",
+          "id": "a5f8ab4ecff"
+        }
+      ]
+    },
+    {
+      "id": "e33cb3a08de",
+      "title": "大规模演化策略：LLM调优新方法",
+      "summary": "一项研究介绍了大规模演化策略在大语言模型（LLM）调优中的应用，超越了传统的强化学习方法。该方法展示了在规模上的有效性，并为处理复杂任务提供了新的思路。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "published_at": "2026-12-11T17:12:56+00:00",
+          "text": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning（HN 211 points，讨论: https://news.ycombinator.com/item?id=50855968）",
+          "id": "a33cb3a08de"
+        }
+      ]
+    },
+    {
+      "id": "ec7cf579312",
+      "title": "SenseNova AI视频模型实现24小时直播",
+      "summary": "国产AI视频模型SenseNova Realita实现了24小时直播功能。此外，其每分钟生成成本仅为离线生成的1秒所需成本的一半，显示出极大的经济效益。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "published_at": "2026-12-11T13:53:48+00:00",
+          "text": "SenseNova Realita",
+          "id": "ac7cf579312"
+        }
+      ]
+    },
+    {
+      "id": "e51d5108110",
+      "title": "周枫展望2026年AI未来",
+      "summary": "网易有道CEO周枫在个人公众号上发表文章，展望2026年的AI发展。他指出，生产力AI将成为未来的重要趋势，为行业带来新的机遇和挑战。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+          "url": "https://www.qbitai.com/2026/12/516554.html",
+          "published_at": "2026-12-11T08:36:54+00:00",
+          "text": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+          "id": "a51d5108110"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 65,
+    "articles_new": 17,
+    "articles_filtered": 22,
+    "tokens": {
+      "prompt_tokens": 14805,
+      "completion_tokens": 1913
+    }
+  },
+  "mock": false
+}
