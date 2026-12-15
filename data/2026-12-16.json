@@ -1,0 +1,698 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:18:35+08:00",
+  "briefing": "今日导读：Nvidia暂停对中国的AI芯片出货，可能影响全球科技供应链。Hugging Face推出的新领域适应模型展示了AI在特定领域的深耕潜力。OpenAI的新功能Skydive通过语音交互大幅提升了计算操作效率。Perplexity则通过推出Agent API浏览器，进一步改进用户信息检索体验。",
+  "highlights": "今日看点：Nvidia暂停AI芯片出口到中国可能会对全球科技行业产生深远影响，尤其是人工智能芯片供应链上。与此形成对比，OpenAI、Hugging Face和Perplexity分别通过新功能和模型的推出展示了AI技术前沿的创新趋势，这可能推动企业在更精细化的小场景中应用AI。整体来看，今天的事件显示出AI领域在硬件和软件上的不同步推进，这一不平衡或将成为未来一段时间行业的焦点。",
+  "events": [
+    {
+      "id": "e7b1a45eb0a",
+      "title": "Hugging Face 推出领域适应模型",
+      "summary": "Hugging Face 博客发布了关于构建强大且领域适应的表格基础模型的文章。该模型旨在提高在特定领域下的表现，适应多种数据类型和应用场景。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nHugging Face推出了一个领域适应的AI模型。\n\n### 为什么令人兴奋\n该模型能在特定领域中提高效率，适应多种数据类型，提升领域内的AI应用能力。\n\n### 产品机会\n有可能催生新的行业定制型AI产品，提升行业AI应用精准度。\n\n### 格局影响\n对开源AI社区是一个重要加强，可能威胁商业化封闭AI解决方案的市场份额。\n\n### 冷静判断\n模型对特定领域的适应能力提升明显，开发者社区可能迅速拥抱。\n\n### 趋势坐标\n延续了特定领域AI优化趋势，符合近两周AI能力细分的档案趋势。",
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "published_at": "2026-12-15T15:13:08+00:00",
+          "text": "",
+          "id": "a7b1a45eb0a"
+        }
+      ]
+    },
+    {
+      "id": "e809a3077f8",
+      "title": "Nvidia暂停AI芯片向中国出货",
+      "summary": "Nvidia暂停向中国发货多款AI芯片，尽管根据目前的美国出口管制法律，这些芯片是允许销售的。此举或受市场状况和政策形势影响。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nNvidia宣布暂停向中国发货多款AI芯片。\n\n### 为什么令人兴奋\n此举可能影响AI芯片市场的供需平衡，进而影响各国在AI技术上的发展步伐。\n\n### 产品机会\n可能催生国产芯片的加速发展，或推动其他供应商进入这一市场空缺。\n\n### 格局影响\n对Nvidia、美国及中国的AI生态都将产生深远影响，可能加速其他国家芯片厂商的崛起。\n\n### 冷静判断\n此举对短期市场影响深远，但不排除未来政策调整可能带来的变化。\n\n### 趋势坐标\n印证了近期全球科技供应链面临的不确定性趋势，与近期AI计算资源瓶颈的报道有呼应。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "published_at": "2026-12-15T15:11:14+00:00",
+          "text": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+          "id": "a809a3077f8"
+        }
+      ]
+    },
+    {
+      "id": "eba2aeecae3",
+      "title": "Ash驱动真实机器人手臂",
+      "summary": "Ash利用8 GB Jetson驱动了一只真实的机器人手臂，技能通过模拟学习获得。这一成果展示了在硬件资源有限的情况下，如何实现高效的机器人控制。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "published_at": "2026-12-15T15:47:52+00:00",
+          "text": "",
+          "id": "aba2aeecae3"
+        }
+      ]
+    },
+    {
+      "id": "e09d7cfbf63",
+      "title": "Perplexity 推出 Agent API 浏览器",
+      "summary": "Perplexity 宣布推出其 Agent API，允许用户在一个浏览器中访问和互动。这一功能旨在增强用户体验，使得信息检索和处理更加高效。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Perplexity: The Browser in the Agent API",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+          "published_at": "2026-12-15T15:13:59+00:00",
+          "text": "Perplexity: The Browser in the Agent API（HN 30 points，讨论: https://news.ycombinator.com/item?id=50905922）",
+          "id": "a09d7cfbf63"
+        }
+      ]
+    },
+    {
+      "id": "ef95f531be0",
+      "title": "Freebuff 获 1500 万美元融资",
+      "summary": "获得 Y Combinator 支持的初创公司 Freebuff 宣布融资 1500 万美元，计划通过广告为其免费 AI 工具提供资金支持。该公司目前拥有 100 万用户，年收入达 750 万美元。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "published_at": "2026-12-15T14:00:00+00:00",
+          "text": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "id": "af95f531be0"
+        }
+      ]
+    },
+    {
+      "id": "e6276ecf027",
+      "title": "2026年企业AI使用大幅提升",
+      "summary": "2026年，企业AI使用量增长超过一倍，代理技术在多个行业得到应用。报告指出，前沿公司正在利用AI进行业务创新，呼吁企业为2027年的代理企业做好准备。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "published_at": "2026-12-15T06:00:00+00:00",
+          "text": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "id": "a6276ecf027"
+        }
+      ]
+    },
+    {
+      "id": "e2d99a31436",
+      "title": "Nubank 推出 AI 代理的 MCP 服务器",
+      "summary": "巴西的 Nubank 将为 AI 代理提供一个 MCP 服务器。这一举措旨在提升其技术基础设施，以支持更高效的人工智能应用。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Brazil's Nubank will provide an MCP server for AI agents",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en",
+          "published_at": "2026-12-15T01:24:02+00:00",
+          "text": "Brazil's Nubank will provide an MCP server for AI agents（HN 108 points，讨论: https://news.ycombinator.com/item?id=50899739）",
+          "id": "a2d99a31436"
+        }
+      ]
+    },
+    {
+      "id": "ea914997cff",
+      "title": "Phonon 开源三款 TTS 模型",
+      "summary": "Hugging Face 发布了 Phonon 项目的三款文本到语音（Text-to-Speech）模型，模型大小从 12 MB 减少到 22 MB。这些模型将以开源形式提供，旨在提升语音合成的效率和可用性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "published_at": "2026-12-15T00:00:00+00:00",
+          "text": "",
+          "id": "aa914997cff"
+        }
+      ]
+    },
+    {
+      "id": "e03e08b6ebf",
+      "title": "谷歌暂停与Mercor合作",
+      "summary": "谷歌暂停了与AI数据标注初创公司Mercor的合作。此举或将影响Mercor的业务发展和资金流动。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Google suspends work with AI data labeling startup Mercor",
+          "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+          "published_at": "2026-12-14T21:58:06+00:00",
+          "text": "Google suspends work with AI data labeling startup Mercor（HN 30 points，讨论: https://news.ycombinator.com/item?id=50897796）",
+          "id": "a03e08b6ebf"
+        }
+      ]
+    },
+    {
+      "id": "ec0e33447fe",
+      "title": "Cloudflare 与AI公司达成86亿美元协议",
+      "summary": "Cloudflare 宣布与一家领先的人工智能公司达成了总价值86亿美元的协议。这项交易将增强Cloudflare在AI领域的能力，推动其产品和服务的创新。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+          "published_at": "2026-12-14T21:31:50+00:00",
+          "text": "Cloudflare Announces $8.6B Agreement with Leading AI Company（HN 30 points，讨论: https://news.ycombinator.com/item?id=50897446）",
+          "id": "ac0e33447fe"
+        }
+      ]
+    },
+    {
+      "id": "e984161cfcc",
+      "title": "Anthropic发布模糊化Lean证明",
+      "summary": "Anthropic发布了有意模糊化的Lean证明，针对其所声称的几个重要声明。该证明的目的在于增加透明度和可靠性，同时保护发布内容的某些细节。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+          "published_at": "2026-12-14T20:58:22+00:00",
+          "text": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements（HN 36 points，讨论: https://news.ycombinator.com/item?id=50897003）",
+          "id": "a984161cfcc"
+        }
+      ]
+    },
+    {
+      "id": "e596894ac2d",
+      "title": "OpenAI 与 NORAD 合作推出节日活动",
+      "summary": "OpenAI 与北美空防司令部（NORAD）联合推出了三个节日活动，作为“NORAD Tracks Santa”项目的一部分。用户可以在假日工作坊中打扮精灵、设计自己的玩具或为经典节日故事增添个人风格。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "published_at": "2026-12-14T20:00:00+00:00",
+          "text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "id": "a596894ac2d"
+        }
+      ]
+    },
+    {
+      "id": "edd0a1ccf9e",
+      "title": "OpenAI Skydive：语音控制电脑",
+      "summary": "OpenAI推出了Skydive，这是一款通过语音直接控制计算机的新功能。用户可以与OpenAI的模型进行自然语言交互，实现高效的计算机操作。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "published_at": "2026-12-14T19:38:11+00:00",
+          "text": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "id": "add0a1ccf9e"
+        }
+      ]
+    },
+    {
+      "id": "ea88f38f77d",
+      "title": "OpenAI发布ChatGPT Skydive功能",
+      "summary": "OpenAI在其macOS桌面应用中推出重大升级，称更新后的ChatGPT可以控制电脑完成任务，速度是人类的17倍。该功能名为Skydive，基于OpenAI的新GPT-6.1 Terra模型，实现更高效的操作。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "published_at": "2026-12-14T19:00:00+00:00",
+          "text": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
+          "id": "aa88f38f77d"
+        }
+      ]
+    },
+    {
+      "id": "e6766033d8d",
+      "title": "Apple iOS 27.3 更新扩展 Siri 功能",
+      "summary": "Apple 刚刚发布了 iOS 27.3 更新，新增了 Siri AI 的扩展功能，同时对 Safari、健康和 Apple TV 应用进行了更新。此更新使 Siri 能够在信息、邮件、音乐、照片和日历等 Apple 自家应用中执行更多操作，而不仅仅是回应问题或基本语音命令。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "published_at": "2026-12-14T18:32:19+00:00",
+          "text": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
+          "id": "a6766033d8d"
+        }
+      ]
+    },
+    {
+      "id": "e250fe17bbc",
+      "title": "Skydive 让 ChatGPT 操控 Mac",
+      "summary": "Skydive 是一项新功能，允许 ChatGPT 实时查看和操作用户的 Mac。用户可以通过输入或语音指令来指导 ChatGPT 执行任务。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "id": "a250fe17bbc"
+        }
+      ]
+    },
+    {
+      "id": "e6b47347d51",
+      "title": "OpenAI探讨AI代理保险机制",
+      "summary": "Dean Ball 探讨了保险公司如何利用独立评估来定价研究实验室内失控的前沿AI代理的风险。此举可能为整合保险与AI安全提供新的思路。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "text": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+          "id": "a6b47347d51"
+        }
+      ]
+    },
+    {
+      "id": "eae77276cff",
+      "title": "苹果CEO谈AI战略与应用",
+      "summary": "苹果CEO John Ternus 表示，他每天多次使用AI，而不仅限于 Siri。在接受 OMR 播客采访时，Ternus defended Apple 的 AI 战略，强调不希望仅仅为了技术而推出新功能，并表示希望苹果的设备能最好地支持各种 AI 工具，包括其他公司的技术。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+          "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+          "published_at": "2026-12-14T17:37:01+00:00",
+          "text": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast , Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies. Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI. … Read the full story at The Verge.",
+          "id": "aae77276cff"
+        }
+      ]
+    },
+    {
+      "id": "ef41a806832",
+      "title": "3M发布开放权重模型",
+      "summary": "3M宣布推出多个开放权重模型，期待为开发者提供更多资源。相关模型的具体内容和应用场景也进行了详细介绍，旨在推动AI技术的普及和发展。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "3M open-weight models, and what's inside one",
+          "url": "https://ngrok.com/blog/open-weight-models",
+          "published_at": "2026-12-14T17:23:32+00:00",
+          "text": "3M open-weight models, and what's inside one（HN 82 points，讨论: https://news.ycombinator.com/item?id=50893372）",
+          "id": "af41a806832"
+        }
+      ]
+    },
+    {
+      "id": "e5194aaaa86",
+      "title": "Kara融资820万美元研发冷却AI芯片",
+      "summary": "Kara完成820万美元的融资，用于开发利用实验室培育的钻石冷却AI芯片。冷却AI芯片已成为行业中最具挑战性和高成本的瓶颈之一。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "published_at": "2026-12-14T17:00:00+00:00",
+          "text": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+          "id": "a5194aaaa86"
+        }
+      ]
+    },
+    {
+      "id": "e9c625edf74",
+      "title": "Google 推出新 Gemini Agent",
+      "summary": "Google 正在美国、加拿大、澳大利亚和韩国向用户推出新的 Gemini Agent。该代理将与 Muse 和 Instinct 展开竞争。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "published_at": "2026-12-14T17:00:00+00:00",
+          "text": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+          "id": "a9c625edf74"
+        }
+      ]
+    },
+    {
+      "id": "ebeb531d9ed",
+      "title": "Google Gemini AI 迎来大改版",
+      "summary": "Google 正在对 Gemini AI 进行重大改版，使其更类似于 Meta 的 Muse。虽然 Google 今年早些时候推出的 Gemini Spark 早于 Meta，但最初有限制且关注度较低。现在，Google 将 Spark 重新品牌为“Tasks”，并在新的“Agent”标签下推向市场，旨在增强其在 AI 助手竞争中的地位。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "published_at": "2026-12-14T17:00:00+00:00",
+          "text": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
+          "id": "abeb531d9ed"
+        }
+      ]
+    },
+    {
+      "id": "e29cc152597",
+      "title": "AgentJam 让代理间互通交流",
+      "summary": "AgentJam（YC W25）推出了一项新功能，允许用户的代理与网络上的其他代理进行沟通。该平台旨在实现不同代理之间的信息交互，增强互操作性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "url": "https://news.ycombinator.com/item?id=50891739",
+          "published_at": "2026-12-14T15:50:47+00:00",
+          "text": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web（HN 76 points，讨论: https://news.ycombinator.com/item?id=50891739）",
+          "id": "a29cc152597"
+        }
+      ]
+    },
+    {
+      "id": "ea9551e929c",
+      "title": "Anthropic CEO：我们不知AI模型如何运作",
+      "summary": "Anthropic的首席执行官表示，他们对AI模型的具体运作方式并不清楚。这一言论反映了业界对人工智能技术透明度和理解度的持续关注。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+          "published_at": "2026-12-14T15:29:52+00:00",
+          "text": "Anthropic boss says 'we don't know how' AI models work（HN 32 points，讨论: https://news.ycombinator.com/item?id=50891403）",
+          "id": "aa9551e929c"
+        }
+      ]
+    },
+    {
+      "id": "e841bfb967b",
+      "title": "Meta计划书籍扫描项目以训练AI",
+      "summary": "Meta计划通过购买实物书籍并进行工业扫描的方式来避免书籍版权问题，可能导致书籍在过程中被毁。内部文件显示，该项目曾计划在几个月内扫描多达2000万本书。此消息出现在出版商与数百名作者起诉Meta侵犯版权的背景下。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "published_at": "2026-12-14T15:27:04+00:00",
+          "text": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at one point involved plans to purchase and scan up to 20 million books within months, Politico reports. The documents surfaced after publishers and hundreds of authors sued Meta , accusing the company of copyright infringement for allegedly training its Muse Spark AI models on pirated copies o … Read the full story at The Verge.",
+          "id": "a841bfb967b"
+        }
+      ]
+    },
+    {
+      "id": "e8fac39ee94",
+      "title": "OXIL 实现 24s 重新加载 1M-token LLM",
+      "summary": "OXIL 在 64GB M1 Max 上实现了 1M-token 大型语言模型的冷启动重新加载，时间仅需 24 秒。这项技术显著提升了大规模语言模型的使用效率。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+          "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+          "published_at": "2026-12-14T14:02:47+00:00",
+          "text": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max（HN 32 points，讨论: https://news.ycombinator.com/item?id=50890109）",
+          "id": "a8fac39ee94"
+        }
+      ]
+    },
+    {
+      "id": "e763f7b94f1",
+      "title": "OpenAI 确保 AI 研究人类主导",
+      "summary": "OpenAI 在其博客中阐述了如何在超级智能时代保持人类对 AI 研究的掌控，并解释了其为何不追求完全递归自我改善的路径。该公司强调人类理解对于安全和有效的 AI 发展至关重要。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "text": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+          "id": "a763f7b94f1"
+        }
+      ]
+    },
+    {
+      "id": "e4ba7dcad9a",
+      "title": "B站AI创造公开赛迎年轻力量",
+      "summary": "12月14日，B站的「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。参赛者中，00后占比超过50%，近90%的参赛者为新面孔，展现出年轻创造力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+          "url": "https://www.qbitai.com/2026/12/517224.html",
+          "published_at": "2026-12-14T07:38:20+00:00",
+          "text": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+          "id": "a4ba7dcad9a"
+        }
+      ]
+    },
+    {
+      "id": "e69ddf4feae",
+      "title": "蚂蚁顾进杰谈医疗模型落地",
+      "summary": "在MEET2027活动中，蚂蚁的顾进杰指出，医疗模型的真正考验不在排行榜上，而是在实际落地应用中。他强调“智效比”是衡量模型成功与否的关键指标。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+          "url": "https://www.qbitai.com/2026/12/517194.html",
+          "published_at": "2026-12-14T07:28:29+00:00",
+          "text": "“智效比”是模型落地的关键",
+          "id": "a69ddf4feae"
+        }
+      ]
+    },
+    {
+      "id": "e0eb8aa2a1f",
+      "title": "网易有道张艺谈语音交互未来",
+      "summary": "在MEET2027会议上，网易有道创始人张艺表示，AI产品的竞争正向用户意图入口前移，语音交互将在未来两到三年迎来关键拐点。他强调了让Agent主动适应用户习惯的重要性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+          "url": "https://www.qbitai.com/2026/12/517036.html",
+          "published_at": "2026-12-14T04:51:49+00:00",
+          "text": "让Agent主动适应人的习惯",
+          "id": "a0eb8aa2a1f"
+        }
+      ]
+    },
+    {
+      "id": "e81906828a5",
+      "title": "Claude 支持 iOS 和 Android 小组件",
+      "summary": "Claude 现在可以在 iOS 和 Android 设备上创建自定义小组件。这些小组件本质上是运行在设备上的迷你应用，无需提交至应用商店。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "published_at": "2026-12-15T12:24:20+00:00",
+          "text": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+          "id": "a81906828a5"
+        }
+      ]
+    },
+    {
+      "id": "eaa83af113e",
+      "title": "Oracle 宣布 AI 投资全额融资到 2030 年",
+      "summary": "Oracle 公开表示其 AI 建设项目到 2030 年已获得全额融资，继续支持其人工智能发展。然而，Oracle 的剩余业绩义务显示出资本支出与收入之间的差距。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "published_at": "2026-12-15T00:46:47+00:00",
+          "text": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "id": "aaa83af113e"
+        }
+      ]
+    },
+    {
+      "id": "eae819e39d3",
+      "title": "GPT-6.3 Astra 视频创作强大",
+      "summary": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色。该产品的功能增强了创作者的灵活性和效率。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "published_at": "2026-12-15T00:41:50+00:00",
+          "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling（HN 804 points，讨论: https://news.ycombinator.com/item?id=50899404）",
+          "id": "aae819e39d3"
+        }
+      ]
+    },
+    {
+      "id": "e84ba1eb00f",
+      "title": "Perplexity获350亿美元估值",
+      "summary": "Perplexity成功转型为企业AI，最近获得了350亿美元的估值。此次融资得到了Nvidia的参与。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "published_at": "2026-12-14T20:41:52+00:00",
+          "text": "Perplexity's pivot to enterprise AI is working.",
+          "id": "a84ba1eb00f"
+        }
+      ]
+    },
+    {
+      "id": "ecc5dbc318d",
+      "title": "RSI推进行业优化系统转变",
+      "summary": "RSI正在从“人优化系统”向“系统优化系统”转型，旨在提升整体算力底座。Infra的策略也将从GPU Maxxing转向Token Maxxing，以适应新技术的发展。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+          "url": "https://www.qbitai.com/2026/12/517135.html",
+          "published_at": "2026-12-14T07:10:12+00:00",
+          "text": "Infra要从GPU Maxxing转向Token Maxxing",
+          "id": "acc5dbc318d"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "Google DeepMind"
+  ],
+  "stats": {
+    "articles_fetched": 88,
+    "articles_new": 35,
+    "articles_filtered": 38,
+    "tokens": {
+      "prompt_tokens": 21758,
+      "completion_tokens": 3415
+    }
+  },
+  "mock": false
+}
