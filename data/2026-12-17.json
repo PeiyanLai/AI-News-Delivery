@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:55:17+08:00",
+  "briefing": "今日导读，Meta扩大了Muse的内容创作能力，使其能生成图像和视频。Google DeepMind推出了新的网络模型和自然对话技术，继续推动AI前沿。另有数家公司因AI安全问题引起关注，州检察长呼吁对前沿AI进行监管。",
+  "highlights": "今日看点：多个事件显示AI能力边界的移动。Meta的Muse功能扩展显示科技公司正致力于多域内容创作，这可能会重塑市场格局。同时，Google通过其新的网络模型及对话技术，继续引领AI的发展。此外，AI安全和监管成为焦点，表明在快速发展的背后，人们对其潜在风险的担忧与日俱增。",
+  "events": [
+    {
+      "id": "e624cc6e8f0",
+      "title": "Meta Muse 增加图像和视频生成",
+      "summary": "Meta 的 Muse 代理现在可以生成图像和视频，并通过其社交媒体的各个应用程序进行分享。这一新功能为用户提供了更丰富的内容创作能力。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nMeta Muse引入了图像和视频生成功能，通过社交媒体分享，增强用户的创作能力。\n\n### 为什么令人兴奋\n这一更新拓展了用户的创作工具，使非专业用户也能轻松创作多媒体内容，显示出AI在创意领域的巨大潜力。\n\n### 产品机会\n新功能可以催生一系列新的社交媒体应用或创意工具，鼓励用户生成个性化内容，可能会对市场产生重大影响。\n\n### 格局影响\nMeta在社交媒体创新中再次领先，这对竞争对手形成了挑战，开源阵营可能需要加速相关技术的发展。\n\n### 冷静判断\n尽管功能强大，但需要评估生成内容的质量和应用场景的多样性，普及率和实际使用情况会是关键。\n\n### 趋势坐标\n呼应了AI技术在内容创作领域的重要性，与谷歌在AI应用上的努力相呼应。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "published_at": "2026-12-17T01:09:22+00:00",
+          "text": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "id": "a624cc6e8f0"
+        }
+      ]
+    },
+    {
+      "id": "ed475ccd61a",
+      "title": "Google推出首个前沿网络模型Titanium",
+      "summary": "Google推出了Titanium，这是其首个专门针对前沿网络的模型。该模型具有显著能力，并帮助研究人员发现了关键系统中的零日漏洞。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nGoogle推出了Titanium，一个新的前沿网络模型，帮助发现系统中的安全漏洞。\n\n### 为什么令人兴奋\n该模型具有强大的漏洞检测能力，提高了网络安全水平，帮助研究人员更主动地防御潜在威胁。\n\n### 产品机会\nTitanium可以集成到安全软件中，实时检测和修复漏洞，此功能对关键基础架构保护尤为重要。\n\n### 格局影响\nGoogle在网络安全领域的投入可能迫使其他公司加大研发力度，并可能重新设计其安全技术策略。\n\n### 冷静判断\n这一技术显然可以应用于生产环境，但实际效果取决于模型的可扩展性和检测的准确度。\n\n### 趋势坐标\n与最近两周网络安全增强技术的发展趋势一致，是对日益严峻的网络安全威胁的正面回应。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "published_at": "2026-12-16T22:01:11+00:00",
+          "text": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+          "id": "ad475ccd61a"
+        }
+      ]
+    },
+    {
+      "id": "e5d5f694a88",
+      "title": "涉嫌安全标准违规的OpenAI与Anthropic",
+      "summary": "前OpenAI和Anthropic研究人员在宣誓声明中指控，这些公司为维持竞争力而放松了安全标准，员工的财务激励和激烈竞争可能影响了公司自我监管AI安全实践的能力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published_at": "2026-12-17T00:21:58+00:00",
+          "text": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "id": "a5d5f694a88"
+        }
+      ]
+    },
+    {
+      "id": "e7ae2946bb0",
+      "title": "80岁开发AI智慧游乐场",
+      "summary": "一位80岁的开发者创建了一个名为智慧游乐场的项目，利用人工智能技术进行探索和学习。这个项目旨在促进知识的交流和互动，帮助用户获取智慧和见解。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "url": "https://wisdomtable.ai/",
+          "published_at": "2026-12-16T23:02:25+00:00",
+          "text": "Show HN: I'm 80 and built a wisdom playground with AI（HN 135 points，讨论: https://news.ycombinator.com/item?id=50927560）",
+          "id": "a7ae2946bb0"
+        }
+      ]
+    },
+    {
+      "id": "e05865f2fd7",
+      "title": "Google DeepMind 推出 Gemini Live 1",
+      "summary": "Google DeepMind 发布了 Gemini Live 1 和 Gemini Live Duplex 1，这两个产品旨在推动自然对话的前沿技术。它们采用了先进的人工智能算法，旨在提高人机交互的自然性和流畅度。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "published_at": "2026-12-16T20:07:25+00:00",
+          "text": "Gemini Live 1 and Gemini Live Duplex 1（HN 240 points，讨论: https://news.ycombinator.com/item?id=50925298）",
+          "id": "a05865f2fd7"
+        },
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "published_at": "2026-12-16T20:03:38+00:00",
+          "text": "",
+          "id": "a1b0d3f6ab7"
+        }
+      ]
+    },
+    {
+      "id": "eea7daf6e72",
+      "title": "Meta推出AI智能眼镜Muse功能",
+      "summary": "Meta在美国推出了其AI智能眼镜上的Muse功能的公测版本，用户可以通过称呼Muse唤醒眼镜。该功能支持用户设置购物提醒、查询旅行行程的下一步，或将活动添加到日历中，并能在不同设备间进行任务。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "published_at": "2026-12-16T18:30:00+00:00",
+          "text": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone. Meta says the beta is \"starting with a focused set of expe … Read the full story at The Verge.",
+          "id": "aea7daf6e72"
+        }
+      ]
+    },
+    {
+      "id": "edb43181a3d",
+      "title": "Google 学校可关闭搜索 AI 功能",
+      "summary": "谷歌在与联邦贸易委员会达成10亿美元的和解后，将允许学校关闭搜索中的AI功能。此前，谷歌曾表示，由于AI与搜索功能深度集成，关闭AI功能会导致无法访问搜索。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "published_at": "2026-12-16T17:39:53+00:00",
+          "text": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+          "id": "adb43181a3d"
+        }
+      ]
+    },
+    {
+      "id": "ec0248bc467",
+      "title": "DeepSeek Flash 超越 Sonnet 和 GPT-6",
+      "summary": "新的 DeepSeek Flash 在我们的编程基准测试中表现优于 Sonnet 5.5 和 GPT-6 Astra。该产品在优化代码方面展现了显著的性能提升。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "published_at": "2026-12-16T16:53:55+00:00",
+          "text": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark（HN 212 points，讨论: https://news.ycombinator.com/item?id=50922254）",
+          "id": "ac0248bc467"
+        }
+      ]
+    },
+    {
+      "id": "eb58f395e0b",
+      "title": "OpenAI提倡简化AI代理",
+      "summary": "随着AI代理的热潮加速，OpenAI表示，未来的一年将专注于简化使用户更容易使用代理AI。OpenAI核心产品与平台负责人Thibault Sottiaux在采访中提到，这一新战略旨在扩大客户基础，尽管公众对AI的担忧依然存在。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "published_at": "2026-12-16T16:33:19+00:00",
+          "text": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
+          "id": "ab58f395e0b"
+        }
+      ]
+    },
+    {
+      "id": "e85e46afb51",
+      "title": "799美元的AI热水器",
+      "summary": "一款名为$799-a-month的热水器，每月租金为799美元，利用两块RTX 4090显卡来加热淋浴水并运行人工智能。该设备创新性地将高性能计算与家庭热水设施结合。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "published_at": "2026-12-16T16:24:50+00:00",
+          "text": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI（HN 198 points，讨论: https://news.ycombinator.com/item?id=50921838）",
+          "id": "a85e46afb51"
+        }
+      ]
+    },
+    {
+      "id": "ea86a87e2ba",
+      "title": "AI 挑战问题解决研究成果",
+      "summary": "一项研究表明，人工智能（AI）正在削弱数十年来在有效问题解决方面的研究成果。研究指出，AI 技术可能改变人们解决问题的方式，并对传统方法产生负面影响。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI undermines decades of research on effective problem solving",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "published_at": "2026-12-16T16:23:17+00:00",
+          "text": "AI undermines decades of research on effective problem solving（HN 386 points，讨论: https://news.ycombinator.com/item?id=50921804）",
+          "id": "aa86a87e2ba"
+        }
+      ]
+    },
+    {
+      "id": "e486cd75f8f",
+      "title": "Google DeepMind 推出 Gemini Titanium 网络防御方案",
+      "summary": "Google DeepMind 推出了 Gemini Titanium，一种前沿的网络防御技术。该系统旨在提升防网络攻击的能力，利用先进的AI算法来实时识别和应对网络威胁。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "published_at": "2026-12-16T16:00:35+00:00",
+          "text": "",
+          "id": "a486cd75f8f"
+        }
+      ]
+    },
+    {
+      "id": "ec08d0e268c",
+      "title": "四州起诉AI巨头阻止发展",
+      "summary": "新墨西哥、罗德岛、肯塔基和新罕布什尔州的检察长对OpenAI、Anthropic、Google、Meta和SpaceX等AI公司提起诉讼，旨在阻止它们开发越来越强大的AI模型。诉讼指出，这些模型可能对公共安全构成威胁，反映出人们对AI公司发展的担忧和监管滞后的问题。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "published_at": "2026-12-16T13:13:06+00:00",
+          "text": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times , comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that regulation is moving too slowly to address the risks. The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times . T … Read the full story at The Verge.",
+          "id": "ac08d0e268c"
+        }
+      ]
+    },
+    {
+      "id": "e3e457bc640",
+      "title": "ChatGPT 推出 Skydive 功能",
+      "summary": "ChatGPT 的 Skydive 语音控制模式现已在 MacOS 的桌面应用中推出。用户需要拥有 Pro 账户（每月100美元）才能使用该功能，并需允许 Skydive 访问音频和屏幕内容。OpenAI 表示不会保存用户的图像或视频。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "published_at": "2026-12-16T13:00:00+00:00",
+          "text": "Skydive is a good listener. I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100 per month) or higher to access it, and need to let Skydive record your audio and screen content. It'll also need access your microphone. Not for the faint of heart, although OpenAI says it doesn't save images or video of what's on your screen. Once it's enabled, … Read the full story at The Verge.",
+          "id": "a3e457bc640"
+        }
+      ]
+    },
+    {
+      "id": "e19e31c1d63",
+      "title": "Hugging Face 发布新备忘录系列",
+      "summary": "Hugging Face 发布了一系列新的备忘录，旨在分享公司在人工智能领域的最新进展和未来计划。这些备忘录将涵盖技术创新、产品更新以及对行业趋势的看法。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "published_at": "2026-12-16T12:20:44+00:00",
+          "text": "",
+          "id": "a19e31c1d63"
+        }
+      ]
+    },
+    {
+      "id": "e40124d1615",
+      "title": "LocalGPT：本地 LLM 服务器的应用",
+      "summary": "LocalGPT 是一款适用于 iOS 和 Android 的应用程序，旨在让用户使用自己的大型语言模型（LLM）服务器。该应用提供类似 ChatGPT 的体验，并支持在本地环境中运行。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+          "url": "https://github.com/yazinsai/localgpt",
+          "published_at": "2026-12-16T04:35:52+00:00",
+          "text": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server（HN 36 points，讨论: https://news.ycombinator.com/item?id=50914919）",
+          "id": "a40124d1615"
+        }
+      ]
+    },
+    {
+      "id": "ebab42aca15",
+      "title": "德意志电信借助OpenAI实现实时翻译",
+      "summary": "德意志电信使用OpenAI模型和Codex，构建实时AI翻译功能，应用于电话通话中。这一技术突破打破了语言障碍，推动了创新的加速。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "text": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "id": "abab42aca15"
+        }
+      ]
+    },
+    {
+      "id": "e4c652b4198",
+      "title": "Brex 测试 Daybreak 加速安全审核",
+      "summary": "Brex 正在应用安全领域测试 Daybreak。该公司的信任主管分享了工程师在早期审核中关于优先警报的经验教训。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "text": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "id": "a4c652b4198"
+        }
+      ]
+    },
+    {
+      "id": "ef258e33b5e",
+      "title": "Hugging Face 发布 tokenizers v1.0.0",
+      "summary": "Hugging Face 发布了 tokenizers v1.0.0 版本。新版本在性能和准确性上进行了提升，并致力于在各平台上保持一致性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "text": "",
+          "id": "af258e33b5e"
+        }
+      ]
+    },
+    {
+      "id": "e03613f4dee",
+      "title": "与Arm携手推进模型硬件标准",
+      "summary": "Anthropic与Arm合作，旨在提升模型硬件标准。这一合作将致力于推动行业在硬件方面的统一和优化，以增强AI模型的性能和效率。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "published_at": "",
+          "text": "Advancing the Model Hardware Standard with Arm",
+          "id": "a03613f4dee"
+        }
+      ]
+    },
+    {
+      "id": "ec958c4d0f8",
+      "title": "州检察长呼吁监管前沿AI",
+      "summary": "四位州检察长呼吁利用现有的过失和公共滋扰等法律，来限制潜在危险的前沿AI开发，而不是等待立法者通过新的安全立法。这一行动反映了对前沿AI技术风险的关注。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "published_at": "2026-12-16T20:48:54+00:00",
+          "text": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+          "id": "ac958c4d0f8"
+        }
+      ]
+    },
+    {
+      "id": "ebc9e82c2ed",
+      "title": "Allstate 持续遭遇 AI 工具攻击",
+      "summary": "Allstate 公司几乎持续遭到 AI 工具的攻击。这些攻击表现出日益增长的 AI 技术风险，给公司的安全系统带来了严峻挑战。相关研究显示，攻击显著影响了公司的运营和客户服务质量。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "url": "https://www.allstate.com/serviceupdate",
+          "published_at": "2026-12-16T16:22:03+00:00",
+          "text": "Allstate has been attacked almost continuously by AI tools（HN 434 points，讨论: https://news.ycombinator.com/item?id=50921788）",
+          "id": "abc9e82c2ed"
+        }
+      ]
+    },
+    {
+      "id": "e91d0dd82b0",
+      "title": "AI购物的发展与挑战",
+      "summary": "2023年9月，AI购物的发展引发关注。正如1916年在孟菲斯开设的第一家Piggly Wiggly自助超市改变了顾客购物方式，当前的AI购物也在尝试为消费者提供新的选择及便利。尽管存在一些技术问题，但这一新兴领域可能对商业带来积极影响。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "AI shopping is glitchy, messy, and maybe great for business",
+          "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "published_at": "2026-12-16T12:00:00+00:00",
+          "text": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we understand it was typically done by a store clerk, who did the actual collecting of grocery items on behalf of the customer. It seems obvious now, but at the time it was revolutionary. As Lisa C. Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store , the change from … Read the full story at The Verge.",
+          "id": "a91d0dd82b0"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "error": "HTTPSConnectionPool(host='www.qbitai.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.qbitai.com', port=443) at 0x783b9020cb60>, 'Connect"
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [],
+  "stats": {
+    "articles_fetched": 98,
+    "articles_new": 24,
+    "articles_filtered": 25,
+    "tokens": {
+      "prompt_tokens": 17338,
+      "completion_tokens": 2738
+    }
+  },
+  "mock": false
+}
