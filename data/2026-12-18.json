@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:50:58+08:00",
+  "briefing": "今日导读：Thinking Machines发布了备受期待的实时AI模型，标志着AI技术在实时应用上的又一突破；OpenAI发布全球选后报告，探讨了GPT在选举中的信息可靠性贡献；Hugging Face与Mistral进行重要更新，展示了AI模型的创新能力。",
+  "highlights": "今日看点：Thinking Machines的实时AI模型发布引发了业界关注，它展现了AI在实时应用上的突破和潜力。与此同时，OpenAI发布的全球选后报告强调了AI系统在选举中确保信息可靠的努力。Hugging Face对其AI模型的调优和扩展，使得AI技术在复杂任务中的表现更上一层楼。总体而言，这些事件共同表明AI模型在实时性和复杂任务优化上的进展，为AI在实时应用和精准任务处理上的未来发展奠定了基础。",
+  "events": [
+    {
+      "id": "e1fd9096066",
+      "title": "Thinking Machines 发布实时 AI 模型",
+      "summary": "经过一年的波折，Murati 的 Thinking Machines 正式推出了其实时 AI 模型，并在有限范围内进行预览。这款模型是其七个月前首次展示后的实际成果。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nThinking Machines推出了实时AI模型，可在有限范围内进行应用。\n\n### 为什么令人兴奋\n标志着AI模型在实时处理能力上的进步，让复杂任务能够及时完成。\n\n### 产品机会\n该技术可用于实时数据处理、互动产品和智能助手的开发。\n\n### 格局影响\n对传统的批处理模型构成挑战，增加了开源和商业公司的竞争压力。\n\n### 冷静判断\n目前仅在有限范围内预览，需观察其在更大规模应用上的表现。\n\n### 趋势坐标\n反映出如何应对复杂任务和环境的实时处理趋势，与过去两周内的精细化模型调优事件相呼应。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "published_at": "2026-12-18T01:32:25+00:00",
+          "text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "id": "a1fd9096066"
+        }
+      ]
+    },
+    {
+      "id": "e7379159793",
+      "title": "OpenAI 全面选后报告发布",
+      "summary": "OpenAI 发布了关于 ChatGPT 在 2026 年帮助选民获取可靠信息的全球选后报告。该报告涵盖了遏制 AI 滥用和保护选举系统的努力。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nOpenAI的报告探讨了ChatGPT在确保选举信息可靠性中的作用。\n\n### 为什么令人兴奋\n强调了AI在社会关键领域的影响力，以及对AI应用伦理和安全的持续探索。\n\n### 产品机会\n提供可用于验证选举和重大事件信息的AI工具，与现有新闻和媒体市场整合。\n\n### 格局影响\n对OpenAI的透明性和负责态度给予认可，提升了其在AI治理中的领导地位。\n\n### 冷静判断\n报告展示了AI在公共责任中的应用潜力，但实际影响还有待历史检验。\n\n### 趋势坐标\n印证了AI在关键领域应用的趋势，与AI在社会事务中的实际应用案例相呼应。",
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "text": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "id": "a7379159793"
+        }
+      ]
+    },
+    {
+      "id": "e59f1bf3e6f",
+      "title": "Hugging Face 发布 NVIDIA Nemotron 3.5 调优",
+      "summary": "Hugging Face blog 发布了关于对 NVIDIA Nemotron 3.5 进行微调的文章，聚焦于如何为代理中的模型移交优化决策。该更新旨在提升模型在复杂任务中的响应能力和精准度。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "published_at": "2026-12-17T22:51:03+00:00",
+          "text": "",
+          "id": "a59f1bf3e6f"
+        }
+      ]
+    },
+    {
+      "id": "e1501d45881",
+      "title": "AI 公司直言不讳的言论",
+      "summary": "多家 AI 公司在最近的讨论中坦言了行业内部的一些真实想法。他们公开表达了对技术发展的看法，讨论了未来可能面临的挑战与机遇。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI companies said the quiet part out loud",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+          "published_at": "2026-12-17T21:33:07+00:00",
+          "text": "AI companies said the quiet part out loud（HN 125 points，讨论: https://news.ycombinator.com/item?id=50943084）",
+          "id": "a1501d45881"
+        }
+      ]
+    },
+    {
+      "id": "e826ff95d40",
+      "title": "vLLM新增Molmo 3功能",
+      "summary": "Hugging Face Blog宣布为vLLM添加了分割和无文本指向功能，以支持Molmo 3。这一更新旨在提升模型在处理复杂任务时的表现，提供更多功能和灵活性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "published_at": "2026-12-17T19:24:18+00:00",
+          "text": "",
+          "id": "a826ff95d40"
+        }
+      ]
+    },
+    {
+      "id": "eec20de4376",
+      "title": "Mistral 发布 5 Nano 和 Flash 模型",
+      "summary": "Mistral 近日推出了新的 AI 模型 5 Nano 和 5 Flash。这两个模型旨在提高处理效率和性能，以应对不断增长的 AI 应用需求。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "published_at": "2026-12-17T18:33:57+00:00",
+          "text": "Mistral 5 Nano and Flash（HN 958 points，讨论: https://news.ycombinator.com/item?id=50940325）",
+          "id": "aec20de4376"
+        }
+      ]
+    },
+    {
+      "id": "e76c0668f7f",
+      "title": "Mistral推出两款开源AI模型",
+      "summary": "法国AI初创公司Mistral发布了两款较小但性能强大的开源模型，旨在与中国竞争对手在表现和效率上进行竞争，力争在AI领域占据领导地位。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "published_at": "2026-12-17T18:29:37+00:00",
+          "text": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "id": "a76c0668f7f"
+        }
+      ]
+    },
+    {
+      "id": "ebd3f7bc849",
+      "title": "Claude 提供便捷语音输入功能",
+      "summary": "Claude 桌面应用新增快速写作测试功能，用户可以在其他应用程序中直接使用语音输入文本。用户需在设置中启用快速写作，并使用快捷键开始 dictation，Claude 也能为用户生成草稿，此功能适用于几乎所有应用网页，除了终端和密码字段。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "You can use Claude to dictate text in other apps and websites now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "published_at": "2026-12-17T18:12:25+00:00",
+          "text": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields … Read the full story at The Verge.",
+          "id": "abd3f7bc849"
+        }
+      ]
+    },
+    {
+      "id": "ef4110be563",
+      "title": "Granite Switch 4.1.2 更新发布",
+      "summary": "Hugging Face 发布了 Granite Switch 4.1.2 版本，该版本增强了前沿模型与 Granite Switch 的整合。新更新旨在提升模型的性能与兼容性，支持更多的功能与应用场景。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "published_at": "2026-12-17T17:52:43+00:00",
+          "text": "",
+          "id": "af4110be563"
+        }
+      ]
+    },
+    {
+      "id": "eaf7dffea43",
+      "title": "新ML工程师代理超越OpenAI MLE-bench",
+      "summary": "一组开发者展示了他们构建的机器学习工程师代理，该代理在OpenAI的MLE-bench基准测试中表现优异，取得了领先成绩。该项目引起了广泛关注，开发者分享了他们的技术细节与实现过程。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+          "url": "https://www.impulselabs.ai/",
+          "published_at": "2026-12-17T15:08:05+00:00",
+          "text": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench（HN 22 points，讨论: https://news.ycombinator.com/item?id=50936869）",
+          "id": "aaf7dffea43"
+        }
+      ]
+    },
+    {
+      "id": "ebeea060f09",
+      "title": "金融机构对AI代理责任声明",
+      "summary": "多家金融机构如Citibank、Bank of America及JPMorgan Chase警告客户，如果你将账户访问权限交给AI代理，后果自负。PNC银行更新政策，自12月19日起，客户需要对其授权代理的行为负责，包括其发起的交易。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "published_at": "2026-12-17T13:30:00+00:00",
+          "text": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
+          "id": "abeea060f09"
+        }
+      ]
+    },
+    {
+      "id": "e117e77df9a",
+      "title": "36B国产具身模型免费开放API",
+      "summary": "一款名为36B的国产具身模型刷新了分类榜单，推理成本低至7分钱。该模型实现了跨本体、跨任务的零样本泛化，并现已免费开放API供用户使用。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+          "url": "https://www.qbitai.com/2026/12/517829.html",
+          "published_at": "2026-12-17T11:50:19+00:00",
+          "text": "跨本体跨任务零样本泛化",
+          "id": "a117e77df9a"
+        }
+      ]
+    },
+    {
+      "id": "e757e7b3e0a",
+      "title": "AI自主科研系统开源发布",
+      "summary": "量子位推出24小时AI自主科研系统，完全开源。该系统能让AI自主研究量子物理，探索科研的新可能性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+          "url": "https://www.qbitai.com/2026/12/517821.html",
+          "published_at": "2026-12-17T11:48:44+00:00",
+          "text": "24小时AI自主科研系统，完全开源",
+          "id": "a757e7b3e0a"
+        }
+      ]
+    },
+    {
+      "id": "e3d57441a62",
+      "title": "DeepSeek开源昇腾推理代码",
+      "summary": "DeepSeek最近开源了昇腾推理代码，标志着国产算力生态的一个新阶段。此举旨在利用国产大模型对国产芯片进行优化，进一步推动国产技术的发展。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "published_at": "2026-12-17T10:54:26+00:00",
+          "text": "国产算力生态迎来新变量",
+          "id": "a3d57441a62"
+        }
+      ]
+    },
+    {
+      "id": "e8353171cdd",
+      "title": "威云创达探索物理AI新路径",
+      "summary": "威云创达正在推动物理AI的发展，探索空间智能与异构算力的协同应用。他们致力于构建坚实的底层技术基础，以实现物理AI的实际落地。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+          "url": "https://www.qbitai.com/2026/12/517786.html",
+          "published_at": "2026-12-17T10:00:11+00:00",
+          "text": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+          "id": "a8353171cdd"
+        }
+      ]
+    },
+    {
+      "id": "e866e9d20a0",
+      "title": "AIROB推出消费级四足机器人Brio",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人Brio首次公开亮相。这款机器人专为家庭环境设计，具有多种智能功能。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "AIROB消费级四足机器人Brio首次公开亮相",
+          "url": "https://www.qbitai.com/2026/12/517780.html",
+          "published_at": "2026-12-17T09:49:46+00:00",
+          "text": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+          "id": "a866e9d20a0"
+        }
+      ]
+    },
+    {
+      "id": "e5ecab2cb2b",
+      "title": "OpenAI Skydive 推出飞具身智能",
+      "summary": "OpenAI 发布了 Skydive，一个新的飞具身智能系统。这一系统的设计灵感来源于宇树提出的“大睡理论”，旨在推动人工智能技术的发展。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+          "url": "https://www.qbitai.com/2026/12/517765.html",
+          "published_at": "2026-12-17T09:34:39+00:00",
+          "text": "",
+          "id": "a5ecab2cb2b"
+        }
+      ]
+    },
+    {
+      "id": "e1602d01abd",
+      "title": "Higgsfield 快速成长的 AI 视频业务",
+      "summary": "Higgsfield 的联合创始人解释了推动该 AI 视频初创公司快速增长的因素，以及其如何计划在竞争中保持领先地位。公司致力于开发创新的视频技术，以满足市场需求。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "published_at": "2026-12-17T04:53:24+00:00",
+          "text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "id": "a1602d01abd"
+        }
+      ]
+    },
+    {
+      "id": "e3bf7f4bcff",
+      "title": "PerfectTed 利用 AI 赋能业务",
+      "summary": "PerfectTed 利用 ChatGPT、Codex 和 OpenAI API 来激发创意、自动化工作流程，并赋权团队，以便扩展其全球抹茶品牌。该公司通过这些技术提升了业务效率和创新能力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "id": "a3bf7f4bcff"
+        }
+      ]
+    },
+    {
+      "id": "e2521eacaea",
+      "title": "Hugging Face AI 评估生态系统",
+      "summary": "Hugging Face 发布了一篇博文，探讨了 AI 评估生态系统，包括专业知识、可访问性和开放性等方面。该文旨在提高对 AI 评估方法的认识，并促进相关领域的合作与进步。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "text": "",
+          "id": "a2521eacaea"
+        }
+      ]
+    },
+    {
+      "id": "e824bc94222",
+      "title": "SmolSwarm: 自我蒸馏协作学习",
+      "summary": "Hugging Face 发布了一项名为 SmolSwarm 的新研究，旨在通过自我蒸馏在多智能体系统中实现协作学习。该方法致力于提高智能体在复杂任务中的效率和表现，展现出在处理特定任务时的显著进步。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "text": "",
+          "id": "a824bc94222"
+        }
+      ]
+    },
+    {
+      "id": "e917cf8471a",
+      "title": "AI代理在计算架构设计中的评估",
+      "summary": "一项研究评估了AI代理在开放式计算架构设计中的表现。研究者探讨了AI在复杂系统设计中的能力及其应用潜力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Evaluating AI agents on open-ended computer architecture design",
+          "url": "https://arxiv.org/abs/2612.21142",
+          "published_at": "2026-12-16T20:19:19+00:00",
+          "text": "Evaluating AI agents on open-ended computer architecture design（HN 25 points，讨论: https://news.ycombinator.com/item?id=50925475）",
+          "id": "a917cf8471a"
+        }
+      ]
+    },
+    {
+      "id": "e014a9761ab",
+      "title": "OmAI发布OttoPlex御行F1智飞盒子",
+      "summary": "OmAI联汇正式发布了OttoPlex御行F1智飞盒子，该产品旨在构筑无人机具身智能的通用大脑软硬一体布局。这一发布标志着在无人机智能化领域的重要进展。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+          "url": "https://www.qbitai.com/2026/12/517693.html",
+          "published_at": "2026-12-17T06:04:03+00:00",
+          "text": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+          "id": "a014a9761ab"
+        }
+      ]
+    },
+    {
+      "id": "eeaa2f2c855",
+      "title": "腾讯Hy Image3.5正式发布",
+      "summary": "腾讯混元发布了Hy Image3.5，支撑精准可控的专业创作工作流。内部盲测显示，Hy Image3.5的综合能力较上一代Hy Image3.5 preview提升超过30%。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+          "url": "https://www.qbitai.com/2026/12/517675.html",
+          "published_at": "2026-12-17T03:24:00+00:00",
+          "text": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+          "id": "aeaa2f2c855"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [],
+  "stats": {
+    "articles_fetched": 97,
+    "articles_new": 24,
+    "articles_filtered": 30,
+    "tokens": {
+      "prompt_tokens": 17218,
+      "completion_tokens": 2601
+    }
+  },
+  "mock": false
+}
