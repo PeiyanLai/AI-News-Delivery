@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:46:25+08:00",
+  "briefing": "今日导读：OpenAI新增的ChatGPT视频聊天功能，再次拓展了其产品产品边界；与此同时，谷歌AI可解释性团队负责人的辞职引发关注；多个美国零售商停售AI聊天机器人玩具，因安全和隐私问题倍受担忧。Anthropic积极推动AI节奏发展，提高AI安全性及研究生物学应用的前景。",
+  "highlights": "今日看点主要围绕AI产品的功能拓展和安全性问题。OpenAI推出的视频聊天功能极大扩展了文本AI的互动形式，体现出AI在多模态交互领域的潜力。而消费者对AI聊天机器人玩具的隐私安全担忧显示出行业尚未完全克服相关挑战。同时，Anthropic一方面继续推动AI研究速度，一方面也在加强AI安全措施，显示出其积极且谨慎的发展策略。",
+  "events": [
+    {
+      "id": "e2eef5e54d0",
+      "title": "OpenAI为ChatGPT新增视频聊天功能",
+      "summary": "OpenAI在ChatGPT中增加了实时视频聊天功能。用户可以通过手机摄像头展示周围环境，以获取基于所见内容的答案。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nOpenAI引入了视频聊天功能，让ChatGPT支持基于视觉内容的交互。\n\n### 为什么令人兴奋\n这个功能将大幅提高ChatGPT的交互能力，从纯文本向多模态拓展，使用户体验更具沉浸感和实时反馈能力。\n\n### 产品机会\n可以用于远程协助、教育培训等场合，扩展现有文本交互产品形态，创造新的使用场景。\n\n### 格局影响\n提升了对其它AI助手的竞争力，可能威胁到传统视频交互软件。\n\n### 冷静判断\n引入视频后，是否会增加用户终端的硬件要求，可能限制其普及速度。\n\n### 趋势坐标\n加强多模态AI能力是大势所趋，与此前多模态生成与识别功能的增强一致。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "text": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+          "id": "a2eef5e54d0"
+        }
+      ]
+    },
+    {
+      "id": "e2cdcfbd5f1",
+      "title": "Casado：AI安全不需担忧",
+      "summary": "Andreessen Horowitz的知名AI投资人马丁·卡萨多表示，尽管他对AI有不少担忧，但网络安全并不让他感到害怕。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "published_at": "2026-12-18T23:43:27+00:00",
+          "text": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "id": "a2cdcfbd5f1"
+        }
+      ]
+    },
+    {
+      "id": "ed62a01499d",
+      "title": "Anthropic倡导AI发展节奏",
+      "summary": "华尔街预测Anthropic未来将带来万亿美金的收入。尽管AI公司、安全研究人员和立法者都在推动限制AI模型的开发速度，但市场仍在押注其加速发展。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "published_at": "2026-12-18T20:48:26+00:00",
+          "text": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "id": "ad62a01499d"
+        }
+      ]
+    },
+    {
+      "id": "ea112d738e6",
+      "title": "谷歌AI可解释性团队负责人辞职",
+      "summary": "我今天辞去了谷歌的职位，担任AI可解释性团队负责人已有三年。辞职原因未被详细说明。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "published_at": "2026-12-18T20:30:37+00:00",
+          "text": "I resigned from Google today. I ran the AI interpretability team for 3 years（HN 133 points，讨论: https://news.ycombinator.com/item?id=50956920）",
+          "id": "aa112d738e6"
+        }
+      ]
+    },
+    {
+      "id": "e056f282c45",
+      "title": "美零售商停售AI聊天机器人玩具",
+      "summary": "多个美国主要零售商因消费者测试结果令人担忧，决定下架AI聊天机器人玩具。这些测试显示，玩具在安全性和隐私方面存在问题，令消费者感到不安。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "published_at": "2026-12-18T18:16:57+00:00",
+          "text": "Major US retailers pull AI chatbot toys after troubling consumer tests（HN 105 points，讨论: https://news.ycombinator.com/item?id=50955160）",
+          "id": "a056f282c45"
+        }
+      ]
+    },
+    {
+      "id": "ea54606072b",
+      "title": "资助播客提升会话式 Hindi AI",
+      "summary": "一家机构正在资助播客，以改进 Open-Weight AI 在会话式 Hindi 中的表现。这项计划旨在通过多样化的语言数据来提升 AI 的理解和生成能力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
+          "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
+          "published_at": "2026-12-18T18:10:15+00:00",
+          "text": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi（HN 20 points，讨论: https://news.ycombinator.com/item?id=50955073）",
+          "id": "aa54606072b"
+        }
+      ]
+    },
+    {
+      "id": "ecb926cb8e6",
+      "title": "MiniMax 发布金融AI 终极考卷",
+      "summary": "MiniMax最近发布了金融AI「终极考卷」，这是由40位专家共同创作的项目。该项目的推出验证了大Bench理论的正确性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+          "url": "https://www.qbitai.com/2026/12/517972.html",
+          "published_at": "2026-12-18T13:33:17+00:00",
+          "text": "大Bench理论是对的",
+          "id": "acb926cb8e6"
+        }
+      ]
+    },
+    {
+      "id": "e2d01740fb7",
+      "title": "Anthropic 启动生物学研究计划",
+      "summary": "Anthropic 表示其 AI 模型 Claude 生成了数万条潜在的生物学发现。现在，该公司希望科学家们测试这些假设，并提供多达 1 亿美元的拨款作为鼓励。Claude 的研究团队分析了公开的基因组数据，提出了新的假说。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "published_at": "2026-12-18T13:00:03+00:00",
+          "text": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
+          "id": "a2d01740fb7"
+        }
+      ]
+    },
+    {
+      "id": "e7937d54a3b",
+      "title": "OpenAI 测量 AI 研究人类监督",
+      "summary": "OpenAI 在 AI 研究中测量人类监督，追踪 Codex 在设计实验时的决策，以及研究人员识别这些决策的频率。该研究旨在提高人机协作的透明度和有效性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "published_at": "2026-12-18T11:30:00+00:00",
+          "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "id": "a7937d54a3b"
+        }
+      ]
+    },
+    {
+      "id": "efa181ff314",
+      "title": "Paradox 员工声称强制使用 AI",
+      "summary": "Paradox 的员工表示，使用 AI 是强制性的，不遵守这一规定将会面临后果。该公司在推行 AI 技术时，引发了内部的争议和反响。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+          "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+          "published_at": "2026-12-18T10:52:02+00:00",
+          "text": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out（HN 46 points，讨论: https://news.ycombinator.com/item?id=50949692）",
+          "id": "afa181ff314"
+        }
+      ]
+    },
+    {
+      "id": "ed7e1ba763c",
+      "title": "OpenAI发布ChatGPT智能UI",
+      "summary": "OpenAI在其博客中介绍了如何构建ChatGPT的智能用户界面。该界面利用新响应格式、服务器端编译器、客户端运行时和平台原生渲染器等技术实现。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "id": "ad7e1ba763c"
+        }
+      ]
+    },
+    {
+      "id": "e3aeade938f",
+      "title": "OpenAI 发布 GPT-Live-1.2",
+      "summary": "OpenAI 推出了 GPT-Live-1.2 版本，该版本为 ChatGPT 和 OpenAI API 带来了全双工视频功能。现在，它能够在实时收听的同时查看用户共享的内容并做出回应。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "id": "a3aeade938f"
+        }
+      ]
+    },
+    {
+      "id": "ee86c773126",
+      "title": "阿拉伯语ASR与NVIDIA Nemotron 3.5",
+      "summary": "Hugging Face 博客介绍了NVIDIA Nemotron 3.5用于阿拉伯语自动语音识别（ASR）的应用，强调了提示语言在提高转录效果中的重要性。该技术能够更好地理解和处理阿拉伯语的复杂性，从而提供更准确的转录结果。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "published_at": "2026-12-18T05:00:13+00:00",
+          "text": "",
+          "id": "ae86c773126"
+        }
+      ]
+    },
+    {
+      "id": "e51ece29d8d",
+      "title": "Meta 在路易斯安那州的数据中心建设",
+      "summary": "Meta 在路易斯安那州计划建设一个大型数据中心，地方公用事业公司 Entergy 计划建设七座新的燃气发电厂以供电。路易斯安那公共服务委员会在激烈辩论后批准了该计划，而新通过的法规旨在防止数据中心提高居民的电费。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "published_at": "2026-12-18T02:01:55+00:00",
+          "text": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge.",
+          "id": "a51ece29d8d"
+        }
+      ]
+    },
+    {
+      "id": "ed0c14dbf5a",
+      "title": "GPT-5.6 和 GPT-6 代码审查优化",
+      "summary": "GPT-5.6 在代码审查速度上提升1.5倍，同时减少50%的代币使用。GPT-6 则将用户实际处理的 bug 发现比例提高了20%。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "text": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "id": "ad0c14dbf5a"
+        }
+      ]
+    },
+    {
+      "id": "e73dd2a7b88",
+      "title": "OpenAI 推出营销插件",
+      "summary": "OpenAI 发布了新的 Marketing 插件，用户可以利用 ChatGPT 进行客户研究，从而生成营销方案、符合品牌的电子邮件、广告和视频。这个插件旨在帮助企业提升营销效率，扩大市场影响力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "id": "a73dd2a7b88"
+        }
+      ]
+    },
+    {
+      "id": "e2bce7c1a02",
+      "title": "Qwen4推出高效LoRA适配器",
+      "summary": "Hugging Face发布了最新的Qwen4 LoRA适配器，旨在通过单一适配器在各个推理层级实现高效的Agentic编程。这种适配器可提高编程效率，优化模型在各种任务中的表现。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hf_blog",
+          "source_name": "Hugging Face Blog",
+          "category": "官方",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "text": "",
+          "id": "a2bce7c1a02"
+        }
+      ]
+    },
+    {
+      "id": "e1e81f7a864",
+      "title": "Anthropic 拓展 AI 研究安全措施",
+      "summary": "Anthropic 宣布将扩展其在人工智能研究中的安全保障措施。该公司旨在通过加强风险评估和监管框架，确保 AI 技术的安全性和负责任的使用。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "published_at": "",
+          "text": "Expanding our safeguards on AI research",
+          "id": "a1e81f7a864"
+        }
+      ]
+    },
+    {
+      "id": "e60f1409060",
+      "title": "Anthropic 发布安全措施",
+      "summary": "Anthropic 发布了一系列针对其 AI 系统的安全措施，旨在增强用户的信任和保障隐私。这些措施包括自动监测和评估 AI 的行为，以确保遵循道德标准与合规要求。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "Safeguards",
+          "url": "https://www.anthropic.com/news/safeguards",
+          "published_at": "",
+          "text": "Safeguards",
+          "id": "a60f1409060"
+        }
+      ]
+    },
+    {
+      "id": "e568fe487d6",
+      "title": "Livo计划打造仿生大脑",
+      "summary": "Livo创始人陈安妮表示，尽管面临破产风险，团队仍将坚持研发仿生Agent。该项目旨在创造出具有类似人类大脑功能的智能系统。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "对话陈安妮：搞破产了都要做仿生Agent",
+          "url": "https://www.qbitai.com/2026/12/517876.html",
+          "published_at": "2026-12-18T09:38:27+00:00",
+          "text": "Livo要做仿生大脑。",
+          "id": "a568fe487d6"
+        }
+      ]
+    },
+    {
+      "id": "ed7ed07e784",
+      "title": "AI 基准测试的真实与虚假",
+      "summary": "关于 AI 基准测试的报道揭示了其中存在的数据操控和误导信息。某些结果可能并不反映真实的模型性能，影响了行业对 AI 技术的认识。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "published_at": "2026-12-18T08:44:07+00:00",
+          "text": "Lies, Damned Lies, and AI Benchmarks（HN 483 points，讨论: https://news.ycombinator.com/item?id=50948647）",
+          "id": "ad7ed07e784"
+        }
+      ]
+    },
+    {
+      "id": "e902965a99b",
+      "title": "大型语言模型自我编辑提升",
+      "summary": "研究者提出了一种方法，使大型语言模型（LLMs）能够执行自我编辑，通过编程自我权重调整来实现自我改进。这一过程为模型的自我优化开辟了新的可能性。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+          "url": "https://arxiv.org/abs/2611.29513",
+          "published_at": "2026-12-18T03:46:18+00:00",
+          "text": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement（HN 29 points，讨论: https://news.ycombinator.com/item?id=50946711）",
+          "id": "a902965a99b"
+        }
+      ]
+    },
+    {
+      "id": "e82e2ef08ec",
+      "title": "Abundance Wealth 应用 ChatGPT 及 Codex",
+      "summary": "Abundance Wealth Counselors 利用 ChatGPT 和 Codex 自动化文书工作，构建定制工具，并在问题发展成问题之前进行检测。该公司通过 AI 技术提高了效率和问题解决能力。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "id": "a82e2ef08ec"
+        }
+      ]
+    },
+    {
+      "id": "ed89c0cd582",
+      "title": "OpenAI加速Etched芯片推理",
+      "summary": "OpenAI模型在Etched芯片上加速了推理性能。在28小时内，团队构建并优化了Kimi-K3内核，使其达到了估计性能上限的97%。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "openai_blog",
+          "source_name": "OpenAI Blog",
+          "category": "官方",
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "id": "ad89c0cd582"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "Google DeepMind"
+  ],
+  "stats": {
+    "articles_fetched": 90,
+    "articles_new": 24,
+    "articles_filtered": 20,
+    "tokens": {
+      "prompt_tokens": 16898,
+      "completion_tokens": 2366
+    }
+  },
+  "mock": false
+}
