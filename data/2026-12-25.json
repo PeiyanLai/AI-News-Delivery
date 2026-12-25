@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:50:50+08:00",
+  "briefing": "今日导读：英伟达转型前沿AI模型公司引业内关注，国产AI在新药结构预测领域实现技术突破。此外，北大团队推出科研Agent Fili，展示智能化科研助手的潜力。值得一提的是，国产AI在药物研发的应用逐步增强，这表明AI正在多领域展现出更广泛的影响力。",
+  "highlights": "今日看点：英伟达宣布专注于前沿AI模型，标志着行业巨头对AI未来发展的信心和投入。同时，国产AI实现新药结构预测成功率达82%，表明中国在AI技术研发上的不断突破。北大推出科研Agent Fili，进一步显示了AI在科研领域的应用潜力。这些事件共同指向AI技术正全面渗透至各个行业，并推动其变革与创新。",
+  "events": [
+    {
+      "id": "ed259095bd8",
+      "title": "英伟达将成前沿AI模型公司",
+      "summary": "英伟达首席执行官Jensen Huang宣布，该公司将专注于成为前沿AI模型的公司。这一战略转变标志着英伟达在人工智能领域的新定位。",
+      "tier": "must_read",
+      "insight": "{'一句话本质': '英伟达宣布转型成为一家专注前沿AI模型的公司。', '为什么令人兴奋': '这一战略标志着英伟达希望在AI模型的研发上站在行业的最前端，可能推动性能的显著提升或新能力的开发。', '产品机会': '英伟达的转型可能催生新型AI硬件和模型产品，影响自研AI产品生态和性能优化。', '格局影响': '英伟达的决策或会增加对OpenAI、Anthropic等竞争体系的压力，并影响AI硬件市场的格局。', '冷静判断': '目前是战略转型宣告，具体成果的出现可能需要数年，不适合寄予短期表现期待。', '趋势坐标': '与近期的AI技术合作及发展事件相呼应，显示全球公司对前沿AI研发的重视。'}",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "published_at": "2026-12-24T11:33:09+00:00",
+          "text": "Jensen Huang says Nvidia will now be a frontier AI model company（HN 1102 points，讨论: https://news.ycombinator.com/item?id=51036170）",
+          "id": "ad259095bd8"
+        }
+      ]
+    },
+    {
+      "id": "e7250fe0ac9",
+      "title": "国产AI新药结构预测成功率达82%",
+      "summary": "中国研发的AI系统在新药结构预测领域取得突破，首选成功率达到82%。这一成果标志着国产AI在药物研发中的应用迈上新台阶，成为全球首个实现此水平的系统。",
+      "tier": "must_read",
+      "insight": "{'一句话本质': '国产AI实现了在新药结构预测中82%的首选成功率。', '为什么令人兴奋': '这一进展显示出AI在药物研发领域的高效应用，可能提高药物研发成功率，缩短研发周期。', '产品机会': 'AI在药物研发的应用将扩展至快速生成结构与功能预测的工具，提高研发流程精度和效率。', '格局影响': '这种技术突破可能强化中国在全球药物研发市场的竞争力，减轻对外国技术的依赖。', '冷静判断': '需要通过进一步临床验证来衡量实际应用效果，目前处于技术突破到产品化的过渡阶段。', '趋势坐标': '与AI在生物领域的广泛应用趋势相呼应，标志应用多样性和精度显著提高。'}",
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+          "url": "https://www.qbitai.com/2026/12/519324.html",
+          "published_at": "2026-12-24T09:46:28+00:00",
+          "text": "亮出中国版“AI联合科学家”",
+          "id": "a7250fe0ac9"
+        }
+      ]
+    },
+    {
+      "id": "ed23df77e63",
+      "title": "北大团队推出科研Agent Fili",
+      "summary": "北大系团队推出了科研个人代理Fili，该代理能够从论文追踪到实验操作。团队还开源了RSI4S-Bench，展示了科研Agent如何递归自我改进。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "published_at": "2026-12-24T09:07:01+00:00",
+          "text": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+          "id": "ad23df77e63"
+        }
+      ]
+    },
+    {
+      "id": "e340dca1f8d",
+      "title": "Anthropic 申请 Claude 专利",
+      "summary": "Anthropic 针对 Claude 的 270 条生物推测中，申请了 8 项专利。这些申请涉及Claude 的生物学推论，显示了该公司在人工智能领域的探索与创新。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+          "url": "https://twitter.com/choblin29/status/2135375741286338975",
+          "published_at": "2026-12-24T07:32:26+00:00",
+          "text": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures（HN 38 points，讨论: https://news.ycombinator.com/item?id=51034514）",
+          "id": "a340dca1f8d"
+        }
+      ]
+    },
+    {
+      "id": "e91e03c4b1a",
+      "title": "OpenAI算法专家创业突破对齐范式",
+      "summary": "一位OpenAI的算法专家创办了一家新公司，成功突破了对齐范式。该团队将大语言模型领域的强化学习方法应用于机器人操作，在短短两个月内实现了跨本体的泛化。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+          "url": "https://www.qbitai.com/2026/12/519232.html",
+          "published_at": "2026-12-24T06:59:29+00:00",
+          "text": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+          "id": "a91e03c4b1a"
+        }
+      ]
+    },
+    {
+      "id": "e1fbe0e65ce",
+      "title": "WPS AI 助力年终汇报",
+      "summary": "WPS推出了一款新的AI工具，旨在帮助用户轻松完成年终汇报，减轻打工人的负担。该AI具备强大的数据处理和文档生成能力，成为AI办公领域的重要一员。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+          "url": "https://www.qbitai.com/2026/12/519165.html",
+          "published_at": "2026-12-24T04:46:27+00:00",
+          "text": "AI办公四强浮出水面。",
+          "id": "a1fbe0e65ce"
+        }
+      ]
+    },
+    {
+      "id": "e026de19503",
+      "title": "开源AI支持者在华盛顿集结",
+      "summary": "开源AI支持者正在组织力量，以便在华盛顿进行游说。该行动旨在推动政策，支持开源人工智能的发展，并确保其在技术和伦理方面的透明性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "published_at": "2026-12-23T19:17:45+00:00",
+          "text": "Open-source AI backers are organizing for a Washington fight（HN 1092 points，讨论: https://news.ycombinator.com/item?id=51027595）",
+          "id": "a026de19503"
+        }
+      ]
+    },
+    {
+      "id": "e94cadd3b5f",
+      "title": "Anthropic 发布新产品",
+      "summary": "人工智能公司 Anthropic 发布了其最新产品，旨在提升用户与 AI 的交互体验。该产品采用了先进的自然语言处理技术，能够更精准地理解和响应用户需求。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "anthropic_news",
+          "source_name": "Anthropic News",
+          "category": "官方",
+          "title": "Features",
+          "url": "https://www.anthropic.com/news/features",
+          "published_at": "",
+          "text": "Features",
+          "id": "a94cadd3b5f"
+        }
+      ]
+    },
+    {
+      "id": "e8d97d5c9c9",
+      "title": "通用AI助力用例编写",
+      "summary": "智能体接手用例编写，工程师的工作重心将回归到实车测试上。这一转变标志着通用AI在工业化应用中的重要进展，将提升工程师的工作效率。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+          "url": "https://www.qbitai.com/2026/12/519077.html",
+          "published_at": "2026-12-24T04:05:53+00:00",
+          "text": "通用AI的工业化改造",
+          "id": "a8d97d5c9c9"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 71,
+    "articles_new": 9,
+    "articles_filtered": 24,
+    "tokens": {
+      "prompt_tokens": 11890,
+      "completion_tokens": 1457
+    }
+  },
+  "mock": false
+}
