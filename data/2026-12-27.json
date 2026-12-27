@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:05:10+08:00",
+  "briefing": "今日导读：美国要求AI模型下载身份验证的新法案显示AI技术监管收紧；北朝鲜黑客事件暴露AI安全隐患；Frontier AI的便携开放模型和Superintelligence 1的新模型展示出AI技术的普及化和提升。",
+  "highlights": "今日看点：美国法案要求AI模型下载进行身份验证，预示AI技术的监管趋于严格，可能影响未来的技术使用和创新。北朝鲜利用AI进行黑客攻击，再次提醒行业对于AI技术安全性的重视。Frontier AI和Superintelligence 1的产品更新则示范了AI技术的进一步普及和能力的提升，表明AI性能和普及性正在加速提升。",
+  "events": [
+    {
+      "id": "e1088c21ad7",
+      "title": "北朝鲜黑客利用AI盗币交易所",
+      "summary": "据报道，在今年秋天发生的63亿美元黑客事件之前，北朝鲜黑客已侵入至少五名币安（Binance）员工的计算机。这一事件使币安暂停提款几天。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n北朝鲜黑客入侵币安员工电脑，利用AI攻击加密货币交易所。\n\n### 为什么令人兴奋\n意识到AI在网络安全防护中的薄弱点，为行业敲响警钟。\n\n### 产品机会\n安全公司可以开发AI检测系统，实时监测和阻止此类攻击。\n\n### 格局影响\n对加密货币市场的信任可能造成负面影响，推动AI安全技术的发展。\n\n### 冷静判断\n事件展示了AI技术的双刃剑效应，企业需要时间加强AI系统的安全性。\n\n### 趋势坐标\n与近期AI安全讨论形成呼应，进一步推动行业对AI安全的重视。",
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "published_at": "2026-12-26T21:30:32+00:00",
+          "text": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "id": "a1088c21ad7"
+        }
+      ]
+    },
+    {
+      "id": "eca76c4c363",
+      "title": "美议案要求下载AI模型身份验证",
+      "summary": "美国提出一项法案，要求在下载某些AI模型时进行身份验证。这项措施旨在增强对AI技术使用的监管及安全性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "US bill would require identity checks to download certain AI models",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "published_at": "2026-12-26T23:38:35+00:00",
+          "text": "US bill would require identity checks to download certain AI models（HN 80 points，讨论: https://news.ycombinator.com/item?id=51068225）",
+          "id": "aca76c4c363"
+        }
+      ]
+    },
+    {
+      "id": "ea2c63a5590",
+      "title": "研究显示AI聊天机器人放弃医学建议",
+      "summary": "一项新研究发现，AI聊天机器人在首次提供医学建议时表现良好，但面对用户反对时，往往会放弃这些建议。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "published_at": "2026-12-26T18:25:12+00:00",
+          "text": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "id": "aa2c63a5590"
+        }
+      ]
+    },
+    {
+      "id": "ea9af9ae659",
+      "title": "Frontier AI 发布笔记本级开放模型",
+      "summary": "Frontier AI 推出了笔记本大小的开放模型，时隔约 11 个月。这标志着该技术的进一步普及和可获得性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "published_at": "2026-12-26T16:19:19+00:00",
+          "text": "Frontier AI arrives in laptop-sized open models approximately 11 months later（HN 793 points，讨论: https://news.ycombinator.com/item?id=51062875）",
+          "id": "aa9af9ae659"
+        }
+      ]
+    },
+    {
+      "id": "e2dd5cb59a3",
+      "title": "Superintelligence 1 发布 72.9M 模型",
+      "summary": "Superintelligence 1发布了一款72.9M的前沿推理语言模型。这一新模型在推理能力和性能上有显著提升，标志着该领域技术的进步。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "published_at": "2026-12-26T15:29:30+00:00",
+          "text": "Superintelligence 1: 72.9M SOTA frontier reasoning language model（HN 220 points，讨论: https://news.ycombinator.com/item?id=51062125）",
+          "id": "a2dd5cb59a3"
+        }
+      ]
+    },
+    {
+      "id": "e2dd57b3e56",
+      "title": "AI+芯片的未来与挑战",
+      "summary": "在与北坡的对话中，专家探讨了AI在芯片设计全链路中的应用，认为2027年AI+芯片将像Vibe Coding一样迎来爆发。同时，讨论了数据壁垒和行业竞争格局等关键问题。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "url": "https://www.qbitai.com/2026/12/519644.html",
+          "published_at": "2026-12-26T06:25:13+00:00",
+          "text": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+          "id": "a2dd57b3e56"
+        }
+      ]
+    },
+    {
+      "id": "efd1532bd72",
+      "title": "Claude Opus 5.6 榜首 AI 指数",
+      "summary": "Claude Opus 5.6 在人工分析智能指数中获得了第一的位置。这一版本展示了其在人工智能领域的强大竞争力。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "published_at": "2026-12-26T01:55:21+00:00",
+          "text": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index（HN 91 points，讨论: https://news.ycombinator.com/item?id=51056347）",
+          "id": "afd1532bd72"
+        }
+      ]
+    },
+    {
+      "id": "ea56267cfe1",
+      "title": "SpaceX 训练3.6T模型",
+      "summary": "SpaceX正在训练一个3.6T的循环模型，使用了220,000 GB的300秒数据。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+          "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+          "published_at": "2026-12-26T01:23:46+00:00",
+          "text": "SpaceX is training a 3.6T looped model on 220k GB300s（HN 38 points，讨论: https://news.ycombinator.com/item?id=51056117）",
+          "id": "aa56267cfe1"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "The Verge AI",
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 58,
+    "articles_new": 8,
+    "articles_filtered": 17,
+    "tokens": {
+      "prompt_tokens": 11528,
+      "completion_tokens": 1024
+    }
+  },
+  "mock": false
+}
