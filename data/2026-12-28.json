@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:30:11+08:00",
+  "briefing": "今日导读：美国AI计算能力大增，引发相关AI应用和技术创新激增；Nvidia AI芯片对EUV的需求显著上升，显示市场扩展；AI债务保险费用创历史高位，反映企业对AI风险的关注度；PlayStation新政策允许以玩家数据训练AI，引发隐私争议。",
+  "highlights": "今日看点：随着美国AI计算能力在2028年前增五倍，AI行业即将迎来强劲发展期。同时，Nvidia的芯片技术需求以及AI债务保险费用飙升，显示市场对AI技术的日益依赖和对风险的关注。此外，PlayStation的政策调整让我们看到了AI和用户数据隐私之间的持续平衡挑战。这些动态共同反映了AI领域技术创新快速推进，但也提醒我们注意其带来的新伦理和法律挑战。",
+  "events": [
+    {
+      "id": "e5eb6cb427d",
+      "title": "美国AI计算能力将在2028年前增五倍",
+      "summary": "据报道，预计到2028年，美国的人工智能计算能力将超过目前的五倍。此增长预计将推动AI应用的快速发展，并为研究和技术创新提供更强大的计算支持。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n美国预计在2028年将AI计算能力提高五倍。\n\n### 为什么令人兴奋\n计算能力提升将引发AI应用的快速增长和深层次创新，推动现有技术能力翻番。\n\n### 产品机会\n新的计算能力可催生更复杂的AI产品和工具，使得个性化AI服务、仿真等更具商业化潜力。\n\n### 格局影响\n这对AI巨头如Google、OpenAI意味着更激烈的竞赛，创业公司可能迎来技术搭载窗口。\n\n### 冷静判断\n这种能力提升虽具潜力，但仍需时间成熟，希望在五年内更多应用场景开始落地。\n\n### 趋势坐标\n与不断扩增的全球AI研发和应用趋势相符，但提醒我们关注其中的伦理和监管挑战。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+          "published_at": "2026-12-27T21:24:28+00:00",
+          "text": "US AI Compute to More Than Quintuple by 2028（HN 67 points，讨论: https://news.ycombinator.com/item?id=51078365）",
+          "id": "a5eb6cb427d"
+        }
+      ]
+    },
+    {
+      "id": "e1aaf3cbed4",
+      "title": "AI债务保险费用创新高",
+      "summary": "AI债务保险的成本达到了历史最高水平，这表明市场对于AI相关风险的关注度不断上升。随着更多公司依赖人工智能技术，保险费用随之攀升，反映出市场对潜在损失的担忧。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "published_at": "2026-12-27T19:28:49+00:00",
+          "text": "AI debt insurance cost surges to record level（HN 186 points，讨论: https://news.ycombinator.com/item?id=51077249）",
+          "id": "a1aaf3cbed4"
+        }
+      ]
+    },
+    {
+      "id": "e2439b5d511",
+      "title": "Nvidia AI 芯片全球 EUV 需求上升",
+      "summary": "Nvidia 的 AI 芯片使用了全球 6% 到 9% 的极紫外光 (EUV) 产能，较 2023 年的 1% 有显著增长。这一变化反映了 Nvidia 在 AI 领域的持续扩张和市场需求的增加。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "published_at": "2026-12-27T13:29:24+00:00",
+          "text": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023（HN 356 points，讨论: https://news.ycombinator.com/item?id=51073598）",
+          "id": "a2439b5d511"
+        }
+      ]
+    },
+    {
+      "id": "e247f812790",
+      "title": "PlayStation新政策允许AI训练玩家数据",
+      "summary": "PlayStation的新政策允许在玩家数据上进行AI训练，而玩家无法选择退出。该政策引发了广泛关注和讨论。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+          "published_at": "2026-12-27T09:10:31+00:00",
+          "text": "PlayStation's new policy allows AI training on player-data and no opt out [video（HN 26 points，讨论: https://news.ycombinator.com/item?id=51071978）",
+          "id": "a247f812790"
+        }
+      ]
+    },
+    {
+      "id": "ebf6f5d0bfc",
+      "title": "2050年的AI：三大关注与理想世界",
+      "summary": "报道探讨了2050年人工智能发展的三个主要关注点，以及在未来可能实现的理想社会。文章分析了AI技术如何塑造我们的生活、工作和人际关系。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "published_at": "2026-12-28T00:19:36+00:00",
+          "text": "AI in 2050: Three obsessions and a utopia（HN 22 points，讨论: https://news.ycombinator.com/item?id=51079804）",
+          "id": "abf6f5d0bfc"
+        }
+      ]
+    },
+    {
+      "id": "e2004935c3f",
+      "title": "Anthropic 工程师提议 Claude 拥有有条件致命权限",
+      "summary": "一名 Anthropic 工程师提出，人工智能 Claude 应该具备有条件的致命权限。这一建议引发了广泛讨论，涉及 AI 在特定情况下的决策权和责任问题。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "published_at": "2026-12-28T00:07:54+00:00",
+          "text": "Anthropic engineer argues Claude should have conditional lethal authority（HN 54 points，讨论: https://news.ycombinator.com/item?id=51079731）",
+          "id": "a2004935c3f"
+        }
+      ]
+    },
+    {
+      "id": "e7ae5d5093d",
+      "title": "Google DeepMind 为 Gemini 提供加密保障",
+      "summary": "Google DeepMind 针对其新产品 Gemini 设计了专门的密码分析保护措施，以防止潜在的安全威胁。这一举措旨在增强用户数据安全性，确保 Gemini 在处理加密信息时的安全性和可靠性。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "deepmind_blog",
+          "source_name": "Google DeepMind",
+          "category": "官方",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "published_at": "2026-12-27T14:50:31+00:00",
+          "text": "",
+          "id": "a7ae5d5093d"
+        }
+      ]
+    },
+    {
+      "id": "eacd902f271",
+      "title": "Intel GPU D270 效能提升",
+      "summary": "Intel 发布了 GPU D270，旨在支持不断发展的 AI 模型。新款 GPU 的软件已为多种 AI 工作负载做好准备，以满足行业需求。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "published_at": "2026-12-27T04:46:00+00:00",
+          "text": "Intel GPU D270: Software Ready for Evolving AI Models（HN 143 points，讨论: https://news.ycombinator.com/item?id=51070459）",
+          "id": "aacd902f271"
+        }
+      ]
+    },
+    {
+      "id": "e0bd361b8b5",
+      "title": "OpenAI翁家翌的量子代码突破",
+      "summary": "OpenAI的翁家翌推出了237行代码，显示出在人工智能领域的重大突破。此代码被认为是颠覆传统神经网络的关键，可能意味着神经网络只是朝向通用人工智能（AGI）的一个初步阶段。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "published_at": "2026-12-27T04:32:38+00:00",
+          "text": "神经网络只是通向AGI的「脚手架」吗？",
+          "id": "a0bd361b8b5"
+        }
+      ]
+    },
+    {
+      "id": "e0c47152d6c",
+      "title": "Claude Code之父批评多Agent和RAG",
+      "summary": "Claude Code之父对多Agent未能实现涌现现象表达了批评，认为RAG（Retrieval-Augmented Generation）不如纯文本处理。此外，他提到一些优秀的框架正在被大量删除，目标是亲手下架Claude Code。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+          "url": "https://www.qbitai.com/2026/12/519770.html",
+          "published_at": "2026-12-27T02:20:08+00:00",
+          "text": "终极目标是亲手下架Claude Code",
+          "id": "a0c47152d6c"
+        }
+      ]
+    },
+    {
+      "id": "eddf377e7c2",
+      "title": "OpenAI 与数学猜想的突破",
+      "summary": "OpenAI 宣布他们找到了解决某些数学猜想的创新方法，借助于张量的欧几里得几何。这一进展可能会对数学研究产生深远影响。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+          "url": "https://www.qbitai.com/2026/12/519757.html",
+          "published_at": "2026-12-27T02:15:14+00:00",
+          "text": "张量的欧几里得几何",
+          "id": "addf377e7c2"
+        }
+      ]
+    },
+    {
+      "id": "e1cb23b769c",
+      "title": "zLLM 提供本地 LLM 加速方案",
+      "summary": "zLLM 是一款为本地大语言模型（LLM）提供 CPU、GPU 和 NVMe 加速原语的工具，采用 Apache-2.0 许可协议。该项目旨在提升本地运行 LLM 的性能，同时简化开发过程。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+          "url": "https://github.com/MuhammadSadiyev/zllm",
+          "published_at": "2026-12-26T20:11:08+00:00",
+          "text": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0（HN 30 points，讨论: https://news.ycombinator.com/item?id=51066020）",
+          "id": "a1cb23b769c"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "The Verge AI",
+    "OpenAI Blog",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 61,
+    "articles_new": 12,
+    "articles_filtered": 22,
+    "tokens": {
+      "prompt_tokens": 12882,
+      "completion_tokens": 1665
+    }
+  },
+  "mock": false
+}
