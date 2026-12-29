@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:29:35+08:00",
+  "briefing": "今日导读：OpenRouter推出无审查模型，促进开放AI技术；美国企业呼吁保护开源AI避免监管影响；腾讯云发布企业级Token治理指南，聚焦业务增长与成本平衡；360发布AI安全防护方案，助力金融行业应对攻击。科技巨头们在开放与安全的张力中寻找平衡。",
+  "highlights": "今日看点：OpenRouter的推出以及美国企业对开源AI保护的呼吁同时出现，预示着AI行业在开放性和安全性两方面的讨论正在加剧。另一方面，腾讯云与360的最新发布则强调企业在AI应用中的管理和防护需求，显示出在AI普及过程中，合规与安全成为了优先考量。这些动向共同反映出AI行业正在重新审视其发展路径，以平衡技术创新与风险管理之间的关系。",
+  "events": [
+    {
+      "id": "e58f657657c",
+      "title": "OpenRouter 推出无审查模型",
+      "summary": "OpenRouter 是一个旨在支持无审查模型的平台，用户可以在此访问不同的人工智能模型和服务。该平台为开发者和使用者提供更大的灵活性，推动了开放人工智能技术的发展。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nOpenRouter推出了一个支持无审查AI模型的平台，使得不同技术的访问更加开放。\n\n### 为什么令人兴奋\n该平台提供了对多种AI模型的访问，不受限制地探索AI新功能，潜在提升了开放AI的创新速度。\n\n### 产品机会\n此类平台有可能催生新的跨平台AI应用，加速开发者的创意发挥。\n\n### 格局影响\n对Google等大公司可能产生压力，推动他们开放部分技术。可能为小公司创造进入市场的机会。\n\n### 冷静判断\n当前时机可能适合探索，但批量应用仍需一定策略和时间积淀。\n\n### 趋势坐标\n契合了AI行业推动开放性与竞争的潮流，与Hugging Face近期备忘录相呼应。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OpenRouter for Uncensored Models",
+          "url": "https://openuncensored.com",
+          "published_at": "2026-12-29T01:30:04+00:00",
+          "text": "OpenRouter for Uncensored Models（HN 41 points，讨论: https://news.ycombinator.com/item?id=51097527）",
+          "id": "a58f657657c"
+        }
+      ]
+    },
+    {
+      "id": "e85d71fbcc7",
+      "title": "美国企业需保护开源AI",
+      "summary": "美国企业被呼吁保护所谓的“开源AI”（open-weight AI），以防止受到监管影响。该倡议强调了开放技术的潜在利益和对创新的威胁。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "American companies must protect 'open-weight' AI from regulatory capture",
+          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+          "published_at": "2026-12-28T23:38:45+00:00",
+          "text": "American companies must protect 'open-weight' AI from regulatory capture（HN 45 points，讨论: https://news.ycombinator.com/item?id=51096430）",
+          "id": "a85d71fbcc7"
+        }
+      ]
+    },
+    {
+      "id": "e2a48b3e683",
+      "title": "Stem Fission：音乐源分离模型",
+      "summary": "Stem Fission 是一个新的音乐源分离模型，旨在提升音频处理的效率和效果。该模型能够有效分离不同乐器和声音源，为音乐制作和音频工程带来新的可能性。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Stem Fission, a new music source separation model",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "published_at": "2026-12-28T21:28:47+00:00",
+          "text": "Show HN: Stem Fission, a new music source separation model（HN 84 points，讨论: https://news.ycombinator.com/item?id=51094636）",
+          "id": "a2a48b3e683"
+        }
+      ]
+    },
+    {
+      "id": "e3c21bdf975",
+      "title": "AI成第二大脑影响思维能力",
+      "summary": "一项报道讨论了人工智能（AI）如何成为人们的第二大脑，但这可能会影响人类的思维能力。随着技术的发展，越来越多的人依赖AI来处理信息和思考问题。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI is becoming a second brain at the expense of your first one",
+          "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+          "published_at": "2026-12-28T21:00:54+00:00",
+          "text": "AI is becoming a second brain at the expense of your first one（HN 30 points，讨论: https://news.ycombinator.com/item?id=51094216）",
+          "id": "a3c21bdf975"
+        }
+      ]
+    },
+    {
+      "id": "ec47fdff204",
+      "title": "OWASP LLM v2.0 和 NIST AI 600-1发布",
+      "summary": "OWASP发布了LLM v2.0版本，并且推出了NIST AI 600-1供应商采购工具包和命令行接口（CLI）。这一更新旨在为AI供应商提供更高效的评估和采购流程。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+          "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+          "published_at": "2026-12-28T20:15:36+00:00",
+          "text": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI（HN 34 points，讨论: https://news.ycombinator.com/item?id=51093486）",
+          "id": "ac47fdff204"
+        }
+      ]
+    },
+    {
+      "id": "e252875d15a",
+      "title": "Hinton 呼吁禁止开放模型权重",
+      "summary": "Geoffrey Hinton 提出了禁止开放权重的建议。他认为，这可能会导致 AI 技术被滥用，从而对社会造成潜在危害。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Geoffrey Hinton wants open weights banned",
+          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "published_at": "2026-12-28T16:47:41+00:00",
+          "text": "Geoffrey Hinton wants open weights banned（HN 286 points，讨论: https://news.ycombinator.com/item?id=51090253）",
+          "id": "a252875d15a"
+        }
+      ]
+    },
+    {
+      "id": "e15b7a4e9af",
+      "title": "特朗普拒签AI出口控制法案",
+      "summary": "特朗普表示将不签署限制中国获取高级AI芯片的出口控制法案，但允许其成为法律。该法案在国会一致通过，旨在应对有关AI芯片走私的担忧，具体包括禁止向中国销售Nvidia最新的Blackwell芯片。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "published_at": "2026-12-28T15:13:10+00:00",
+          "text": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge.",
+          "id": "a15b7a4e9af"
+        }
+      ]
+    },
+    {
+      "id": "ea996544897",
+      "title": "AI 助力邮箱管理",
+      "summary": "一位作者表达了对电子邮件管理的厌倦，认为与其继续手动处理，不如将其交给 AI 来管理。作者提到，测试的 AI 代理成功标记了一些重要邮件，这些邮件若不被提醒可能会被忽略。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "I’m ready to hand my inbox over to AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "published_at": "2026-12-28T13:00:00+00:00",
+          "text": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat … Read the full story at The Verge.",
+          "id": "aa996544897"
+        }
+      ]
+    },
+    {
+      "id": "e44d61201e9",
+      "title": "谷歌Gemini数学能力上锁",
+      "summary": "谷歌对其AI产品Gemini的数学能力进行了限制，设定了三条关键红线，以防其给出不适当的回答。其他科技巨头也纷纷采取措施，限制AI的相关功能。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+          "url": "https://www.qbitai.com/2026/12/519945.html",
+          "published_at": "2026-12-28T07:32:44+00:00",
+          "text": "巨头集体拉闸",
+          "id": "a44d61201e9"
+        }
+      ]
+    },
+    {
+      "id": "eed6f122995",
+      "title": "JiuwenRouter 成本节省显著",
+      "summary": "JiuwenRouter 在模型路由双榜上获得第一，显示其在保持质量不变的前提下，实现了显著的成本下降。最高成本节省率达到 66.5%。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+          "url": "https://www.qbitai.com/2026/12/519915.html",
+          "published_at": "2026-12-28T07:02:16+00:00",
+          "text": "成本节省率最高达66.5%",
+          "id": "aed6f122995"
+        }
+      ]
+    },
+    {
+      "id": "e1eb4b7be23",
+      "title": "360发布AI安全防护方案",
+      "summary": "360首次揭露了“打金”攻击的情况，并针对金融行业发布了专项AI安全防护方案。企业在发现攻击、判断影响和启动应急处置的时间窗口上得到了显著压缩。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+          "url": "https://www.qbitai.com/2026/12/519893.html",
+          "published_at": "2026-12-28T03:59:39+00:00",
+          "text": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+          "id": "a1eb4b7be23"
+        }
+      ]
+    },
+    {
+      "id": "e0afbe81ea1",
+      "title": "腾讯云发布企业级Token治理指南",
+      "summary": "腾讯云发布了《企业级Token治理实践指南》，分析了企业AI的Token消耗来源。指南指出，20%的任务占用了80%的Token预算，强调在业务增长与成本之间的平衡。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+          "url": "https://www.qbitai.com/2026/12/519889.html",
+          "published_at": "2026-12-28T02:58:09+00:00",
+          "text": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+          "id": "a0afbe81ea1"
+        }
+      ]
+    },
+    {
+      "id": "ea2b15a690e",
+      "title": "OpenAI 完成 BSD 猜想证明",
+      "summary": "OpenAI 在短短6天内发布了8篇论文，宣布成功完整证明 BSD 猜想。此次证明的范围超出了原版的要求，从弱 BSD 发展到强 BSD。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+          "url": "https://www.qbitai.com/2026/12/519877.html",
+          "published_at": "2026-12-28T00:37:34+00:00",
+          "text": "6天时间，从弱BSD干到强BSD",
+          "id": "aa2b15a690e"
+        }
+      ]
+    },
+    {
+      "id": "e8cc37f46e2",
+      "title": "LLMs 带来更高效率与质量下降",
+      "summary": "随着大型语言模型（LLMs）的普及，人们被迫以更快的速度完成越来越多的任务，但整体工作质量却在下降。专家指出，这种趋势可能会导致生产力的负面影响。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "LLMs compel us to do more and more, faster and faster, less and less well",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
+          "published_at": "2026-12-28T20:56:14+00:00",
+          "text": "LLMs compel us to do more and more, faster and faster, less and less well（HN 22 points，讨论: https://news.ycombinator.com/item?id=51094140）",
+          "id": "a8cc37f46e2"
+        }
+      ]
+    },
+    {
+      "id": "e9f18919265",
+      "title": "Mistral AI 发生安全泄露",
+      "summary": "Mistral AI 披露了一次安全 breaches，建议用户更新其凭证。公司正在调查此次事件，以确保用户数据的安全。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "published_at": "2026-12-28T18:06:20+00:00",
+          "text": "Mistral AI discloses breach, asks users to rotate credentials（HN 153 points，讨论: https://news.ycombinator.com/item?id=51091536）",
+          "id": "a9f18919265"
+        }
+      ]
+    },
+    {
+      "id": "e256f11e8a4",
+      "title": "MiniMax发布AI管家Bunny架构",
+      "summary": "MiniMax公开了其AI管家Bunny的底层架构，允许通过一条主对话进行最长持续数月的互动。该系统能够同时推进最多20项独立任务，显著提高了任务管理的效率。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+          "url": "https://www.qbitai.com/2026/12/519897.html",
+          "published_at": "2026-12-28T05:51:57+00:00",
+          "text": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+          "id": "a256f11e8a4"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 64,
+    "articles_new": 16,
+    "articles_filtered": 20,
+    "tokens": {
+      "prompt_tokens": 14648,
+      "completion_tokens": 1755
+    }
+  },
+  "mock": false
+}
