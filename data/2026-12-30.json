@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:08:10+08:00",
+  "briefing": "今天，NVIDIA 的 Nemotron 4 模型性能超过了 Claude Fable 5.2，标志着 AI 技术的进一步提升。同时，Sift 和 Glistening Summit 两款新软件引发了关于用户数据隐私的讨论。AI 对气候影响的研究显示出其负面影响有所加剧，而与 AI 相关的经济讨论也比比皆是。",
+  "highlights": "今天的焦点在于 AI 模型和技术的技术进步带来的挑战与机遇。一方面，NVIDIA 的 Nemotron 4 在性能上超过了竞争对手，显示了在 AI 开源模型领域的激烈竞争和快速迭代。而另一方面，Anthropic 在多方面的继续扩展和 IPO 的完成，显示市场对 AI 未来的乐观情绪，即便其对经济和环境的影响日益加剧。这些事件连接说明技术的加速和社会治理的迟缓之间的张力正在加大。",
+  "events": [
+    {
+      "id": "e810f260e8f",
+      "title": "NVIDIA Nemotron 4 超越 Claude Fable 5.2",
+      "summary": "NVIDIA 的开源重量模型 Nemotron 4 被报告在性能上超越了 Claude Fable 5.2。这一进展标志着 AI 模型在技术上的进一步提升。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\nNVIDIA 的 Nemotron 4 超过了 Claude Fable 5.2 在开源 AI 模型性能上的表现。\n\n### 为什么令人兴奋\n标志着 AI 开源模型的性能可以媲美或超过闭源模型，显示了技术社区的创新活力。\n\n### 产品机会\n这或将推动更多开源 AI 解决方案出现在市场上，拓宽开发者使用的技术栈。\n\n### 格局影响\n对开源社区是利好，但对依赖封闭模型的公司构成压力，可能促使它们增加开放策略。\n\n### 冷静判断\n尽管性能优越，还需考察在实际应用中的效果及使用便捷性，开发者仍需时间适应这一新模型。\n\n### 趋势坐标\n这印证了开源模型正在急速增加竞争力的趋势，与近期模型性能和成本优化的事件相呼应。",
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+          "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+          "published_at": "2026-12-29T21:48:17+00:00",
+          "text": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2（HN 23 points，讨论: https://news.ycombinator.com/item?id=51110632）",
+          "id": "a810f260e8f"
+        }
+      ]
+    },
+    {
+      "id": "e30e8fd0ce7",
+      "title": "发现两款新软件 Sift 和 Glistening Summit",
+      "summary": "发现了两个新的 Anthropoc fingerprinting 软件，分别名为 Sift 和 Glistening Summit。这些软件用于识别和跟踪用户行为，可能在数据隐私方面引发关注。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+          "published_at": "2026-12-29T22:54:00+00:00",
+          "text": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit（HN 32 points，讨论: https://news.ycombinator.com/item?id=51111464）",
+          "id": "a30e8fd0ce7"
+        }
+      ]
+    },
+    {
+      "id": "e123f8b6c96",
+      "title": "Hacker News 全部热门新闻与 AI 相关",
+      "summary": "Hacker News 上的所有热门故事均与人工智能相关，其中六篇专门讨论了 Anthropic。近期，AI 技术在社区中的讨论热度持续上升。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "published_at": "2026-12-29T20:40:52+00:00",
+          "text": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic（HN 55 points，讨论: https://news.ycombinator.com/item?id=51109643）",
+          "id": "a123f8b6c96"
+        }
+      ]
+    },
+    {
+      "id": "e97fdc8f924",
+      "title": "日本年度词汇为'gyurareru'",
+      "summary": "日本今年的年度词汇是'gyurareru’，意为因 AI 而失业。此词汇反映了人们对人工智能影响就业市场的关注与忧虑。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+          "published_at": "2026-12-29T20:25:42+00:00",
+          "text": "Japan's word of the year is 'gyurareru', a term for losing your job to AI（HN 29 points，讨论: https://news.ycombinator.com/item?id=51109415）",
+          "id": "a97fdc8f924"
+        }
+      ]
+    },
+    {
+      "id": "eaed00516e3",
+      "title": "资本主义与 AI 不匹配问题",
+      "summary": "文章探讨了 AI 发展中存在的根本问题，即资本主义体制如何影响 AI 的安全和对齐。作者认为，资本主义驱动的利益冲突可能导致 AI 系统的风险和不一致性加剧。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "The Real AI Misalignment Problem Is Capitalism",
+          "url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
+          "published_at": "2026-12-29T20:24:02+00:00",
+          "text": "The Real AI Misalignment Problem Is Capitalism（HN 20 points，讨论: https://news.ycombinator.com/item?id=51109385）",
+          "id": "aaed00516e3"
+        }
+      ]
+    },
+    {
+      "id": "ebb7cf6f444",
+      "title": "2027年AI成本预测",
+      "summary": "AI投资者和创始人预测，到2027年，AI使用成本将降低，但构建成本将上升。这一变化将重塑AI公司的竞争格局，并影响投资者的资金流向，尤其是在基础设施整合和前沿实验室定价权方面。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "published_at": "2026-12-29T15:45:00+00:00",
+          "text": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "id": "abb7cf6f444"
+        }
+      ]
+    },
+    {
+      "id": "e29fab4f810",
+      "title": "Trapman：无限蜜罐迷宫设计",
+      "summary": "Trapman 是一种为 AI 攻击代理（如 ARTEX）设计的无限蜜罐迷宫，旨在吸引和分析潜在的攻击行为。这一创新工具可能有助于提升网络安全防御能力，帮助安全专家更好地理解 AI 驱动的攻击模式。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "published_at": "2026-12-29T11:30:35+00:00",
+          "text": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX（HN 74 points，讨论: https://news.ycombinator.com/item?id=51102137）",
+          "id": "a29fab4f810"
+        }
+      ]
+    },
+    {
+      "id": "e739ad02d49",
+      "title": "OpenAI推出iPhone App开发新功能",
+      "summary": "OpenAI推出了一项新功能，允许用户直接在iPhone上开发应用程序。此举降低了编程的门槛，使用户无需使用Mac即可进行应用开发。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+          "url": "https://www.qbitai.com/2026/12/520014.html",
+          "published_at": "2026-12-29T04:56:02+00:00",
+          "text": "OpenAI又把编程门槛打下来了！",
+          "id": "a739ad02d49"
+        }
+      ]
+    },
+    {
+      "id": "ec176134939",
+      "title": "从零开始构建语言模型视频",
+      "summary": "一段视频探讨了如何从头开始构建语言模型，强调其小巧、独特和需求特性。内容涉及模型开发过程中的各种挑战和技术细节。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "published_at": "2026-12-29T16:30:26+00:00",
+          "text": "Small, quirky, needy: building language models from scratch [video]（HN 246 points，讨论: https://news.ycombinator.com/item?id=51106023）",
+          "id": "ac176134939"
+        }
+      ]
+    },
+    {
+      "id": "e7bb4006753",
+      "title": "Nvidia 投资超 100 家 AI 初创公司",
+      "summary": "近年来，Nvidia 利用其日益增长的财富对超过 100 家 AI 初创公司进行了投资。本文介绍了该半导体巨头最大的投资项目，包括 AI 实验室和机器人相关企业。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "category": "英文媒体",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "published_at": "2026-12-29T16:05:00+00:00",
+          "text": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "id": "a7bb4006753"
+        }
+      ]
+    },
+    {
+      "id": "eba1488b8e8",
+      "title": "Marlin-4B 超越 Mistral 和 Gemma",
+      "summary": "Marlin-4B 是一个 2.6 GB 的模型，在性能上以 115T/s 的速度超越了 Mistral 24B 和 Gemma 12B。这一结果显示了 Marlin-4B 在效率方面的优势。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "url": "https://github.com/simeronAI/marlin",
+          "published_at": "2026-12-29T15:45:09+00:00",
+          "text": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s（HN 460 points，讨论: https://news.ycombinator.com/item?id=51105330）",
+          "id": "aba1488b8e8"
+        }
+      ]
+    },
+    {
+      "id": "ef343a8a2fb",
+      "title": "Kanti TTS：254KB CPU专用开源语音合成模型",
+      "summary": "Kanti TTS 是一个大小仅为 254KB 的神经网络语音合成模型，旨在低资源环境下运行。该模型支持 CPU-only 部署，并且是开源的，方便开发者使用和修改。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "url": "https://kantiai.com/",
+          "published_at": "2026-12-29T14:34:56+00:00",
+          "text": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model（HN 215 points，讨论: https://news.ycombinator.com/item?id=51104266）",
+          "id": "af343a8a2fb"
+        }
+      ]
+    },
+    {
+      "id": "ef221a9abf2",
+      "title": "Sand.ai开源MAGI-2模型",
+      "summary": "国内公司Sand.ai发布了开源视频模型MAGI-2，并提供了全套代码和权重。这一新模型实现了国内算力的快速适配，为相关研究和应用提供了便利。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+          "url": "https://www.qbitai.com/2026/12/520025.html",
+          "published_at": "2026-12-29T06:47:36+00:00",
+          "text": "国产算力快速适配",
+          "id": "af221a9abf2"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 82,
+    "articles_new": 13,
+    "articles_filtered": 36,
+    "tokens": {
+      "prompt_tokens": 13784,
+      "completion_tokens": 1622
+    }
+  },
+  "mock": false
+}
