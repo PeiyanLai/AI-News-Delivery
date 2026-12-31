@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:13:46+08:00",
+  "briefing": "今日导读，Meta AI负责人因使用侮辱性词汇道歉显现AI言论影响力，全球首次消费级人形机器人量产交付标志产业新里程碑，国产GPU新品的发布展示出新技术突破。AI带来的网络安全挑战、语言模型的新指南及行业龙头的市场动态继续受到关注。",
+  "highlights": "今日看点展现AI领域的多层次动态。Meta AI负责人的道歉事件反映了AI及其管理层在社会中的影响力和责任边界问题，同时也突显了语言模型LLM的不断优化，其工作原理指南加速了大众认知。全球首个消费级人形机器人的交付不仅代表技术的进步，更说明市场对AI机器人应用的期待升温。除此之外，AI与网络安全的交织变得更加复杂，引发社会多样化关注。",
+  "events": [
+    {
+      "id": "ef894c1a364",
+      "title": "元点机器人5000台M1人形机器人交付",
+      "summary": "乐享科技旗下的元点机器人在苏州举行了M1人形机器人5000台量产下线交付仪式。此次交付标志着全球首个消费级人形机器人的量产，同时公司首次对外开放了消费级人形机器人量产工厂。",
+      "tier": "must_read",
+      "insight": "### 一句话本质\n全球首个消费级人形机器人的量产实现。\n\n### 为什么令人兴奋\n人形机器人的量产标志着AI在消费市场的成熟度，将推动其他相关产品加速开发。\n\n### 产品机会\n这预示着大量消费级机器人产品及其配套服务即将出现，如智能家居与个人助理。\n\n### 格局影响\n乐享科技占得先机，将对各大AI公司形成威慑，抢占市场先机。\n\n### 冷静判断\n技术上已经具备生产条件，但市场接受度和实际应用场景广度仍需观察。\n\n### 趋势坐标\n这符合AI技术逐步进入更多日常生活场景的趋势，预示着机器人将更普遍地融入社区。",
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+          "url": "https://www.qbitai.com/2026/12/520116.html",
+          "published_at": "2026-12-30T10:13:28+00:00",
+          "text": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+          "id": "af894c1a364"
+        }
+      ]
+    },
+    {
+      "id": "e9160f8eca3",
+      "title": "Meta AI 负责人道歉使用侮辱性词汇",
+      "summary": "Meta AI 负责人因使用侮辱性词汇以及称人类为“愚蠢”而公开道歉。他对此引发的争议表示遗憾，并承诺将更加谨慎地进行交流。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+          "published_at": "2026-12-30T17:19:20+00:00",
+          "text": "Meta AI boss apologises for using slur and calling humans 'stupid'（HN 44 points，讨论: https://news.ycombinator.com/item?id=51121343）",
+          "id": "a9160f8eca3"
+        }
+      ]
+    },
+    {
+      "id": "e067a916093",
+      "title": "LLM工作原理的直观指南",
+      "summary": "一份新的视觉指南详细解释了大型语言模型（LLM）的工作原理。该指南通过直观的图示和描述，使复杂的概念变得易于理解，帮助读者深入了解LLM的运作机制。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "published_at": "2026-12-30T16:38:29+00:00",
+          "text": "How LLMs work, an intuitive and visual guide（HN 791 points，讨论: https://news.ycombinator.com/item?id=51120884）",
+          "id": "a067a916093"
+        }
+      ]
+    },
+    {
+      "id": "efad0c81ee4",
+      "title": "西班牙逮捕一名AI网络攻击嫌疑人",
+      "summary": "西班牙当局逮捕了一名涉嫌对交通管理局进行AI驱动网络攻击的男子。该事件引发了对人工智能在网络安全领域潜在威胁的关注。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+          "published_at": "2026-12-30T15:42:51+00:00",
+          "text": "Spain arrests man suspected of AI-powered cyberattack on traffic authority（HN 64 points，讨论: https://news.ycombinator.com/item?id=51120164）",
+          "id": "afad0c81ee4"
+        }
+      ]
+    },
+    {
+      "id": "e14b2d58091",
+      "title": "Nvidia 支持的 AI 公司迎挑战",
+      "summary": "Neoclouds，即购买Nvidia芯片并向AI模型开发公司提供计算服务的公司，预计在2027年将面临动荡。根据Pitchbook的数据，Nvidia已投资于CoreWeave等多家公司，并且在CoreWeave的首次公开募股中作为第四大客户出手相救。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "theverge_ai",
+          "source_name": "The Verge AI",
+          "category": "英文媒体",
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "published_at": "2026-12-30T13:00:00+00:00",
+          "text": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge.",
+          "id": "a14b2d58091"
+        }
+      ]
+    },
+    {
+      "id": "e5f9892eeb8",
+      "title": "国产GPU新品发布宣告突破",
+      "summary": "十余款国产GPU新品同时发布，彰显国产晶圆技术进步。开发者社区规模已突破100万，显示出行业的快速发展和创新能力。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+          "url": "https://www.qbitai.com/2026/12/520127.html",
+          "published_at": "2026-12-30T11:51:56+00:00",
+          "text": "10余款新品齐发，开发者突破100万",
+          "id": "a5f9892eeb8"
+        }
+      ]
+    },
+    {
+      "id": "e5766f4c12a",
+      "title": "谷歌称圣诞黑客盗取AI代码",
+      "summary": "谷歌表示，在圣诞节期间发生的网络攻击中，其最新的人工智能代码被盗。该事件揭示了网络安全的脆弱性，可能对技术行业产生深远影响。",
+      "tier": "worth_reading",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "hackernews",
+          "source_name": "Hacker News",
+          "category": "英文社区",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "published_at": "2026-12-30T08:22:38+00:00",
+          "text": "Google says cutting-edge AI code stolen in Christmas hack（HN 21 points，讨论: https://news.ycombinator.com/item?id=51116077）",
+          "id": "a5766f4c12a"
+        }
+      ]
+    },
+    {
+      "id": "ebe43878f47",
+      "title": "高德发布具身仿真平台ABot-Sim 0",
+      "summary": "阿里巴巴旗下高德发布了具身仿真平台ABot-Sim 0，该平台打通了具身仿真训练的全链路。通过该平台，真机补拣货的成功率超过90%。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+          "url": "https://www.qbitai.com/2026/12/520106.html",
+          "published_at": "2026-12-30T08:09:17+00:00",
+          "text": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+          "id": "abe43878f47"
+        }
+      ]
+    },
+    {
+      "id": "ed0ce51669e",
+      "title": "小米发布Xiaomi-Robotics-2通用机器人",
+      "summary": "小米于12月30日发布了国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。这一产品旨在推动机器人技术在实际生活中的应用。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+          "url": "https://www.qbitai.com/2026/12/520099.html",
+          "published_at": "2026-12-30T07:52:09+00:00",
+          "text": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+          "id": "ad0ce51669e"
+        }
+      ]
+    },
+    {
+      "id": "ecaf683e0e7",
+      "title": "阿里Qwen-Audio-4语音模型发布",
+      "summary": "12月30日，阿里发布了全新一代语音模型Qwen-Audio-4系列。该模型在语音合成领域取得了全球第一的成绩。",
+      "tier": "skim",
+      "insight": null,
+      "articles": [
+        {
+          "source_id": "qbitai",
+          "source_name": "量子位",
+          "category": "中文媒体",
+          "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "published_at": "2026-12-30T06:06:28+00:00",
+          "text": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+          "id": "acaf683e0e7"
+        }
+      ]
+    }
+  ],
+  "failed_sources": [
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "error": "RSS 解析失败: <unknown>:18:14: mismatched tag"
+    },
+    {
+      "id": "meta_ai_blog",
+      "name": "Meta AI Blog",
+      "error": "400 Client Error: Bad Request for url: https://ai.meta.com/blog/rss.xml"
+    }
+  ],
+  "empty_sources": [
+    "OpenAI Blog",
+    "Google DeepMind",
+    "Hugging Face Blog"
+  ],
+  "stats": {
+    "articles_fetched": 80,
+    "articles_new": 10,
+    "articles_filtered": 27,
+    "tokens": {
+      "prompt_tokens": 12709,
+      "completion_tokens": 1405
+    }
+  },
+  "mock": false
+}
